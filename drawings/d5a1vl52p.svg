@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#ece6d8"/>
+  <rect x="60" y="60" width="680" height="680" fill="#d6cebe" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- window onto the fog-bound lane -->
+  <rect x="90" y="110" width="150" height="190" fill="#e6eaea" stroke="#2a2420" stroke-width="2.5"/>
+  <path d="M90 250 Q140 232 180 246 T240 240 L240 300 L90 300 Z" fill="#c9d0cf"/>
+  <line x1="165" y1="110" x2="165" y2="300" stroke="#2a2420" stroke-width="2"/>
+  <line x1="90" y1="205" x2="240" y2="205" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- pale light falling from the window across the shelves -->
+  <polygon points="240,150 240,330 300,560 300,180" fill="#f6f3ea" opacity="0.45"/>
+
+  <!-- cupboard frame -->
+  <rect x="280" y="150" width="380" height="540" fill="#8a6f55" stroke="#2a2420" stroke-width="2.5"/>
+  <rect x="305" y="175" width="330" height="500" fill="#3b3026" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- shelves -->
+  <rect x="305" y="300" width="330" height="12" fill="#a88b6a" stroke="#2a2420" stroke-width="2"/>
+  <rect x="305" y="440" width="330" height="12" fill="#a88b6a" stroke="#2a2420" stroke-width="2"/>
+  <rect x="305" y="580" width="330" height="12" fill="#a88b6a" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- dust ghosts where things once stood on the top shelf -->
+  <rect x="340" y="236" width="60" height="64" fill="none" stroke="#8c8072" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="440" y="246" width="44" height="54" fill="none" stroke="#8c8072" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <!-- empty sardine tin lying on its side -->
+  <rect x="355" y="410" width="84" height="34" rx="4" fill="#b9c1c4" stroke="#2a2420" stroke-width="2.5"/>
+  <ellipse cx="355" cy="427" rx="6" ry="16" fill="#3b3026" stroke="#2a2420" stroke-width="2"/>
+  <path d="M410 410 L440 396 L446 402 L420 412 Z" fill="#9aa3a6" stroke="#2a2420" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="372" y1="418" x2="424" y2="418" stroke="#8d969a" stroke-width="2"/>
+
+  <!-- seed packet from Vell's Seeds, standing on the lower shelf -->
+  <g transform="rotate(-4 495 540)">
+    <rect x="460" y="490" width="72" height="90" fill="#eadca9" stroke="#2a2420" stroke-width="2.5"/>
+    <rect x="460" y="490" width="72" height="22" fill="#6f8a5c" stroke="#2a2420" stroke-width="2"/>
+    <path d="M496 528 Q482 520 480 506 Q494 510 496 528 Z" fill="#6f8a5c" stroke="#2a2420" stroke-width="1.5"/>
+    <path d="M496 528 Q510 520 514 506 Q500 508 496 528 Z" fill="#6f8a5c" stroke="#2a2420" stroke-width="1.5"/>
+    <line x1="472" y1="552" x2="520" y2="552" stroke="#2a2420" stroke-width="1.5"/>
+    <line x1="472" y1="562" x2="506" y2="562" stroke="#2a2420" stroke-width="1.5"/>
+  </g>
+
+  <!-- fading winter dusk over the whole scene -->
+  <rect x="305" y="175" width="330" height="500" fill="#4a4a52" opacity="0.14"/>
+
+  <!-- signature -->
+  <text x="88" y="728" font-size="26" fill="#2a2420">P.</text>
+</svg>
