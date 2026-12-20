@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#f3ead3"/>
+  <!-- night sky -->
+  <rect x="0" y="0" width="800" height="520" fill="#2e3f57"/>
+  <!-- distant rooftops in fog -->
+  <path d="M0 470 L60 430 L120 470 L120 520 L0 520 Z" fill="#3a4a60" stroke="#15202e" stroke-width="3"/>
+  <path d="M600 450 L670 410 L740 455 L800 430 L800 520 L600 520 Z" fill="#3a4a60" stroke="#15202e" stroke-width="3"/>
+  <!-- tower spire -->
+  <polygon points="356,262 444,262 400,104" fill="#3d3d4c" stroke="#101016" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="400" y1="104" x2="400" y2="70" stroke="#101016" stroke-width="4"/>
+  <!-- tower body -->
+  <rect x="348" y="250" width="104" height="400" fill="#6d6259" stroke="#101016" stroke-width="5"/>
+  <!-- stone courses -->
+  <g stroke="#4a4038" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M348 290 H452 M348 330 H452 M348 360 H452 M348 400 H452 M348 440 H452 M348 480 H452 M348 520 H452 M348 560 H452 M348 600 H452"/>
+    <path d="M372 250 V290 M396 290 V330 M372 330 V360 M420 330 V360 M396 360 V400 M372 400 V440 M420 400 V440 M396 440 V480 M372 480 V520 M420 480 V520 M396 520 V560 M372 560 V600 M420 560 V600"/>
+  </g>
+  <!-- clock face: dark, cracked -->
+  <circle cx="400" cy="300" r="62" fill="#1b2430" stroke="#0c0d12" stroke-width="7"/>
+  <circle cx="400" cy="300" r="52" fill="none" stroke="#56626f" stroke-width="2"/>
+  <path d="M386 262 L393 280 L381 292 L395 309 L389 322" fill="none" stroke="#8f9cab" stroke-width="2"/>
+  <!-- hour hand -->
+  <line x1="400" y1="300" x2="379" y2="309" stroke="#c9d1d9" stroke-width="7" stroke-linecap="round"/>
+  <!-- crooked minute hand -->
+  <path d="M400 300 L421 287 L428 297" fill="none" stroke="#c9d1d9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="300" r="5" fill="#c9d1d9"/>
+  <!-- belfry louvres -->
+  <g fill="#1d1c22" stroke="#0c0c10" stroke-width="3">
+    <path d="M366 376 Q366 352 380 352 Q394 352 394 376 Z"/>
+    <path d="M406 376 Q406 352 420 352 Q434 352 434 376 Z"/>
+  </g>
+  <g stroke="#8a8074" stroke-width="2">
+    <line x1="372" y1="362" x2="388" y2="362"/><line x1="372" y1="370" x2="388" y2="370"/>
+    <line x1="412" y1="362" x2="428" y2="362"/><line x1="412" y1="370" x2="428" y2="370"/>
+  </g>
+  <!-- lower window and door -->
+  <path d="M378 470 Q378 448 400 448 Q422 448 422 470 V500 H378 Z" fill="#1d1c22" stroke="#0c0c10" stroke-width="4"/>
+  <path d="M372 650 V600 Q372 580 400 580 Q428 580 428 600 V650" fill="none" stroke="#0c0c10" stroke-width="4"/>
+  <!-- fog bands over the tower base -->
+  <ellipse cx="400" cy="200" rx="260" ry="26" fill="#dfe6ea" opacity="0.35"/>
+  <ellipse cx="420" cy="420" rx="300" ry="20" fill="#dfe6ea" opacity="0.3"/>
+  <!-- ground / cobbles -->
+  <rect x="0" y="600" width="800" height="200" fill="#4f4a48"/>
+  <g fill="none" stroke="#2a2725" stroke-width="2">
+    <ellipse cx="520" cy="640" rx="30" ry="9"/><ellipse cx="600" cy="642" rx="28" ry="9"/>
+    <ellipse cx="690" cy="646" rx="26" ry="8"/><ellipse cx="470" cy="672" rx="36" ry="11"/>
+    <ellipse cx="580" cy="680" rx="40" ry="12"/><ellipse cx="700" cy="700" rx="44" ry="14"/>
+    <ellipse cx="500" cy="732" rx="48" ry="15"/><ellipse cx="640" cy="752" rx="56" ry="17"/>
+    <ellipse cx="200" cy="700" rx="46" ry="14"/><ellipse cx="330" cy="735" rx="52" ry="16"/>
+    <ellipse cx="100" cy="760" rx="60" ry="18"/><ellipse cx="380" cy="775" rx="60" ry="16"/>
+  </g>
+  <!-- cottage wall and step in foreground -->
+  <rect x="0" y="500" width="250" height="300" fill="#5b4b3f" stroke="#15110e" stroke-width="5"/>
+  <g stroke="#3a2f27" stroke-width="2" fill="none">
+    <path d="M0 540 H250 M0 580 H250 M0 620 H250 M0 660 H250 M0 700 H250 M0 740 H250"/>
+    <path d="M40 500 V540 M120 540 V580 M60 580 V620 M160 620 V660 M50 660 V700 M140 700 V740"/>
+  </g>
+  <rect x="0" y="606" width="290" height="34" fill="#8d8577" stroke="#15110e" stroke-width="4"/>
+  <line x1="0" y1="623" x2="290" y2="623" stroke="#55503f" stroke-width="2"/>
+  <!-- foreground fog -->
+  <ellipse cx="520" cy="610" rx="340" ry="30" fill="#dfe6ea" opacity="0.4"/>
+  <ellipse cx="400" cy="700" rx="420" ry="34" fill="#dfe6ea" opacity="0.3"/>
+  <ellipse cx="620" cy="770" rx="300" ry="30" fill="#dfe6ea" opacity="0.3"/>
+  <!-- signature -->
+  <text x="752" y="784" font-family="serif" font-size="22" fill="#15110e">P.</text>
+</svg>
