@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f3ecdc"/>
+
+  <!-- distant fog and cottages -->
+  <rect x="0" y="130" width="800" height="90" fill="#e4e6e1" opacity="0.9"/>
+  <rect x="60" y="360" width="70" height="60" fill="#d9d2c2" stroke="#2a2a2a" stroke-width="2"/>
+  <polygon points="55,360 95,330 135,360" fill="#c9bfa9" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="640" y="350" width="90" height="70" fill="#d9d2c2" stroke="#2a2a2a" stroke-width="2"/>
+  <polygon points="632,350 685,314 738,350" fill="#c9bfa9" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="0" y="400" width="800" height="50" fill="#e4e6e1" opacity="0.8"/>
+
+  <!-- green -->
+  <rect x="0" y="450" width="800" height="350" fill="#b7cc95"/>
+  <path d="M0 470 Q200 455 400 470 T800 468" fill="none" stroke="#2a2a2a" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- pond -->
+  <ellipse cx="430" cy="580" rx="240" ry="72" fill="#7fa3a8" stroke="#2a2a2a" stroke-width="3"/>
+  <ellipse cx="430" cy="580" rx="200" ry="55" fill="#8fb4b6" opacity="0.7"/>
+  <path d="M300 575 Q330 565 360 575" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M480 598 Q520 588 560 598" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M250 600 Q270 594 290 600" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
+  <path d="M520 560 Q545 554 570 560" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
+
+  <!-- cobbles -->
+  <g fill="#a39a88" stroke="#2a2a2a" stroke-width="1.5">
+    <ellipse cx="120" cy="720" rx="22" ry="12"/>
+    <ellipse cx="170" cy="745" rx="20" ry="11"/>
+    <ellipse cx="90" cy="765" rx="24" ry="12"/>
+    <ellipse cx="260" cy="735" rx="22" ry="11"/>
+    <ellipse cx="330" cy="770" rx="26" ry="12"/>
+    <ellipse cx="500" cy="730" rx="22" ry="11"/>
+    <ellipse cx="580" cy="760" rx="24" ry="12"/>
+    <ellipse cx="660" cy="725" rx="20" ry="10"/>
+    <ellipse cx="710" cy="770" rx="22" ry="11"/>
+    <ellipse cx="430" cy="715" rx="20" ry="10"/>
+  </g>
+
+  <!-- post -->
+  <rect x="385" y="300" width="30" height="300" fill="#7a5a3a" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="394" y1="310" x2="394" y2="590" stroke="#5a4029" stroke-width="2"/>
+  <line x1="406" y1="320" x2="406" y2="580" stroke="#5a4029" stroke-width="2"/>
+
+  <!-- moss at base -->
+  <g fill="#5f8f3e" stroke="#2a2a2a" stroke-width="1.5">
+    <ellipse cx="378" cy="592" rx="18" ry="9"/>
+    <ellipse cx="420" cy="598" rx="22" ry="10"/>
+    <ellipse cx="402" cy="578" rx="11" ry="6"/>
+    <ellipse cx="366" cy="580" rx="8" ry="5"/>
+  </g>
+
+  <!-- roof cap -->
+  <polygon points="276,256 400,190 524,256" fill="#5a4632" stroke="#2a2a2a" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="400" y1="190" x2="400" y2="176" stroke="#2a2a2a" stroke-width="3"/>
+
+  <!-- board: green rim with cream face -->
+  <rect x="276" y="250" width="248" height="130" rx="18" fill="#3f6b3a" stroke="#2a2a2a" stroke-width="3"/>
+  <rect x="290" y="264" width="220" height="102" rx="11" fill="#f6efd9" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="400" y="322" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#2a2a2a" textLength="196" lengthAdjust="spacingAndGlyphs">Welcome to Mossville</text>
+
+  <!-- brass chains -->
+  <g fill="none" stroke="#b8923e" stroke-width="4">
+    <path d="M304 380 L304 412"/>
+    <path d="M496 380 L496 412"/>
+  </g>
+  <g fill="none" stroke="#7a5f22" stroke-width="2">
+    <ellipse cx="304" cy="386" rx="5" ry="7"/>
+    <ellipse cx="304" cy="398" rx="5" ry="7"/>
+    <ellipse cx="304" cy="410" rx="5" ry="7"/>
+    <ellipse cx="496" cy="386" rx="5" ry="7"/>
+    <ellipse cx="496" cy="398" rx="5" ry="7"/>
+    <ellipse cx="496" cy="410" rx="5" ry="7"/>
+  </g>
+
+  <!-- fog veil over base -->
+  <rect x="0" y="640" width="800" height="60" fill="#e4e6e1" opacity="0.55"/>
+
+  <!-- signature -->
+  <text x="758" y="782" text-anchor="end" font-family="Georgia, serif" font-size="22" fill="#2a2a2a">P.</text>
+</svg>
