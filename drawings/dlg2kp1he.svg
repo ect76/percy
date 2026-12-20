@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f4eee0"/>
+
+  <!-- fog bands -->
+  <g fill="#d9d6cc" opacity="0.55">
+    <path d="M0,150 Q200,120 400,150 T800,150 L800,190 Q600,165 400,190 T0,190 Z"/>
+    <path d="M0,260 Q220,235 430,260 T800,255 L800,290 Q600,270 420,292 T0,295 Z"/>
+    <path d="M0,700 Q200,675 420,700 T800,695 L800,740 Q600,718 420,740 T0,745 Z"/>
+  </g>
+
+  <!-- table surface -->
+  <rect x="0" y="592" width="800" height="208" fill="#cdb48a" opacity="0.55"/>
+  <path d="M0,592 L800,592" stroke="#6b5232" stroke-width="3" fill="none"/>
+  <g stroke="#8a6d43" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M60,630 Q200,622 340,636"/>
+    <path d="M430,668 Q580,660 730,676"/>
+    <path d="M120,720 Q300,712 470,728"/>
+  </g>
+
+  <!-- curled graphite shavings on table -->
+  <g fill="#e9e1cc" stroke="#2b2118" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M250,626 q-22,-14 -6,-30 q18,-10 26,8 q6,14 -10,20 q-8,4 -10,-4"/>
+    <path d="M300,650 q18,-10 30,4 q8,14 -8,18 q-16,2 -14,-12"/>
+  </g>
+  <circle cx="300" cy="610" r="0" fill="none"/>
+
+  <!-- crank: arm and handle (behind body on far side) -->
+  <line x1="520" y1="470" x2="604" y2="470" stroke="#2b2118" stroke-width="14" stroke-linecap="round"/>
+  <line x1="520" y1="470" x2="604" y2="470" stroke="#c9a24a" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- body -->
+  <path d="M290,380 L290,560 A110,28 0 0 0 510,560 L510,380 Z" fill="#c9a24a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- worn dark patch where fingers rest -->
+  <path d="M312,398 Q334,384 356,398 L356,440 Q334,452 312,440 Z" fill="#8a6a2a" opacity="0.45"/>
+
+  <!-- highlight and ridges -->
+  <path d="M308,410 L308,540" stroke="#f0d98a" stroke-width="5" opacity="0.7" fill="none"/>
+  <g stroke="#8a6a2a" stroke-width="1.2" opacity="0.5" fill="none">
+    <path d="M330,400 L330,548"/>
+    <path d="M470,400 L470,548"/>
+  </g>
+
+  <!-- scratches -->
+  <g stroke="#6b5232" stroke-width="1" fill="none" opacity="0.7">
+    <path d="M372,470 l14,-4"/>
+    <path d="M440,430 l10,6"/>
+    <path d="M420,455 l16,-2"/>
+  </g>
+
+  <!-- scratched name on base band -->
+  <text x="400" y="538" text-anchor="middle" font-size="26" font-family="serif" letter-spacing="4" fill="#4a3a1c" transform="rotate(-2 400 538)">MOSSBROOK</text>
+  <path d="M322,530 L470,534 M336,544 L452,540" stroke="#4a3a1c" stroke-width="0.8" opacity="0.6" fill="none"/>
+
+  <!-- bottom rim -->
+  <path d="M290,560 A110,28 0 0 0 510,560" fill="none" stroke="#2b2118" stroke-width="3"/>
+
+  <!-- top face -->
+  <ellipse cx="400" cy="380" rx="110" ry="28" fill="#e2bd62" stroke="#2b2118" stroke-width="3"/>
+  <!-- round hole in top -->
+  <ellipse cx="400" cy="380" rx="40" ry="11" fill="#3a2c18" stroke="#2b2118" stroke-width="2"/>
+  <ellipse cx="400" cy="377" rx="36" ry="7" fill="#1f160b"/>
+
+  <!-- axle boss and crank hub -->
+  <rect x="504" y="450" width="18" height="40" rx="4" fill="#a0802f" stroke="#2b2118" stroke-width="2.5"/>
+  <circle cx="522" cy="470" r="12" fill="#e8c76a" stroke="#2b2118" stroke-width="2.5"/>
+  <circle cx="522" cy="470" r="4" fill="#2b2118"/>
+  <!-- crank handle knob -->
+  <circle cx="606" cy="470" r="13" fill="#e8c76a" stroke="#2b2118" stroke-width="2.5"/>
+  <circle cx="604" cy="466" r="4" fill="#fff6d6" opacity="0.8"/>
+
+  <!-- signature -->
+  <text x="752" y="772" text-anchor="end" font-size="22" font-family="serif" fill="#2b2118">P.</text>
+</svg>
