@@ -1,0 +1,73 @@
+:root {
+  --paper: #f7f2e8;
+  --ink: #2b2a26;
+  --moss: #4b6b3a;
+  --moss-dark: #33492a;
+  --rule: #d6cdb8;
+  --muted: #6b665a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+header.site {
+  background: var(--moss-dark);
+  color: #fff;
+  padding: 1rem 1.25rem;
+}
+header.site a { color: #fff; text-decoration: none; font-weight: bold; }
+header.site nav a { margin-right: 1rem; font-weight: normal; }
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+h1 { font-size: 2rem; line-height: 1.2; color: var(--moss-dark); margin: 0.5rem 0 0.25rem; }
+h2 { font-size: 1.35rem; color: var(--moss-dark); margin-top: 2rem; border-bottom: 1px solid var(--rule); padding-bottom: 0.25rem; }
+.lede { color: var(--muted); font-style: italic; margin-top: 0; }
+
+figure { margin: 1.5rem 0; }
+figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+figcaption { font-size: 0.95rem; color: var(--muted); margin-top: 0.4rem; }
+
+.places { list-style: none; padding: 0; }
+.places li {
+  border-top: 1px solid var(--rule);
+  padding: 1rem 0;
+}
+.places a { color: var(--moss-dark); font-size: 1.2rem; font-weight: bold; }
+.places p { margin: 0.25rem 0 0; color: var(--muted); }
+
+.like, .dislike { padding-left: 1rem; border-left: 4px solid var(--moss); }
+.dislike { border-left-color: #a0522d; }
+
+.back { display: inline-block; margin-top: 2rem; color: var(--moss-dark); }
+
+
+
+footer.site { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem 2rem; color: var(--muted); font-size: 0.95rem; }
+
+a:focus, a:hover { text-decoration-thickness: 2px; }
+
+@media (max-width: 500px) {
+  body { font-size: 1.05rem; }
+  h1 { font-size: 1.6rem; }
+  header.site nav a { display: inline-block; margin: 0.25rem 0.75rem 0 0; padding: 0.5rem 0; min-height: 2.75rem; }
+  header.site > a { display: inline-block; padding: 0.5rem 0; min-height: 2.75rem; }
+}
