@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#efe6d2"/>
+  <rect x="30" y="30" width="740" height="740" fill="none" stroke="#c9b899" stroke-width="2"/>
+
+  <!-- wall wash -->
+  <rect x="40" y="40" width="720" height="440" fill="#e3d6b8"/>
+
+  <!-- window frame and glass -->
+  <rect x="220" y="110" width="360" height="270" fill="#bfd3d6" stroke="#1d1a16" stroke-width="4"/>
+  <line x1="400" y1="110" x2="400" y2="380" stroke="#1d1a16" stroke-width="5"/>
+  <line x1="220" y1="245" x2="580" y2="245" stroke="#1d1a16" stroke-width="5"/>
+
+  <!-- grime on glass -->
+  <ellipse cx="270" cy="160" rx="60" ry="30" fill="#8a8570" opacity="0.35"/>
+  <ellipse cx="520" cy="200" rx="70" ry="40" fill="#8a8570" opacity="0.3"/>
+  <ellipse cx="460" cy="320" rx="90" ry="28" fill="#8a8570" opacity="0.35"/>
+  <path d="M240 300 Q300 270 350 300 T470 290" fill="none" stroke="#6f6a55" stroke-width="10" opacity="0.25"/>
+  <path d="M500 135 q20 15 0 30 t10 40" fill="none" stroke="#6f6a55" stroke-width="6" opacity="0.25"/>
+
+  <!-- sill and drip -->
+  <rect x="200" y="380" width="400" height="14" fill="#7a6a52" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M372 394 Q372 404 372 412" fill="none" stroke="#5a8a9a" stroke-width="4"/>
+  <path d="M372 394 L372 430" fill="none" stroke="#5a8a9a" stroke-width="2" opacity="0.6"/>
+  <path d="M372 428 C364 440 364 452 372 452 C380 452 380 440 372 428 Z" fill="#7fb3c2" stroke="#1d1a16" stroke-width="2.5"/>
+  <path d="M372 446 C368 450 368 454 372 454" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="372" cy="466" rx="16" ry="3" fill="none" stroke="#5a8a9a" stroke-width="2"/>
+
+  <!-- counter front -->
+  <rect x="120" y="510" width="560" height="190" fill="#8f6a43" stroke="#1d1a16" stroke-width="4"/>
+  <line x1="200" y1="510" x2="200" y2="700" stroke="#6b4e30" stroke-width="3"/>
+  <line x1="600" y1="510" x2="600" y2="700" stroke="#6b4e30" stroke-width="3"/>
+  <rect x="150" y="540" width="500" height="6" fill="#6b4e30"/>
+  <rect x="150" y="640" width="500" height="6" fill="#6b4e30"/>
+
+  <!-- counter top -->
+  <rect x="110" y="470" width="580" height="42" fill="#b98a5a" stroke="#1d1a16" stroke-width="4"/>
+  <line x1="110" y1="484" x2="690" y2="484" stroke="#9a6f43" stroke-width="2"/>
+
+  <!-- 1. loaf -->
+  <ellipse cx="220" cy="440" rx="70" ry="34" fill="#d9a35a" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M185 428 Q220 412 255 428" fill="none" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M195 440 L215 422 M225 444 L245 426" fill="none" stroke="#b97e3a" stroke-width="3"/>
+
+  <!-- 2. bun -->
+  <circle cx="340" cy="442" r="28" fill="#e8b56b" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M322 436 Q340 426 358 436" fill="none" stroke="#b97e3a" stroke-width="2.5"/>
+
+  <!-- 3. star cutter -->
+  <path d="M440 412 L447 430 L466 430 L451 441 L457 460 L440 449 L423 460 L429 441 L414 430 L433 430 Z" fill="#c9c4b4" stroke="#1d1a16" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M440 449 L440 470" stroke="#1d1a16" stroke-width="2" opacity="0.5"/>
+
+  <!-- 4. wooden peel -->
+  <line x1="650" y1="470" x2="580" y2="368" stroke="#7a5a36" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="570" cy="352" rx="36" ry="26" transform="rotate(-35 570 352)" fill="#d7b07a" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M552 362 L560 356" stroke="#1d1a16" stroke-width="2"/>
+
+  <!-- 5. jug -->
+  <path d="M672 470 L672 430 Q672 416 690 416 L702 416 Q718 416 718 430 L718 470 Z" fill="#a9c2b8" stroke="#1d1a16" stroke-width="3"/>
+  <path d="M718 428 Q732 428 732 442 Q732 456 718 456" fill="none" stroke="#1d1a16" stroke-width="3"/>
+  <ellipse cx="695" cy="416" rx="23" ry="4" fill="#7e9a90" stroke="#1d1a16" stroke-width="2"/>
+
+  <!-- small signature "P." drawn as paths -->
+  <path d="M742 738 V766 M742 738 H753 Q763 738 763 748 Q763 758 753 758 H742" fill="none" stroke="#1d1a16" stroke-width="3"/>
+  <circle cx="774" cy="766" r="2.5" fill="#1d1a16"/>
+</svg>
