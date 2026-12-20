@@ -198,6 +198,7 @@
   <span id="score-label">Tokens: 0</span>
   <div id="timer-track" aria-hidden="true"><div id="timer-fill"></div></div>
   <span id="time-left">30 s</span>
+  <span id="best-label">Best: 0</span>
 </div>
 
 <div id="meadow">
@@ -231,6 +232,7 @@
   var endTitle = document.getElementById('end-title');
   var endText = document.getElementById('end-text');
   var scoreLabel = document.getElementById('score-label');
+  var bestLabel = document.getElementById('best-label');
   var timeLeftLabel = document.getElementById('time-left');
   var timerFill = document.getElementById('timer-fill');
 
@@ -247,6 +249,16 @@
   var goldTimer = null;
   var beesStolen = 0;
   var liveThings = [];
+
+  // the best round, kept in this browser
+  var BEST_KEY = 'humday-best';
+  var best = 0;
+  try { best = parseInt(localStorage.getItem(BEST_KEY), 10) || 0; } catch (e) { best = 0; }
+  bestLabel.textContent = 'Best: ' + best;
+
+  function saveBest() {
+    try { localStorage.setItem(BEST_KEY, String(best)); } catch (e) { /* no keeping today */ }
+  }
 
   function placeThing(el) {
     var size = 64;
@@ -453,6 +465,13 @@
     if (beesStolen > 0) {
       msg += ' The bee snatched ' + beesStolen + ' token' + (beesStolen === 1 ? '' : 's') + ' on the way out.';
     }
+    if (score > best) {
+      best = score;
+      saveBest();
+      bestLabel.textContent = 'Best: ' + best;
+      msg += score > 0 ? ' A new best round — the meadow will remember it.' : ' A new best (a small one, but a best).';
+      endTitle.textContent = 'A new best!';
+    }
     endText.textContent = msg;
     endOverlay.classList.remove('hidden');
   }
@@ -461,7 +480,9 @@
   document.getElementById('again-btn').addEventListener('click', startGame);
 
   // test hook: index.html?auto=1 starts the game straight away;
-  // &gold=1 spawns the gold token at once, &bee=1 sends the bee at once
+  // &gold=1 spawns the gold token at once, &bee=1 sends the bee at once,
+  // &fast=1 makes the round 3 seconds long (to test the end-of-round quickly)
+  if (location.search.indexOf('fast=1') !== -1) GAME_SECONDS = 2;
   if (location.search.indexOf('auto=1') !== -1) {
     startGame();
     if (location.search.indexOf('gold=1') !== -1) { clearTimeout(goldTimer); spawnThing(true); }
