@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="fog" cx="50%" cy="45%" r="60%">
+      <stop offset="0" stop-color="#f4efe3" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e6e0d2" stop-opacity="0.95"/>
+    </radialGradient>
+  </defs>
+
+  <!-- paper -->
+  <rect width="800" height="800" fill="#f4efe3"/>
+
+  <!-- distant fog banks -->
+  <rect x="0" y="330" width="800" height="60" fill="#e9e4d7"/>
+  <rect x="0" y="300" width="800" height="40" fill="#ece7db"/>
+
+  <!-- Odd Socks & Co. building (left edge) -->
+  <rect x="20" y="300" width="190" height="360" fill="#d9c7a8" stroke="#2a2a2a" stroke-width="3"/>
+  <rect x="20" y="280" width="190" height="26" fill="#b98f6a" stroke="#2a2a2a" stroke-width="3"/>
+  <text x="115" y="298" font-size="13" text-anchor="middle" fill="#2a2a2a">ODD SOCKS &amp; CO.</text>
+  <rect x="50" y="380" width="130" height="100" fill="#b9d3d6" stroke="#2a2a2a" stroke-width="3"/>
+  <path d="M50 380 L180 480 M180 380 L50 480" stroke="#2a2a2a" stroke-width="1" opacity="0.4"/>
+  <!-- taped sheet in window -->
+  <rect x="72" y="394" width="88" height="70" fill="#fbf7ea" stroke="#2a2a2a" stroke-width="1.5"/>
+  <g font-size="7.5" fill="#2a2a2a">
+    <text x="78" y="407">Odd Socks &amp; Co.</text>
+    <text x="78" y="418">Mossbrook</text>
+    <text x="78" y="429">Open Tues to Sat,</text>
+    <text x="78" y="440">9 till 5.</text>
+    <text x="78" y="452">No returns on odd</text>
+    <text x="78" y="463">pairs. Sorry.</text>
+  </g>
+  <!-- yellowed tape -->
+  <rect x="68" y="390" width="22" height="9" fill="#e5cc7a" opacity="0.85" transform="rotate(-8 79 394)"/>
+  <rect x="142" y="390" width="22" height="9" fill="#e5cc7a" opacity="0.85" transform="rotate(7 153 394)"/>
+  <rect x="68" y="458" width="20" height="8" fill="#e5cc7a" opacity="0.85" transform="rotate(10 78 462)"/>
+  <rect x="140" y="456" width="22" height="9" fill="#e5cc7a" opacity="0.85" transform="rotate(-9 151 460)"/>
+  <rect x="40" y="520" width="150" height="8" fill="#8a6a4a" stroke="#2a2a2a" stroke-width="2"/>
+
+  <!-- Kite maker's building -->
+  <polygon points="200,250 400,190 600,250" fill="#c98a5b" stroke="#2a2a2a" stroke-width="3"/>
+  <rect x="220" y="250" width="360" height="400" fill="#e8c9a0" stroke="#2a2a2a" stroke-width="3"/>
+  <line x1="220" y1="400" x2="580" y2="400" stroke="#2a2a2a" stroke-width="1" opacity="0.35"/>
+  <line x1="220" y1="500" x2="580" y2="500" stroke="#2a2a2a" stroke-width="1" opacity="0.35"/>
+
+  <!-- sign board with redrawn S -->
+  <rect x="250" y="262" width="300" height="56" fill="#7fa7b8" stroke="#2a2a2a" stroke-width="3"/>
+  <text x="300" y="302" font-size="36" font-family="sans-serif" fill="#f4efe3" opacity="0.85">KITE</text>
+  <text x="394" y="302" font-size="36" font-family="sans-serif" fill="#e8d9b0" opacity="0.9">S</text>
+  <path d="M398 280 q8 -6 14 0 q-4 5 -2 8" fill="none" stroke="#2a2a2a" stroke-width="0.8" opacity="0.3"/>
+
+  <!-- weathervane: little kite on a rod -->
+  <line x1="400" y1="190" x2="400" y2="140" stroke="#2a2a2a" stroke-width="2"/>
+  <polygon points="400,108 416,128 400,150 384,128" fill="#d4604a" stroke="#2a2a2a" stroke-width="2"/>
+  <line x1="400" y1="108" x2="400" y2="150" stroke="#2a2a2a" stroke-width="1"/>
+  <line x1="384" y1="128" x2="416" y2="128" stroke="#2a2a2a" stroke-width="1"/>
+  <path d="M400 150 q-6 8 0 14 q6 6 -2 14" fill="none" stroke="#2a2a2a" stroke-width="1.2"/>
+
+  <!-- shop window, cracked -->
+  <rect x="250" y="360" width="150" height="140" fill="#b9d3d6" stroke="#2a2a2a" stroke-width="3"/>
+  <!-- table inside -->
+  <rect x="262" y="440" width="126" height="20" fill="#e9d8b5" stroke="#2a2a2a" stroke-width="1.5"/>
+  <line x1="270" y1="460" x2="270" y2="490" stroke="#2a2a2a" stroke-width="2"/>
+  <line x1="380" y1="460" x2="380" y2="490" stroke="#2a2a2a" stroke-width="2"/>
+  <g stroke="#6b6b6b" stroke-width="0.8">
+    <line x1="275" y1="446" x2="300" y2="446"/>
+    <line x1="310" y1="449" x2="340" y2="449"/>
+    <line x1="350" y1="445" x2="368" y2="445"/>
+  </g>
+  <circle cx="330" cy="452" r="2.5" fill="#6a3b1e"/>
+  <circle cx="356" cy="450" r="2" fill="#6a3b1e"/>
+  <path d="M372 440 q4 4 2 8 l-3 3" fill="#f7f1df" stroke="#2a2a2a" stroke-width="0.8"/>
+  <!-- cracks -->
+  <path d="M250 360 L282 400 L270 430 L300 460" fill="none" stroke="#2a2a2a" stroke-width="1.3"/>
+  <path d="M282 400 L318 392 L340 412" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+  <path d="M400 500 L372 470 L384 448" fill="none" stroke="#2a2a2a" stroke-width="1"/>
+  <!-- yellowed tape on glass -->
+  <rect x="256" y="366" width="26" height="9" fill="#e5cc7a" opacity="0.85" transform="rotate(-12 269 370)"/>
+  <rect x="364" y="484" width="26" height="9" fill="#e5cc7a" opacity="0.85" transform="rotate(8 377 488)"/>
+
+  <!-- door -->
+  <rect x="430" y="400" width="80" height="150" fill="#9c6b45" stroke="#2a2a2a" stroke-width="3"/>
+  <circle cx="500" cy="478" r="3" fill="#e8c77a" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- cream price card beside door -->
+  <g transform="rotate(-1.5 548 470)">
+    <rect x="522" y="412" width="54" height="104" fill="#fbf6e6" stroke="#2a2a2a" stroke-width="1.5"/>
+    <path d="M572 412 l4 0 l-4 4" fill="#e6dcc0" stroke="#2a2a2a" stroke-width="0.8"/>
+    <g font-size="6.2" fill="#2a2a2a">
+      <text x="527" y="424" font-weight="bold">KITES</text>
+      <text x="527" y="436">Small diamond</text>
+      <text x="527" y="444">2.50</text>
+      <text x="527" y="456">Box kite</text>
+      <text x="527" y="464">6.00</text>
+      <text x="527" y="476">Fighter kite</text>
+      <text x="527" y="484">4.25</text>
+      <text x="527" y="496">Repairs 1.00</text>
+      <text x="527" y="508">Please ask for</text>
+      <text x="527" y="516">paper colours</text>
+    </g>
+  </g>
+
+  <!-- street cobbles -->
+  <rect x="0" y="640" width="800" height="160" fill="#d8ccb4"/>
+  <g fill="none" stroke="#2a2a2a" stroke-width="1.2" opacity="0.7">
+    <ellipse cx="60" cy="680" rx="30" ry="10"/>
+    <ellipse cx="150" cy="705" rx="34" ry="11"/>
+    <ellipse cx="260" cy="690" rx="28" ry="9"/>
+    <ellipse cx="350" cy="730" rx="36" ry="12"/>
+    <ellipse cx="470" cy="700" rx="30" ry="10"/>
+    <ellipse cx="90" cy="760" rx="40" ry="12"/>
+    <ellipse cx="230" cy="770" rx="34" ry="11"/>
+    <ellipse cx="400" cy="775" rx="42" ry="12"/>
+    <ellipse cx="560" cy="755" rx="36" ry="11"/>
+    <ellipse cx="700" cy="780" rx="40" ry="12"/>
+  </g>
+
+  <!-- small red steam engine on Starling Road -->
+  <g transform="translate(610 730)">
+    <!-- wheels -->
+    <circle cx="20" cy="-8" r="9" fill="#1e1e1e"/>
+    <circle cx="48" cy="-8" r="9" fill="#1e1e1e"/>
+    <circle cx="88" cy="-8" r="9" fill="#1e1e1e"/>
+    <!-- cowcatcher -->
+    <polygon points="0,-30 -14,-10 4,-10" fill="#c9a227" stroke="#2a2a2a" stroke-width="1.5"/>
+    <!-- boiler -->
+    <rect x="4" y="-50" width="60" height="34" rx="16" fill="#c0392b" stroke="#2a2a2a" stroke-width="2"/>
+    <!-- funnel -->
+    <polygon points="12,-50 22,-50 26,-72 8,-72" fill="#2a2a2a"/>
+    <rect x="4" y="-54" width="60" height="5" fill="#c9a227"/>
+    <!-- cab -->
+    <rect x="58" y="-80" width="36" height="64" fill="#c0392b" stroke="#2a2a2a" stroke-width="2"/>
+    <polygon points="54,-80 98,-80 94,-94 58,-94" fill="#2a2a2a"/>
+    <rect x="66" y="-68" width="20" height="16" fill="#b9d3d6" stroke="#2a2a2a" stroke-width="1.5"/>
+    <rect x="58" y="-30" width="36" height="6" fill="#c9a227"/>
+    <!-- chassis -->
+    <rect x="0" y="-18" width="100" height="6" fill="#2a2a2a"/>
+  </g>
+
+  <!-- fog veil -->
+  <rect x="0" y="0" width="800" height="800" fill="url(#fog)" pointer-events="none"/>
+
+  <!-- signature -->
+  <text x="772" y="784" font-size="16" text-anchor="end" fill="#2a2a2a">P.</text>
+</svg>
