@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#efe7d6"/>
+  <!-- wall -->
+  <rect x="40" y="50" width="720" height="480" fill="#d9cdb4" stroke="#2b2118" stroke-width="3"/>
+  <!-- faint plaster marks -->
+  <path d="M90 90 Q110 84 130 92 M600 110 Q620 104 640 114 M120 420 Q140 414 160 424 M520 380 Q540 374 560 384" fill="none" stroke="#b9ab8e" stroke-width="2"/>
+
+  <!-- nail and hook above clock -->
+  <circle cx="300" cy="126" r="4" fill="#3a3a3a" stroke="#2b2118" stroke-width="2"/>
+  <path d="M300 130 L300 142" stroke="#2b2118" stroke-width="3"/>
+
+  <!-- clock (crooked on its nail) -->
+  <g transform="rotate(-7 300 240)">
+    <circle cx="300" cy="240" r="92" fill="#8a5a33" stroke="#2b2118" stroke-width="4"/>
+    <circle cx="300" cy="240" r="80" fill="none" stroke="#5b3a20" stroke-width="2"/>
+    <circle cx="300" cy="240" r="70" fill="#f7f4ea" stroke="#2b2118" stroke-width="3"/>
+    <!-- hour ticks -->
+    <g stroke="#2b2118" stroke-width="3">
+      <line x1="300" y1="182" x2="300" y2="194"/>
+      <line x1="358" y1="240" x2="346" y2="240"/>
+      <line x1="300" y1="298" x2="300" y2="286"/>
+      <line x1="242" y1="240" x2="254" y2="240"/>
+    </g>
+    <g stroke="#2b2118" stroke-width="1.5">
+      <line x1="342" y1="199" x2="335" y2="206"/>
+      <line x1="342" y1="281" x2="335" y2="274"/>
+      <line x1="258" y1="281" x2="265" y2="274"/>
+      <line x1="258" y1="199" x2="265" y2="206"/>
+    </g>
+    <!-- hands -->
+    <line x1="300" y1="240" x2="300" y2="200" stroke="#1b1612" stroke-width="5" stroke-linecap="round"/>
+    <line x1="300" y1="240" x2="330" y2="222" stroke="#1b1612" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="300" cy="240" r="5" fill="#1b1612"/>
+  </g>
+
+  <!-- chalkboard frame and board -->
+  <rect x="440" y="170" width="270" height="320" fill="#7b5330" stroke="#2b2118" stroke-width="4"/>
+  <rect x="456" y="186" width="238" height="288" fill="#2f3b35" stroke="#1b1612" stroke-width="2"/>
+  <!-- smudge where a cloth has passed -->
+  <ellipse cx="688" cy="300" rx="16" ry="70" fill="#c9d1c8" opacity="0.22"/>
+  <ellipse cx="684" cy="262" rx="8" ry="22" fill="#c9d1c8" opacity="0.15"/>
+
+  <!-- chalk text -->
+  <g fill="#f2efe6" font-family="serif">
+    <text x="574" y="220" font-size="17" text-anchor="middle" font-weight="bold">DOT'S TEAROOM</text>
+    <line x1="472" y1="230" x2="678" y2="230" stroke="#f2efe6" stroke-width="1.5" opacity="0.7"/>
+
+    <text x="472" y="260" font-size="13">Pot of tea (large)</text>
+    <line x1="606" y1="256" x2="650" y2="256" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="260" font-size="13" text-anchor="end">2.40</text>
+
+    <text x="472" y="294" font-size="13">Pot of tea (small)</text>
+    <line x1="606" y1="290" x2="650" y2="290" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="294" font-size="13" text-anchor="end">1.60</text>
+
+    <text x="472" y="328" font-size="13">Scone with jam &amp; cream</text>
+    <line x1="620" y1="324" x2="650" y2="324" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="328" font-size="13" text-anchor="end">3.20</text>
+
+    <text x="472" y="362" font-size="13">Victoria sponge slice</text>
+    <line x1="612" y1="358" x2="650" y2="358" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="362" font-size="13" text-anchor="end">2.80</text>
+
+    <text x="472" y="396" font-size="13">Toasted teacake</text>
+    <line x1="580" y1="392" x2="650" y2="392" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="396" font-size="13" text-anchor="end">2.10</text>
+
+    <text x="472" y="430" font-size="13">Mossbrook honey,</text>
+    <text x="472" y="448" font-size="13">jar to take away</text>
+    <line x1="590" y1="444" x2="650" y2="444" stroke="#f2efe6" stroke-dasharray="2 3" opacity="0.6"/>
+    <text x="680" y="448" font-size="13" text-anchor="end">4.50</text>
+  </g>
+
+  <!-- counter -->
+  <rect x="40" y="520" width="720" height="30" fill="#a06a3c" stroke="#2b2118" stroke-width="3"/>
+  <rect x="40" y="550" width="720" height="200" fill="#6e4526" stroke="#2b2118" stroke-width="3"/>
+  <g stroke="#4a2e18" stroke-width="2" fill="none">
+    <rect x="80" y="580" width="150" height="140"/>
+    <rect x="260" y="580" width="150" height="140"/>
+    <rect x="440" y="580" width="150" height="140"/>
+    <rect x="620" y="580" width="100" height="140"/>
+  </g>
+
+  <!-- cup on counter -->
+  <path d="M520 470 L560 470 L556 512 L524 512 Z" fill="#f7f4ea" stroke="#2b2118" stroke-width="3"/>
+  <path d="M560 480 Q576 482 574 496 Q572 506 556 504" fill="none" stroke="#2b2118" stroke-width="3"/>
+  <ellipse cx="540" cy="470" rx="20" ry="4" fill="#8a5a33" stroke="#2b2118" stroke-width="2"/>
+
+  <!-- fog drifting over the lower wall -->
+  <g fill="#f7f4ea" opacity="0.55">
+    <ellipse cx="200" cy="470" rx="220" ry="30"/>
+    <ellipse cx="640" cy="200" rx="180" ry="26"/>
+    <ellipse cx="400" cy="60" rx="300" ry="22"/>
+  </g>
+
+  <!-- signature -->
+  <text x="752" y="782" font-size="18" fill="#2b2118" font-family="serif" text-anchor="end">P.</text>
+</svg>
