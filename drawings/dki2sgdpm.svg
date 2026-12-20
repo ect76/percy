@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#f3ecdc"/>
+
+  <!-- distant rooftops, washed out by fog -->
+  <g fill="#c9c2b4" stroke="#1d1a17" stroke-width="1.5" opacity="0.7">
+    <polygon points="90,430 120,400 150,430 150,480 90,480"/>
+    <polygon points="170,420 205,385 240,420 240,480 170,480"/>
+    <polygon points="560,415 595,380 630,415 630,480 560,480"/>
+    <polygon points="650,430 690,398 725,430 725,480 650,480"/>
+  </g>
+
+  <!-- tower, slightly crooked -->
+  <g transform="rotate(-3 400 400)">
+    <polygon points="338,200 400,118 462,200" fill="#5b5652" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="350" y="200" width="100" height="440" fill="#b9ae9e" stroke="#1d1a17" stroke-width="3"/>
+    <line x1="350" y1="330" x2="450" y2="330" stroke="#1d1a17" stroke-width="1.5" opacity="0.5"/>
+    <line x1="350" y1="470" x2="450" y2="470" stroke="#1d1a17" stroke-width="1.5" opacity="0.5"/>
+
+    <!-- clock face -->
+    <circle cx="400" cy="285" r="64" fill="#1d1a17"/>
+    <circle cx="400" cy="285" r="57" fill="#f7f4ea"/>
+    <g stroke="#1d1a17" stroke-width="2.5">
+      <line x1="400" y1="234" x2="400" y2="242"/>
+      <line x1="451" y1="285" x2="443" y2="285"/>
+      <line x1="400" y1="336" x2="400" y2="328"/>
+      <line x1="349" y1="285" x2="357" y2="285"/>
+    </g>
+
+    <!-- hairline crack in the glass -->
+    <polyline points="342,250 370,262 396,246 428,270 455,258" fill="none" stroke="#1d1a17" stroke-width="1.2"/>
+
+    <!-- hour hand -->
+    <line x1="400" y1="285" x2="362" y2="262" stroke="#1d1a17" stroke-width="6" stroke-linecap="round"/>
+    <!-- bent minute hand -->
+    <polyline points="400,285 412,252 404,216" fill="none" stroke="#1d1a17" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="400" cy="285" r="5" fill="#1d1a17"/>
+
+    <!-- bell opening -->
+    <path d="M365 440 L365 410 Q365 392 400 392 Q435 392 435 410 L435 440 Z" fill="#2b2824" stroke="#1d1a17" stroke-width="2"/>
+    <rect x="390" y="404" width="6" height="36" fill="#8f877b"/>
+
+    <!-- bell rope on the north side -->
+    <line x1="442" y1="440" x2="442" y2="560" stroke="#1d1a17" stroke-width="2.5"/>
+    <path d="M436 560 Q442 578 448 560" fill="none" stroke="#1d1a17" stroke-width="2.5"/>
+  </g>
+
+  <!-- fog bands -->
+  <rect x="0" y="300" width="800" height="110" fill="#ece9e1" opacity="0.6"/>
+  <rect x="0" y="440" width="800" height="70" fill="#f3f1ea" opacity="0.7"/>
+
+  <!-- cobbled lane -->
+  <polygon points="0,800 800,800 470,480 330,480" fill="#7c756c" stroke="#1d1a17" stroke-width="2.5"/>
+  <g fill="#a39a8c" stroke="#1d1a17" stroke-width="1.5">
+    <ellipse cx="120" cy="770" rx="34" ry="14"/>
+    <ellipse cx="260" cy="760" rx="30" ry="13"/>
+    <ellipse cx="410" cy="752" rx="28" ry="12"/>
+    <ellipse cx="560" cy="758" rx="32" ry="13"/>
+    <ellipse cx="700" cy="772" rx="36" ry="14"/>
+    <ellipse cx="60" cy="710" rx="26" ry="11"/>
+    <ellipse cx="200" cy="705" rx="24" ry="10"/>
+    <ellipse cx="360" cy="698" rx="22" ry="9"/>
+    <ellipse cx="500" cy="700" rx="23" ry="10"/>
+    <ellipse cx="650" cy="706" rx="25" ry="10"/>
+    <ellipse cx="770" cy="712" rx="26" ry="11"/>
+    <ellipse cx="300" cy="640" rx="16" ry="7"/>
+    <ellipse cx="440" cy="636" rx="16" ry="7"/>
+    <ellipse cx="370" cy="598" rx="12" ry="5"/>
+    <ellipse cx="420" cy="590" rx="11" ry="5"/>
+    <ellipse cx="340" cy="560" rx="9" ry="4"/>
+    <ellipse cx="395" cy="552" rx="8" ry="4"/>
+    <ellipse cx="430" cy="530" rx="7" ry="3"/>
+    <ellipse cx="355" cy="520" rx="7" ry="3"/>
+  </g>
+
+  <!-- foreground walls framing the lane -->
+  <polygon points="0,120 170,300 170,480 0,640" fill="#d8cbb4" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="800,120 630,300 630,480 800,640" fill="#d8cbb4" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#4a4540" stroke="#1d1a17" stroke-width="1.5">
+    <rect x="40" y="220" width="50" height="60"/>
+    <rect x="110" y="330" width="34" height="50"/>
+    <rect x="670" y="220" width="50" height="60"/>
+    <rect x="660" y="340" width="34" height="50"/>
+  </g>
+
+  <!-- signature -->
+  <text x="772" y="784" font-family="serif" font-size="18" fill="#1d1a17" text-anchor="end">P.</text>
+</svg>
