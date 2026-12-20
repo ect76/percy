@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect width="800" height="800" fill="#f3ead6"/>
+  <rect x="20" y="20" width="760" height="760" fill="none" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- distant village silhouettes in fog -->
+  <path d="M40 420 L40 360 L90 360 L90 330 L130 330 L130 365 L170 365 L170 410 Z" fill="#c9c2b2" opacity="0.7" stroke="#2a2420" stroke-width="1.5"/>
+  <path d="M620 410 L620 350 L660 350 L660 320 L700 320 L700 370 L760 370 L760 420 Z" fill="#c9c2b2" opacity="0.7" stroke="#2a2420" stroke-width="1.5"/>
+
+  <!-- lane: cobbled ground receding to horizon -->
+  <path d="M250 430 L550 430 L760 780 L40 780 Z" fill="#b8ad98" stroke="#2a2420" stroke-width="3"/>
+  <g fill="none" stroke="#2a2420" stroke-width="1.5" opacity="0.8">
+    <ellipse cx="400" cy="470" rx="40" ry="8"/>
+    <ellipse cx="350" cy="500" rx="28" ry="7"/>
+    <ellipse cx="455" cy="500" rx="28" ry="7"/>
+    <ellipse cx="400" cy="545" rx="30" ry="6"/>
+    <ellipse cx="300" cy="560" rx="22" ry="6"/>
+    <ellipse cx="505" cy="560" rx="22" ry="6"/>
+    <ellipse cx="390" cy="620" rx="45" ry="10"/>
+    <ellipse cx="250" cy="650" rx="35" ry="9"/>
+    <ellipse cx="560" cy="660" rx="38" ry="9"/>
+    <ellipse cx="400" cy="720" rx="60" ry="12"/>
+    <ellipse cx="170" cy="740" rx="50" ry="11"/>
+    <ellipse cx="640" cy="745" rx="55" ry="11"/>
+  </g>
+
+  <!-- doorstep and door frame on the left (Percy's position) -->
+  <path d="M0 250 L150 250 L150 640 L0 640 Z" fill="#7a5a3c" stroke="#2a2420" stroke-width="3"/>
+  <path d="M30 280 L120 280 L120 620 L30 620 Z" fill="#5a4030" stroke="#2a2420" stroke-width="2"/>
+  <path d="M0 640 L220 640 L240 690 L0 690 Z" fill="#9c9282" stroke="#2a2420" stroke-width="3"/>
+  <path d="M30 640 L30 690 M80 640 L76 690 M140 640 L150 690" stroke="#2a2420" stroke-width="1.5" fill="none"/>
+
+  <!-- fog bands -->
+  <rect x="0" y="400" width="800" height="50" fill="#f3ead6" opacity="0.75"/>
+  <rect x="0" y="440" width="800" height="30" fill="#f3ead6" opacity="0.5"/>
+  <rect x="0" y="560" width="800" height="40" fill="#f3ead6" opacity="0.35"/>
+
+  <!-- halo ring behind head -->
+  <circle cx="400" cy="350" r="98" fill="none" stroke="#e7c24f" stroke-width="10" opacity="0.85"/>
+  <circle cx="400" cy="350" r="98" fill="none" stroke="#2a2420" stroke-width="1.5"/>
+
+  <!-- golden pedestal -->
+  <path d="M300 600 L500 600 L520 625 L280 625 Z" fill="#d9a93a" stroke="#2a2420" stroke-width="3"/>
+  <path d="M330 575 L470 575 L500 600 L300 600 Z" fill="#e7c24f" stroke="#2a2420" stroke-width="3"/>
+  <path d="M300 612 L500 612" stroke="#2a2420" stroke-width="1.5" fill="none"/>
+
+  <!-- broad lap-sitting body in saffron cloth -->
+  <path d="M290 580 C260 500 300 430 400 425 C500 430 540 500 510 580 Z" fill="#e8862c" stroke="#2a2420" stroke-width="3"/>
+  <path d="M330 470 C350 455 370 500 360 540 M470 470 C450 455 430 500 440 540" fill="none" stroke="#2a2420" stroke-width="2" opacity="0.7"/>
+  <path d="M320 520 C360 505 440 505 480 520" fill="none" stroke="#b85a18" stroke-width="2"/>
+  <path d="M340 555 C380 540 420 540 460 555" fill="none" stroke="#b85a18" stroke-width="2"/>
+
+  <!-- folded hands in lap -->
+  <ellipse cx="400" cy="515" rx="34" ry="18" fill="#e0a83c" stroke="#2a2420" stroke-width="2.5"/>
+  <path d="M372 515 Q400 528 428 515" fill="none" stroke="#2a2420" stroke-width="1.5"/>
+
+  <!-- neck / shoulders hint -->
+  <path d="M355 395 Q400 412 445 395 L455 425 Q400 440 345 425 Z" fill="#e8862c" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- round golden head -->
+  <circle cx="400" cy="350" r="60" fill="#e0b048" stroke="#2a2420" stroke-width="3"/>
+  <!-- small bump on top -->
+  <circle cx="400" cy="291" r="13" fill="#e0b048" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- half-closed serene eyes -->
+  <path d="M362 352 Q374 362 386 352" fill="none" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M414 352 Q426 362 438 352" fill="none" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M362 352 Q374 356 386 352 M414 352 Q426 356 438 352" fill="none" stroke="#2a2420" stroke-width="1" opacity="0.6"/>
+  <!-- brows -->
+  <path d="M364 336 Q374 332 384 336 M416 336 Q426 332 436 336" fill="none" stroke="#2a2420" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M400 355 Q396 370 402 374" fill="none" stroke="#2a2420" stroke-width="2"/>
+  <!-- calm mouth -->
+  <path d="M385 386 Q400 393 415 386" fill="none" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- ear lobes -->
+  <path d="M342 352 Q334 368 344 382" fill="none" stroke="#2a2420" stroke-width="2"/>
+  <path d="M458 352 Q466 368 456 382" fill="none" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- small penguin for scale near the pedestal -->
+  <ellipse cx="640" cy="600" rx="22" ry="40" fill="#2a2420" stroke="#2a2420" stroke-width="2"/>
+  <ellipse cx="641" cy="597" rx="12" ry="28" fill="#f3ead6"/>
+  <ellipse cx="640" cy="640" rx="10" ry="4" fill="#e0a83c"/>
+  <path d="M618 582 L609 592 L619 598 Z" fill="#2a2420"/>
+  <path d="M628 555 Q640 548 652 555 L650 562 Q640 558 630 562 Z" fill="#2a2420"/>
+  <circle cx="634" cy="566" r="2" fill="#f3ead6"/>
+  <path d="M636 572 L646 574 L636 577 Z" fill="#e0a83c"/>
+
+  <!-- lamp post and mist-blurred cottage glow -->
+  <path d="M700 300 L700 480" stroke="#2a2420" stroke-width="4"/>
+  <path d="M690 300 Q700 286 710 300 L706 316 L694 316 Z" fill="#f2d98a" stroke="#2a2420" stroke-width="2"/>
+  <circle cx="700" cy="302" r="30" fill="#f2d98a" opacity="0.25"/>
+
+  <!-- signature -->
+  <text x="718" y="762" font-size="22" fill="#2a2420">P.</text>
+</svg>
