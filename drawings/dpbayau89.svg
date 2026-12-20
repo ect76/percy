@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <pattern id="cobbles" width="34" height="22" patternUnits="userSpaceOnUse">
+      <rect width="34" height="22" fill="#b9ae9c"/>
+      <ellipse cx="8" cy="6" rx="8" ry="5" fill="#a39780" stroke="#5a5144" stroke-width="1.2"/>
+      <ellipse cx="25" cy="5" rx="7" ry="4.5" fill="#c7bcaa" stroke="#5a5144" stroke-width="1.2"/>
+      <ellipse cx="17" cy="16" rx="9" ry="5" fill="#a99d88" stroke="#5a5144" stroke-width="1.2"/>
+      <ellipse cx="2" cy="18" rx="5" ry="3.5" fill="#c2b7a4" stroke="#5a5144" stroke-width="1"/>
+    </pattern>
+    <clipPath id="leftWingClip">
+      <path d="M400,250 Q340,300 300,340 Q230,420 110,560 L110,575 L400,575 Z"/>
+    </clipPath>
+    <g id="wingHalf">
+      <path d="M400,250 Q340,300 300,340 Q230,420 110,560 L110,575 L400,575 Z" fill="#cfdbe3" stroke="#1d1d1d" stroke-width="2.6" stroke-linejoin="round"/>
+      <g clip-path="url(#leftWingClip)" stroke="#2b2b2b" stroke-width="0.9" opacity="0.45">
+        <line x1="60" y1="620" x2="420" y2="260"/>
+        <line x1="90" y1="640" x2="440" y2="290"/>
+        <line x1="120" y1="660" x2="460" y2="320"/>
+        <line x1="150" y1="680" x2="480" y2="350"/>
+        <line x1="180" y1="700" x2="500" y2="380"/>
+        <line x1="210" y1="720" x2="520" y2="410"/>
+      </g>
+      <path d="M400,250 Q340,300 300,340 Q230,420 110,560" fill="none" stroke="#1d1d1d" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- paper -->
+  <rect width="800" height="800" fill="#f4eee0"/>
+
+  <!-- distant village roofs in fog -->
+  <g fill="#8d8a84" opacity="0.35">
+    <path d="M70,600 L100,572 L130,600 Z"/>
+    <rect x="72" y="600" width="56" height="44"/>
+    <path d="M610,596 L642,566 L674,596 Z"/>
+    <rect x="612" y="596" width="60" height="48"/>
+    <path d="M300,606 L326,582 L352,606 Z"/>
+    <rect x="302" y="606" width="48" height="40"/>
+  </g>
+
+  <!-- cobbled street -->
+  <path d="M0,630 Q200,616 400,624 Q600,632 800,618 L800,800 L0,800 Z" fill="url(#cobbles)" stroke="#4a4236" stroke-width="2"/>
+  <path d="M0,700 Q400,690 800,708" fill="none" stroke="#4a4236" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- fog bands -->
+  <g fill="#e9e6dc" opacity="0.7">
+    <ellipse cx="180" cy="170" rx="260" ry="36"/>
+    <ellipse cx="640" cy="230" rx="240" ry="30"/>
+    <ellipse cx="400" cy="480" rx="420" ry="34"/>
+    <ellipse cx="120" cy="600" rx="200" ry="26"/>
+    <ellipse cx="700" cy="560" rx="200" ry="28"/>
+  </g>
+  <g fill="#e9e6dc" opacity="0.45">
+    <ellipse cx="400" cy="90" rx="380" ry="30"/>
+    <ellipse cx="300" cy="660" rx="360" ry="22"/>
+  </g>
+
+  <!-- construction guides -->
+  <g fill="none" stroke="#3a3a3a" stroke-width="1" stroke-dasharray="6 5" opacity="0.6">
+    <line x1="400" y1="120" x2="400" y2="640"/>
+    <circle cx="400" cy="250" r="180"/>
+    <line x1="60" y1="575" x2="740" y2="575"/>
+  </g>
+
+  <!-- fuselage -->
+  <path d="M400,130 Q412,150 412,200 L412,600 Q400,640 388,600 L388,200 Q388,150 400,130 Z" fill="#e7ddc8" stroke="#1d1d1d" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="400" y1="200" x2="400" y2="600" stroke="#1d1d1d" stroke-width="0.9" stroke-dasharray="3 4"/>
+
+  <!-- wing planform: left and mirrored right -->
+  
+  
+
+  <!-- fuselage over wing root -->
+  <path d="M400,130 Q412,150 412,200 L412,600 Q400,640 388,600 L388,200 Q388,150 400,130 Z" fill="none" stroke="#1d1d1d" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- signature P. -->
+  <path d="M738,738 V768 M738,738 H750 Q760,738 760,747 Q760,756 750,756 H738" fill="none" stroke="#1d1d1d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
