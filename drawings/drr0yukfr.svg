@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper and fog -->
+  <rect x="0" y="0" width="800" height="800" fill="#e9e4d6"/>
+  <rect x="120" y="0" width="560" height="640" fill="#d5dadd"/>
+  <g fill="#c4cbd0" opacity="0.7">
+    <ellipse cx="260" cy="120" rx="150" ry="22"/>
+    <ellipse cx="560" cy="90" rx="120" ry="18"/>
+    <ellipse cx="300" cy="560" rx="170" ry="20"/>
+    <ellipse cx="560" cy="520" rx="130" ry="18"/>
+  </g>
+
+  <!-- doorway frame -->
+  <rect x="0" y="0" width="120" height="800" fill="#2e2822" stroke="#161310" stroke-width="3"/>
+  <rect x="680" y="0" width="120" height="800" fill="#2e2822" stroke="#161310" stroke-width="3"/>
+  <rect x="120" y="0" width="560" height="60" fill="#2e2822" stroke="#161310" stroke-width="3"/>
+  <line x1="150" y1="20" x2="650" y2="20" stroke="#4a4038" stroke-width="2"/>
+
+  <!-- shelf -->
+  <rect x="150" y="604" width="500" height="18" fill="#6b4a2c" stroke="#1d1d1d" stroke-width="3"/>
+
+  <!-- wooden case -->
+  <rect x="200" y="180" width="400" height="424" rx="42" fill="#3b2616" stroke="#1d1d1d" stroke-width="6"/>
+  <rect x="222" y="202" width="356" height="380" rx="30" fill="#4d321d" stroke="#1d1d1d" stroke-width="3"/>
+  <line x1="240" y1="230" x2="560" y2="230" stroke="#6a4a2e" stroke-width="3"/>
+
+  <!-- bezel and dial face -->
+  <circle cx="400" cy="400" r="184" fill="#2a1a0e" stroke="#1d1d1d" stroke-width="4"/>
+  <circle cx="400" cy="400" r="170" fill="#f3ead2" stroke="#1d1d1d" stroke-width="3"/>
+
+  <!-- scale arc -->
+  <path d="M 282.5 442.8 A 150 150 0 0 1 517.5 442.8" fill="none" stroke="#1d1d1d" stroke-width="2"/>
+
+  <!-- ticks -->
+  <g stroke="#1d1d1d" stroke-width="3" stroke-linecap="round">
+    <line x1="260" y1="466" x2="272" y2="458"/>
+    <line x1="251" y1="410" x2="264" y2="406"/>
+    <line x1="265" y1="339" x2="277" y2="346"/>
+    <line x1="337" y1="265" x2="342" y2="279"/>
+    <line x1="400" y1="250" x2="400" y2="264"/>
+    <line x1="463" y1="265" x2="458" y2="279"/>
+    <line x1="535" y1="339" x2="523" y2="346"/>
+    <line x1="549" y1="410" x2="536" y2="406"/>
+    <line x1="540" y1="466" x2="528" y2="458"/>
+  </g>
+
+  <!-- labels -->
+  <g font-family="serif" font-size="15" fill="#1d1d1d" text-anchor="middle">
+    <text x="276" y="458">STORMY</text>
+    <text x="293" y="332">RAIN</text>
+    <text x="400" y="290">CHANGE</text>
+    <text x="507" y="332">FAIR</text>
+    <text x="524" y="458">VERY DRY</text>
+  </g>
+
+  <!-- needle, just past middle toward FAIR -->
+  <polygon points="400,400 421,302 430,298 412,412" fill="#b5893a" stroke="#1d1d1d" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="400" cy="400" r="10" fill="#b5893a" stroke="#1d1d1d" stroke-width="2.5"/>
+
+  <!-- glass front -->
+  <circle cx="400" cy="400" r="170" fill="#ffffff" opacity="0.14" stroke="#1d1d1d" stroke-width="1.5"/>
+  <path d="M 270 330 A 150 150 0 0 1 350 262" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- cobbled floor -->
+  <rect x="120" y="622" width="560" height="178" fill="#8a8580"/>
+  <g fill="#6f6a65" stroke="#1d1d1d" stroke-width="2">
+    <ellipse cx="170" cy="650" rx="34" ry="13"/>
+    <ellipse cx="260" cy="648" rx="30" ry="12"/>
+    <ellipse cx="350" cy="652" rx="36" ry="13"/>
+    <ellipse cx="450" cy="649" rx="32" ry="12"/>
+    <ellipse cx="540" cy="652" rx="34" ry="13"/>
+    <ellipse cx="620" cy="648" rx="28" ry="12"/>
+    <ellipse cx="200" cy="700" rx="36" ry="14"/>
+    <ellipse cx="300" cy="708" rx="32" ry="13"/>
+    <ellipse cx="400" cy="702" rx="38" ry="14"/>
+    <ellipse cx="505" cy="710" rx="34" ry="13"/>
+    <ellipse cx="600" cy="700" rx="30" ry="12"/>
+    <ellipse cx="250" cy="760" rx="40" ry="15"/>
+    <ellipse cx="380" cy="772" rx="42" ry="15"/>
+    <ellipse cx="520" cy="762" rx="38" ry="14"/>
+  </g>
+
+  <!-- signature -->
+  <text x="768" y="782" font-family="serif" font-size="20" fill="#1d1d1d" text-anchor="end">P.</text>
+</svg>
