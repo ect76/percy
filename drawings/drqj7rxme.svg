@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <g id="fish">
+      <path d="M-52,0 L-90,-26 Q-84,0 -90,26 Z" fill="#7d98a8" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-6,-26 Q12,-50 30,-26 Z" fill="#6f8a9b" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-4,26 Q8,38 16,26 Z" fill="#6f8a9b" stroke="#1d1d1d" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="60" ry="28" fill="#9fbac6" stroke="#1d1d1d" stroke-width="3"/>
+      <path d="M-8,4 Q2,22 -2,26 Q-30,24 -48,10 Q-30,8 -8,4 Z" fill="#d9e6ec"/>
+      <path d="M22,-22 Q12,0 22,22" fill="none" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-30,-14 Q-20,0 -30,14 M-12,-18 Q-2,0 -12,18" fill="none" stroke="#3d5563" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="38" cy="-6" r="6" fill="#fdfdfd" stroke="#1d1d1d" stroke-width="2.5"/>
+      <circle cx="39" cy="-6" r="2.5" fill="#1d1d1d"/>
+    </g>
+  </defs>
+
+  <!-- Background fog -->
+  <rect x="0" y="0" width="800" height="800" fill="#dfe3e4"/>
+  <circle cx="90" cy="120" r="90" fill="#eef1f1" opacity="0.7"/>
+  <circle cx="720" cy="90" r="110" fill="#eef1f1" opacity="0.6"/>
+  <circle cx="60" cy="700" r="120" fill="#eef1f1" opacity="0.6"/>
+  <circle cx="740" cy="640" r="100" fill="#eef1f1" opacity="0.7"/>
+
+  <!-- Cupboard outer frame -->
+  <rect x="100" y="80" width="600" height="640" fill="#6b4a2f" stroke="#1d1d1d" stroke-width="5"/>
+  <!-- Inner back panel -->
+  <rect x="120" y="100" width="560" height="600" fill="#e8dcc4" stroke="#1d1d1d" stroke-width="3"/>
+  <!-- Panel planks -->
+  <g stroke="#c9b898" stroke-width="2">
+    <line x1="200" y1="100" x2="200" y2="700"/>
+    <line x1="280" y1="100" x2="280" y2="700"/>
+    <line x1="360" y1="100" x2="360" y2="700"/>
+    <line x1="440" y1="100" x2="440" y2="700"/>
+    <line x1="520" y1="100" x2="520" y2="700"/>
+    <line x1="600" y1="100" x2="600" y2="700"/>
+  </g>
+
+  <!-- Upper empty shelf -->
+  <rect x="130" y="250" width="540" height="18" fill="#8a6440" stroke="#1d1d1d" stroke-width="3"/>
+  <rect x="130" y="268" width="540" height="8" fill="#4e3620" opacity="0.5"/>
+
+  <!-- Lower shelf with fish -->
+  <rect x="130" y="420" width="540" height="22" fill="#8a6440" stroke="#1d1d1d" stroke-width="3"/>
+  <rect x="130" y="442" width="540" height="10" fill="#4e3620" opacity="0.5"/>
+
+  <!-- Shadows -->
+  <g fill="#4e3620" opacity="0.35">
+    <ellipse cx="206" cy="422" rx="66" ry="6"/>
+    <ellipse cx="346" cy="422" rx="66" ry="6"/>
+    <ellipse cx="486" cy="422" rx="66" ry="6"/>
+    <ellipse cx="616" cy="424" rx="66" ry="6"/>
+  </g>
+
+  <!-- Four fish laid out -->
+  
+  
+  
+  <!-- The fourth catch, set slightly apart and angled -->
+  
+
+  <!-- Signature -->
+  <text x="742" y="772" font-family="serif" font-size="26" fill="#1d1d1d" text-anchor="end">P.</text>
+</svg>
