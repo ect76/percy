@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f3efe4"/>
+  <!-- distant village fog bands -->
+  <path d="M0 230 Q200 200 400 235 T800 225 L800 300 Q600 275 400 305 T0 300 Z" fill="#d9d6cc" opacity="0.6"/>
+  <path d="M0 330 Q220 300 420 336 T800 322 L800 390 Q600 365 400 395 T0 388 Z" fill="#e4e1d7" opacity="0.7"/>
+  <!-- cobbled ground -->
+  <rect x="0" y="560" width="800" height="240" fill="#cfc8b8"/>
+  <g fill="#bfb6a2" stroke="#2a2824" stroke-width="2.5">
+    <ellipse cx="90" cy="610" rx="48" ry="18"/>
+    <ellipse cx="210" cy="595" rx="40" ry="15"/>
+    <ellipse cx="330" cy="620" rx="52" ry="19"/>
+    <ellipse cx="470" cy="600" rx="44" ry="16"/>
+    <ellipse cx="620" cy="612" rx="50" ry="18"/>
+    <ellipse cx="730" cy="592" rx="42" ry="15"/>
+    <ellipse cx="150" cy="690" rx="60" ry="22"/>
+    <ellipse cx="320" cy="720" rx="66" ry="24"/>
+    <ellipse cx="510" cy="695" rx="58" ry="21"/>
+    <ellipse cx="680" cy="728" rx="64" ry="23"/>
+  </g>
+  <!-- low fog over floor -->
+  <path d="M0 585 Q200 560 400 590 T800 580 L800 630 Q600 610 400 636 T0 628 Z" fill="#f3efe4" opacity="0.55"/>
+  <!-- shadow -->
+  <ellipse cx="410" cy="585" rx="190" ry="20" fill="#5b564c" opacity="0.25"/>
+
+  <!-- back legs (mid-stride, behind body) -->
+  <g stroke="#2a2824" stroke-width="4" fill="#9aa1a8" stroke-linejoin="round">
+    <g transform="rotate(-18 320 490)">
+      <rect x="306" y="480" width="26" height="92" rx="8"/>
+      <ellipse cx="318" cy="580" rx="22" ry="9" fill="#7d848c"/>
+    </g>
+    <g transform="rotate(14 360 500)">
+      <rect x="350" y="486" width="24" height="86" rx="8"/>
+      <ellipse cx="364" cy="578" rx="20" ry="8" fill="#7d848c"/>
+    </g>
+  </g>
+
+  <!-- tail -->
+  <path d="M258 410 Q200 395 178 350 Q168 325 190 318" fill="none" stroke="#2a2824" stroke-width="13" stroke-linecap="round"/>
+  <path d="M258 410 Q200 395 178 350 Q168 325 190 318" fill="none" stroke="#c7aaa6" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- base plate with wire mechanism -->
+  <rect x="300" y="492" width="220" height="22" rx="6" fill="#8e969e" stroke="#2a2824" stroke-width="4"/>
+  <g fill="none" stroke="#2a2824" stroke-width="3">
+    <circle cx="350" cy="503" r="7"/>
+    <circle cx="420" cy="503" r="9"/>
+  </g>
+  <path d="M420 503 L470 470 L500 440" fill="none" stroke="#3b3a36" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M350 503 L330 470" fill="none" stroke="#3b3a36" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- main body -->
+  <ellipse cx="400" cy="420" rx="150" ry="80" fill="#a7afb7" stroke="#2a2824" stroke-width="5"/>
+  <!-- tinplate highlight and seam -->
+  <path d="M300 395 Q400 355 490 388" fill="none" stroke="#dfe4e8" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <path d="M320 445 Q400 470 480 442" fill="none" stroke="#6f7780" stroke-width="3"/>
+  <!-- rivets -->
+  <g fill="#5d646c">
+    <circle cx="330" cy="420" r="4"/>
+    <circle cx="470" cy="415" r="4"/>
+    <circle cx="400" cy="458" r="4"/>
+  </g>
+
+  <!-- brass key on side -->
+  <g stroke="#2a2824" stroke-width="3.5">
+    <circle cx="400" cy="400" r="24" fill="#d4a93a"/>
+    <circle cx="400" cy="400" r="10" fill="#f3efe4"/>
+    <rect x="422" y="394" width="58" height="11" fill="#c39a2e"/>
+    <rect x="466" y="402" width="9" height="16" fill="#c39a2e"/>
+    <rect x="452" y="402" width="8" height="12" fill="#c39a2e"/>
+  </g>
+
+  <!-- front legs (mid-stride, forward) -->
+  <g stroke="#2a2824" stroke-width="4" fill="#9aa1a8" stroke-linejoin="round">
+    <g transform="rotate(20 500 490)">
+      <rect x="488" y="480" width="26" height="96" rx="8"/>
+      <ellipse cx="512" cy="582" rx="24" ry="9" fill="#7d848c"/>
+    </g>
+    <g transform="rotate(-16 460 490)">
+      <rect x="448" y="484" width="24" height="88" rx="8"/>
+      <ellipse cx="436" cy="576" rx="22" ry="8" fill="#7d848c"/>
+    </g>
+  </g>
+
+  <!-- head -->
+  <ellipse cx="552" cy="382" rx="56" ry="46" fill="#a7afb7" stroke="#2a2824" stroke-width="5"/>
+  <!-- snout -->
+  <ellipse cx="604" cy="398" rx="24" ry="16" fill="#8e969e" stroke="#2a2824" stroke-width="4"/>
+  <circle cx="617" cy="396" r="4.5" fill="#2a2824"/>
+  <!-- pink ears -->
+  <circle cx="534" cy="334" r="28" fill="#a7afb7" stroke="#2a2824" stroke-width="5"/>
+  <circle cx="534" cy="334" r="18" fill="#e8a2b4" stroke="#2a2824" stroke-width="2.5"/>
+  <circle cx="578" cy="330" r="26" fill="#a7afb7" stroke="#2a2824" stroke-width="5"/>
+  <circle cx="578" cy="330" r="16" fill="#e8a2b4" stroke="#2a2824" stroke-width="2.5"/>
+  <!-- eye -->
+  <circle cx="570" cy="372" r="6" fill="#2a2824"/>
+  <circle cx="572" cy="370" r="2" fill="#f3efe4"/>
+  <!-- whiskers -->
+  <g stroke="#2a2824" stroke-width="2" fill="none">
+    <path d="M612 402 L668 388"/>
+    <path d="M612 408 L670 410"/>
+    <path d="M610 414 L662 430"/>
+  </g>
+
+  <!-- ink contour accents -->
+  <path d="M250 420 Q262 350 340 340" fill="none" stroke="#2a2824" stroke-width="2" opacity="0.5"/>
+
+  <!-- signature -->
+  <text x="752" y="772" font-size="30" text-anchor="end" fill="#2a2824">P.</text>
+</svg>
