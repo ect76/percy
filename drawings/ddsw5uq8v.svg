@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#efe6d2"/>
+  <!-- wall -->
+  <rect x="0" y="0" width="800" height="640" fill="#e2d5b8" stroke="#1d1a17" stroke-width="3"/>
+  <!-- floor -->
+  <polygon points="0,640 800,640 800,800 0,800" fill="#c9b594" stroke="#1d1a17" stroke-width="3"/>
+  <!-- lane light falling from window -->
+  <polygon points="500,370 690,370 780,640 420,640" fill="#f3e4a2" stroke="#1d1a17" stroke-width="2" stroke-dasharray="2 6"/>
+  <!-- window -->
+  <rect x="500" y="130" width="190" height="240" fill="#f7e7a6" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="595" y1="130" x2="595" y2="370" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="500" y1="250" x2="690" y2="250" stroke="#1d1a17" stroke-width="3"/>
+  <!-- lane hint through glass -->
+  <path d="M500 330 Q560 300 620 320 T690 300" fill="none" stroke="#b9a46a" stroke-width="3"/>
+  <!-- cupboard body -->
+  <rect x="110" y="200" width="290" height="420" fill="#b8956a" stroke="#1d1a17" stroke-width="3"/>
+  <rect x="130" y="220" width="250" height="390" fill="#a07c52" stroke="#1d1a17" stroke-width="3"/>
+  <!-- shelves -->
+  <line x1="130" y1="330" x2="380" y2="330" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="130" y1="450" x2="380" y2="450" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="130" y1="560" x2="380" y2="560" stroke="#1d1a17" stroke-width="3"/>
+  <!-- sardine tins, top shelf -->
+  <rect x="150" y="288" width="95" height="42" rx="4" fill="#c9d1d6" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="150" y1="306" x2="245" y2="306" stroke="#a8413a" stroke-width="5"/>
+  <rect x="260" y="288" width="95" height="42" rx="4" fill="#c9d1d6" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="260" y1="306" x2="355" y2="306" stroke="#a8413a" stroke-width="5"/>
+  <!-- tins, middle shelf -->
+  <rect x="150" y="410" width="95" height="40" rx="4" fill="#c9d1d6" stroke="#1d1a17" stroke-width="3"/>
+  <line x1="150" y1="428" x2="245" y2="428" stroke="#a8413a" stroke-width="5"/>
+  <rect x="265" y="416" width="80" height="34" rx="4" fill="#c9d1d6" stroke="#1d1a17" stroke-width="3"/>
+  <!-- seven things left, bottom shelf -->
+  <circle cx="152" cy="530" r="16" fill="#d9573f" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="190" cy="530" r="16" fill="#e8b84a" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="228" cy="530" r="16" fill="#6f9a6a" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="266" cy="530" r="16" fill="#5d7fa3" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="304" cy="530" r="16" fill="#d9573f" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="342" cy="530" r="16" fill="#e8b84a" stroke="#1d1a17" stroke-width="3"/>
+  <circle cx="370" cy="530" r="10" fill="#f2ece0" stroke="#1d1a17" stroke-width="3"/>
+  <!-- loaves on board beside cupboard -->
+  <rect x="410" y="600" width="190" height="18" fill="#8a6440" stroke="#1d1a17" stroke-width="3"/>
+  <ellipse cx="460" cy="572" rx="50" ry="28" fill="#c98a4b" stroke="#1d1a17" stroke-width="3"/>
+  <path d="M432 560 L452 580 M462 552 L482 572" stroke="#1d1a17" stroke-width="2" fill="none"/>
+  <ellipse cx="545" cy="575" rx="48" ry="26" fill="#d59a57" stroke="#1d1a17" stroke-width="3"/>
+  <path d="M520 565 L540 585 M552 558 L570 578" stroke="#1d1a17" stroke-width="2" fill="none"/>
+  <!-- signature P. -->
+  <path d="M740 752 V782 M740 752 H754 Q766 752 766 764 Q766 776 754 776 H740" fill="none" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="776" cy="782" r="2.5" fill="#1d1a17"/>
+</svg>
