@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9e6dc"/>
+      <stop offset="1" stop-color="#d4d0c2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- paper and fog -->
+  <rect width="800" height="800" fill="url(#fog)"/>
+  <ellipse cx="400" cy="120" rx="520" ry="70" fill="#f4f2ea" opacity="0.7"/>
+  <ellipse cx="200" cy="260" rx="260" ry="40" fill="#f4f2ea" opacity="0.5"/>
+
+  <!-- back wall of cottage -->
+  <rect x="0" y="0" width="800" height="560" fill="#e4dccb" opacity="0.6"/>
+  <line x1="0" y1="560" x2="800" y2="560" stroke="#2a2420" stroke-width="4"/>
+
+  <!-- floorboards -->
+  <rect x="0" y="560" width="800" height="240" fill="#b58b5e"/>
+  <g stroke="#6b4a2c" stroke-width="3" fill="none">
+    <line x1="0" y1="600" x2="800" y2="600"/>
+    <line x1="0" y1="640" x2="800" y2="640"/>
+    <line x1="0" y1="690" x2="800" y2="690"/>
+    <line x1="0" y1="745" x2="800" y2="745"/>
+    <line x1="160" y1="560" x2="130" y2="600"/>
+    <line x1="520" y1="600" x2="560" y2="640"/>
+    <line x1="300" y1="640" x2="270" y2="690"/>
+    <line x1="660" y1="690" x2="690" y2="745"/>
+  </g>
+  <ellipse cx="400" cy="660" rx="260" ry="12" fill="#3a2a1a" opacity="0.25"/>
+
+  <!-- tail fan -->
+  <path d="M250 400 L180 340 L170 380 L160 410 L172 450 L185 470 L250 430 Z"
+        fill="#3f9a4e" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 340 L195 395" stroke="#2a2420" stroke-width="3" fill="none"/>
+
+  <!-- back legs (swung back) -->
+  <g stroke="#2a2420" stroke-width="4" fill="#e8c240" stroke-linejoin="round">
+    <path d="M410 510 L462 618 L452 624 L398 520 Z"/>
+    <path d="M432 620 L500 628 L500 640 L428 636 Z"/>
+  </g>
+
+  <!-- front legs (swung forward) -->
+  <g stroke="#2a2420" stroke-width="4" fill="#e8c240" stroke-linejoin="round">
+    <path d="M340 510 L300 624 L312 628 L352 520 Z"/>
+    <path d="M262 620 L330 630 L330 644 L258 638 Z"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="380" cy="430" rx="150" ry="95" fill="#3f9a4e" stroke="#2a2420" stroke-width="5"/>
+
+  <!-- yellow belly band -->
+  <path d="M236 462 Q380 540 524 452 Q520 500 470 512 Q380 540 290 512 Q240 500 236 462 Z"
+        fill="#f2d32e" stroke="#2a2420" stroke-width="4"/>
+
+  <!-- wing -->
+  <path d="M300 400 Q360 340 430 380 Q380 420 300 400 Z"
+        fill="#2c7a3b" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- cutaway window with inner gears -->
+  <ellipse cx="400" cy="440" rx="72" ry="50" fill="#d9d2bd" stroke="#2a2420" stroke-width="5"/>
+  <circle cx="390" cy="440" r="38" fill="none" stroke="#b08a2e" stroke-width="12" stroke-dasharray="7 6"/>
+  <circle cx="390" cy="440" r="26" fill="#c9a227" stroke="#2a2420" stroke-width="3"/>
+  <circle cx="390" cy="440" r="7" fill="#2a2420"/>
+  <circle cx="440" cy="462" r="14" fill="none" stroke="#b08a2e" stroke-width="7" stroke-dasharray="4 4"/>
+  <circle cx="440" cy="462" r="6" fill="#c9a227"/>
+  <line x1="390" y1="440" x2="440" y2="462" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- wire linkage down to legs -->
+  <path d="M330 470 L335 505" stroke="#7a7a7a" stroke-width="3" fill="none"/>
+  <path d="M430 470 L415 505" stroke="#7a7a7a" stroke-width="3" fill="none"/>
+
+  <!-- head -->
+  <circle cx="520" cy="318" r="58" fill="#3f9a4e" stroke="#2a2420" stroke-width="5"/>
+  <path d="M478 300 Q520 262 562 300 Q520 286 478 300 Z" fill="#2c7a3b" opacity="0.6"/>
+  <circle cx="540" cy="306" r="11" fill="#f4f2ea" stroke="#2a2420" stroke-width="3"/>
+  <circle cx="543" cy="307" r="5" fill="#2a2420"/>
+
+  <!-- beak -->
+  <path d="M570 302 L620 320 L570 338 Z" fill="#f2d32e" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- brass key on top of body -->
+  <g stroke="#2a2420" stroke-width="4" fill="#c9a227" stroke-linejoin="round">
+    <circle cx="380" cy="262" r="20"/>
+    <circle cx="380" cy="262" r="8" fill="#e8c240"/>
+    <rect x="376" y="282" width="8" height="30"/>
+    <path d="M376 300 L366 300 L366 308 L376 308 Z"/>
+    <path d="M384 300 L394 300 L394 312 L384 312 Z"/>
+  </g>
+
+  <!-- signature -->
+  <text x="752" y="782" font-size="22" fill="#2a2420" text-anchor="end">P.</text>
+</svg>
