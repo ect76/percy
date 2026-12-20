@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#f4ecd8"/>
+  <!-- wall -->
+  <rect x="40" y="40" width="720" height="720" fill="#e8dcc0" stroke="#222" stroke-width="3"/>
+  <!-- window onto lane -->
+  <rect x="90" y="90" width="210" height="200" fill="#cfd6da" stroke="#222" stroke-width="4"/>
+  <path d="M90 230 Q150 210 200 232 T300 228 L300 290 L90 290 Z" fill="#b9b19a" stroke="#222" stroke-width="2"/>
+  <g fill="#9c9583" stroke="#222" stroke-width="1.5">
+    <ellipse cx="130" cy="262" rx="14" ry="7"/>
+    <ellipse cx="165" cy="270" rx="14" ry="7"/>
+    <ellipse cx="200" cy="260" rx="14" ry="7"/>
+    <ellipse cx="240" cy="272" rx="14" ry="7"/>
+    <ellipse cx="275" cy="262" rx="14" ry="7"/>
+  </g>
+  <g fill="#ffffff" opacity="0.7">
+    <ellipse cx="130" cy="150" rx="50" ry="14"/>
+    <ellipse cx="240" cy="130" rx="60" ry="16"/>
+    <ellipse cx="200" cy="190" rx="55" ry="13"/>
+  </g>
+  <line x1="195" y1="90" x2="195" y2="290" stroke="#222" stroke-width="4"/>
+  <line x1="90" y1="190" x2="300" y2="190" stroke="#222" stroke-width="4"/>
+  <!-- cupboard -->
+  <rect x="370" y="150" width="320" height="430" fill="#9a6b43" stroke="#222" stroke-width="4"/>
+  <rect x="395" y="175" width="270" height="385" fill="#5c3d24" stroke="#222" stroke-width="3"/>
+  <line x1="395" y1="330" x2="665" y2="330" stroke="#222" stroke-width="4"/>
+  <line x1="395" y1="460" x2="665" y2="460" stroke="#222" stroke-width="4"/>
+  <!-- plate with three fish -->
+  <ellipse cx="530" cy="290" rx="130" ry="30" fill="#f2f2ea" stroke="#222" stroke-width="3"/>
+  <ellipse cx="530" cy="290" rx="95" ry="18" fill="none" stroke="#b8b8a8" stroke-width="2"/>
+  <!-- fish 1 -->
+  <g stroke="#222" stroke-width="2.5">
+    <path d="M470 290 L490 276 L490 304 Z" fill="#7fa6b8"/>
+    <ellipse cx="470" cy="290" rx="28" ry="12" fill="#9cc2d4"/>
+    <circle cx="455" cy="287" r="3" fill="#222"/>
+  </g>
+  <!-- fish 2 -->
+  <g stroke="#222" stroke-width="2.5">
+    <path d="M530 290 L550 276 L550 304 Z" fill="#7fa6b8"/>
+    <ellipse cx="530" cy="290" rx="28" ry="12" fill="#9cc2d4"/>
+    <circle cx="515" cy="287" r="3" fill="#222"/>
+  </g>
+  <!-- fish 3 -->
+  <g stroke="#222" stroke-width="2.5">
+    <path d="M590 290 L610 276 L610 304 Z" fill="#7fa6b8"/>
+    <ellipse cx="590" cy="290" rx="28" ry="12" fill="#9cc2d4"/>
+    <circle cx="575" cy="287" r="3" fill="#222"/>
+  </g>
+  <!-- the gap where the eaten fish was -->
+  <ellipse cx="640" cy="290" rx="20" ry="9" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="5 4"/>
+  <g fill="#f2f2ea" stroke="#222" stroke-width="1.5">
+    <circle cx="628" cy="302" r="3"/>
+    <circle cx="646" cy="306" r="2.5"/>
+    <circle cx="636" cy="312" r="2"/>
+  </g>
+  <!-- sardine tins on lower shelf -->
+  <g stroke="#222" stroke-width="3">
+    <rect x="430" y="390" width="70" height="70" fill="#c8453a"/>
+    <rect x="430" y="390" width="70" height="16" fill="#e0e0d8"/>
+    <rect x="520" y="390" width="70" height="70" fill="#c8453a"/>
+    <rect x="520" y="390" width="70" height="16" fill="#e0e0d8"/>
+  </g>
+  <rect x="440" y="415" width="50" height="18" fill="#f4ecd8" stroke="#222" stroke-width="1.5"/>
+  <rect x="530" y="415" width="50" height="18" fill="#f4ecd8" stroke="#222" stroke-width="1.5"/>
+  <!-- top shelf: a single jar -->
+  <rect x="580" y="200" width="45" height="60" fill="#d9b25a" stroke="#222" stroke-width="3"/>
+  <rect x="575" y="190" width="55" height="12" fill="#7a4e2c" stroke="#222" stroke-width="2"/>
+  <!-- desk with paper and pencils -->
+  <rect x="80" y="600" width="260" height="28" fill="#7a4e2c" stroke="#222" stroke-width="3"/>
+  <rect x="120" y="540" width="90" height="60" fill="#fffdf6" stroke="#222" stroke-width="2.5" transform="rotate(-6 165 570)"/>
+  <line x1="132" y1="560" x2="195" y2="556" stroke="#777" stroke-width="2"/>
+  <line x1="134" y1="575" x2="197" y2="571" stroke="#777" stroke-width="2"/>
+  <g stroke="#222" stroke-width="2">
+    <rect x="235" y="572" width="90" height="7" fill="#e3b33a" transform="rotate(-10 280 575)"/>
+    <rect x="240" y="584" width="90" height="7" fill="#7fb07a" transform="rotate(-10 285 587)"/>
+  </g>
+  <!-- floor cobbles -->
+  <g fill="none" stroke="#8a7e66" stroke-width="2">
+    <ellipse cx="200" cy="700" rx="30" ry="12"/>
+    <ellipse cx="260" cy="715" rx="30" ry="12"/>
+    <ellipse cx="320" cy="700" rx="30" ry="12"/>
+    <ellipse cx="500" cy="720" rx="30" ry="12"/>
+    <ellipse cx="560" cy="705" rx="30" ry="12"/>
+    <ellipse cx="620" cy="722" rx="30" ry="12"/>
+  </g>
+  <!-- signature -->
+  <text x="716" y="752" font-size="22" fill="#222">P.</text>
+</svg>
