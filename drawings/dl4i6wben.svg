@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#efe7d6"/>
+  <!-- distant fog banks -->
+  <rect x="0" y="120" width="800" height="90" fill="#cfd6d9" opacity="0.7"/>
+  <rect x="0" y="260" width="800" height="50" fill="#dfe4e6" opacity="0.6"/>
+  <!-- building -->
+  <rect x="150" y="170" width="500" height="540" fill="#3a3431" stroke="#1a1716" stroke-width="3"/>
+  <rect x="140" y="160" width="520" height="22" fill="#2a2523" stroke="#1a1716" stroke-width="3"/>
+  <!-- painted sign -->
+  <rect x="215" y="205" width="370" height="90" fill="#2f4a3a" stroke="#1a1716" stroke-width="3"/>
+  <rect x="227" y="217" width="346" height="66" fill="none" stroke="#e8dcc0" stroke-width="2"/>
+  <text x="400" y="248" text-anchor="middle" font-size="30" fill="#efe3c6" letter-spacing="3">LOST PROPERTY</text>
+  <text x="400" y="278" text-anchor="middle" font-size="18" fill="#efe3c6" letter-spacing="4">MOSSBROOK</text>
+  <line x1="215" y1="295" x2="215" y2="310" stroke="#1a1716" stroke-width="3"/>
+  <line x1="585" y1="295" x2="585" y2="310" stroke="#1a1716" stroke-width="3"/>
+  <!-- display window -->
+  <rect x="230" y="320" width="290" height="240" fill="#1d2326" stroke="#1a1716" stroke-width="4"/>
+  <rect x="236" y="326" width="278" height="228" fill="#c9a45a" opacity="0.35"/>
+  <!-- calendar on back wall -->
+  <rect x="300" y="346" width="90" height="72" fill="#f4eee0" stroke="#1a1716" stroke-width="2"/>
+  <rect x="300" y="346" width="90" height="28" fill="#8fa9b0" stroke="#1a1716" stroke-width="2"/>
+  <path d="M308 374 Q322 356 336 374 Z" fill="#5b4a3c"/>
+  <path d="M322 374 Q336 356 350 374 Z" fill="#5b4a3c"/>
+  <line x1="304" y1="374" x2="380" y2="374" stroke="#5b4a3c" stroke-width="2"/>
+  <text x="345" y="396" text-anchor="middle" font-size="6" fill="#3a3431">MOSSBROOK</text>
+  <circle cx="306" cy="350" r="3" fill="#a33b2e"/>
+  <!-- book with ribbon on shelf -->
+  <line x1="240" y1="520" x2="510" y2="520" stroke="#1a1716" stroke-width="4"/>
+  <rect x="352" y="436" width="62" height="84" fill="#2e5b45" stroke="#1a1716" stroke-width="2"/>
+  <rect x="352" y="436" width="8" height="8" fill="#9bb3a0"/>
+  <rect x="406" y="436" width="8" height="8" fill="#9bb3a0"/>
+  <rect x="352" y="512" width="8" height="8" fill="#9bb3a0"/>
+  <rect x="406" y="512" width="8" height="8" fill="#9bb3a0"/>
+  <path d="M384 520 L384 536 L378 530 L372 536 L372 518 Z" fill="#8c2f2a"/>
+  <!-- tag on string -->
+  <line x1="462" y1="330" x2="462" y2="390" stroke="#1a1716" stroke-width="1.5"/>
+  <path d="M452 390 L484 390 L484 452 L452 452 Z" fill="#f6f0e2" stroke="#1a1716" stroke-width="1.5"/>
+  <path d="M452 390 L484 390 L482 393 L452 393 Z" fill="#e0d6bd"/>
+  <text x="468" y="420" text-anchor="middle" font-size="7" fill="#3a3431">Unclaimed</text>
+  <text x="468" y="432" text-anchor="middle" font-size="6" fill="#3a3431">30 days</text>
+  <!-- door -->
+  <rect x="545" y="400" width="70" height="170" fill="#263036" stroke="#1a1716" stroke-width="3"/>
+  <rect x="555" y="412" width="50" height="60" fill="none" stroke="#1a1716" stroke-width="2"/>
+  <circle cx="603" cy="500" r="3" fill="#c9a45a"/>
+  <!-- step -->
+  <rect x="130" y="700" width="540" height="18" fill="#8d8579" stroke="#1a1716" stroke-width="3"/>
+  <!-- lane cobbles -->
+  <path d="M0 718 L800 718 L800 800 L0 800 Z" fill="#6f6860"/>
+  <g fill="#8d8579" stroke="#3a3431" stroke-width="1.5">
+    <ellipse cx="60" cy="740" rx="30" ry="10"/>
+    <ellipse cx="170" cy="772" rx="36" ry="12"/>
+    <ellipse cx="300" cy="735" rx="28" ry="9"/>
+    <ellipse cx="420" cy="780" rx="40" ry="12"/>
+    <ellipse cx="560" cy="742" rx="30" ry="10"/>
+    <ellipse cx="680" cy="775" rx="36" ry="11"/>
+    <ellipse cx="740" cy="735" rx="26" ry="9"/>
+    <ellipse cx="240" cy="748" rx="22" ry="7"/>
+    <ellipse cx="500" cy="762" rx="24" ry="8"/>
+  </g>
+  <!-- low fog over lane and base -->
+  <rect x="0" y="650" width="800" height="70" fill="#dfe4e6" opacity="0.55"/>
+  <rect x="0" y="700" width="800" height="50" fill="#e9edee" opacity="0.45"/>
+  <!-- signature -->
+  <text x="772" y="784" text-anchor="end" font-size="14" fill="#3a3431">P.</text>
+</svg>
