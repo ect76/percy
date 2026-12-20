@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f2ead9"/>
+
+  <!-- distant fog banks -->
+  <rect x="0" y="120" width="800" height="70" fill="#d6dcdc" opacity="0.55"/>
+  <rect x="0" y="300" width="800" height="40" fill="#d6dcdc" opacity="0.45"/>
+
+  <!-- building facade -->
+  <rect x="180" y="230" width="440" height="410" fill="#c98b5a" stroke="#1d1510" stroke-width="4"/>
+  <!-- brick hints -->
+  <g stroke="#1d1510" stroke-width="1.5" opacity="0.35" fill="none">
+    <path d="M180 270 H620 M180 310 H620 M180 350 H620 M180 390 H620 M180 430 H620"/>
+    <path d="M240 230 V270 M300 270 V310 M360 230 V270 M240 310 V350 M300 350 V390 M360 310 V350 M420 230 V270 M480 270 V310 M540 230 V270 M240 390 V430 M420 310 V350 M480 390 V430"/>
+  </g>
+
+  <!-- roof gable -->
+  <polygon points="165,236 400,112 635,236" fill="#5b3b2b" stroke="#1d1510" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- weather vane pole -->
+  <line x1="400" y1="112" x2="400" y2="50" stroke="#1d1510" stroke-width="4"/>
+  <!-- teacup weather vane -->
+  <g stroke="#1d1510" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="400" cy="66" rx="24" ry="6" fill="#e9e1cf"/>
+    <path d="M380 46 H416 Q416 66 398 66 Q380 66 380 46 Z" fill="#7fa6a0"/>
+    <path d="M416 50 Q430 50 428 58 Q426 64 414 62" fill="none"/>
+    <line x1="350" y1="40" x2="450" y2="40" stroke-width="3"/>
+    <polygon points="450,40 440,35 440,45" fill="#1d1510"/>
+    <polygon points="350,40 360,35 360,45" fill="#1d1510"/>
+  </g>
+  <!-- steam from cup -->
+  <path d="M390 36 Q386 30 392 24 Q398 18 394 12" fill="none" stroke="#1d1510" stroke-width="2" opacity="0.6"/>
+
+  <!-- nail/bracket for clock -->
+  <line x1="400" y1="250" x2="400" y2="268" stroke="#1d1510" stroke-width="3"/>
+  <circle cx="400" cy="249" r="3" fill="#1d1510"/>
+
+  <!-- crooked clock -->
+  <g transform="rotate(-7 400 340)">
+    <circle cx="400" cy="340" r="72" fill="#7a4a24" stroke="#1d1510" stroke-width="4"/>
+    <circle cx="400" cy="340" r="62" fill="none" stroke="#1d1510" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="400" cy="340" r="54" fill="#fbf8ef" stroke="#1d1510" stroke-width="3"/>
+    <g stroke="#1d1510" stroke-width="3" stroke-linecap="round">
+      <line x1="400" y1="294" x2="400" y2="302"/>
+      <line x1="446" y1="340" x2="438" y2="340"/>
+      <line x1="400" y1="386" x2="400" y2="378"/>
+      <line x1="354" y1="340" x2="362" y2="340"/>
+    </g>
+    <g stroke="#1d1510" stroke-width="1.5" stroke-linecap="round">
+      <line x1="428" y1="308" x2="423" y2="313"/>
+      <line x1="472" y1="340" x2="472" y2="340"/>
+      <line x1="428" y1="372" x2="423" y2="367"/>
+      <line x1="372" y1="372" x2="377" y2="367"/>
+      <line x1="372" y1="308" x2="377" y2="313"/>
+    </g>
+    <!-- hands -->
+    <line x1="400" y1="340" x2="400" y2="306" stroke="#1d1510" stroke-width="7" stroke-linecap="round"/>
+    <line x1="400" y1="340" x2="430" y2="326" stroke="#1d1510" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="400" cy="340" r="5" fill="#1d1510"/>
+  </g>
+
+  <!-- door -->
+  <path d="M352 640 V480 Q352 440 400 440 Q448 440 448 480 V640 Z" fill="#4e3020" stroke="#1d1510" stroke-width="4"/>
+  <circle cx="436" cy="545" r="4" fill="#d9b25a" stroke="#1d1510" stroke-width="1.5"/>
+  <!-- door window -->
+  <path d="M372 500 V470 Q372 462 400 462 Q428 462 428 470 V500 Z" fill="#e9c77a" stroke="#1d1510" stroke-width="2.5"/>
+
+  <!-- window left -->
+  <rect x="220" y="400" width="100" height="90" fill="#e9c77a" stroke="#1d1510" stroke-width="4"/>
+  <line x1="270" y1="400" x2="270" y2="490" stroke="#1d1510" stroke-width="3"/>
+  <line x1="220" y1="445" x2="320" y2="445" stroke="#1d1510" stroke-width="3"/>
+  <!-- window right -->
+  <rect x="480" y="400" width="100" height="90" fill="#e9c77a" stroke="#1d1510" stroke-width="4"/>
+  <line x1="530" y1="400" x2="530" y2="490" stroke="#1d1510" stroke-width="3"/>
+  <line x1="480" y1="445" x2="580" y2="445" stroke="#1d1510" stroke-width="3"/>
+
+  <!-- ground / cobbles -->
+  <rect x="0" y="640" width="800" height="160" fill="#a9a59a"/>
+  <g fill="#8f8b82" stroke="#1d1510" stroke-width="2">
+    <ellipse cx="60" cy="670" rx="34" ry="12"/>
+    <ellipse cx="150" cy="700" rx="36" ry="13"/>
+    <ellipse cx="260" cy="672" rx="30" ry="11"/>
+    <ellipse cx="350" cy="706" rx="38" ry="13"/>
+    <ellipse cx="470" cy="676" rx="34" ry="12"/>
+    <ellipse cx="580" cy="704" rx="36" ry="13"/>
+    <ellipse cx="700" cy="672" rx="32" ry="11"/>
+    <ellipse cx="90" cy="750" rx="40" ry="14"/>
+    <ellipse cx="230" cy="772" rx="38" ry="13"/>
+    <ellipse cx="400" cy="760" rx="42" ry="14"/>
+    <ellipse cx="560" cy="778" rx="36" ry="12"/>
+    <ellipse cx="710" cy="750" rx="40" ry="14"/>
+  </g>
+
+  <!-- chalkboard on easel-stand -->
+  <line x1="120" y1="580" x2="104" y2="660" stroke="#1d1510" stroke-width="6" stroke-linecap="round"/>
+  <line x1="230" y1="580" x2="246" y2="660" stroke="#1d1510" stroke-width="6" stroke-linecap="round"/>
+  <rect x="88" y="428" width="172" height="156" fill="#7a4a24" stroke="#1d1510" stroke-width="4"/>
+  <rect x="102" y="442" width="144" height="128" fill="#2e3a34" stroke="#1d1510" stroke-width="2"/>
+  <!-- chalk teacup doodle -->
+  <g fill="none" stroke="#efe9dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 490 H164 Q164 516 148 516 Q132 516 132 490 Z"/>
+    <path d="M164 496 Q176 496 174 504 Q172 510 162 508"/>
+    <line x1="124" y1="518" x2="172" y2="518"/>
+    <path d="M142 478 Q138 472 144 466 Q150 460 146 454" stroke-width="2"/>
+    <!-- chalk lines -->
+    <path d="M118 470 H128" stroke-width="2"/>
+    <path d="M186 470 Q200 466 214 470" stroke-width="2"/>
+    <path d="M118 536 H220" stroke-width="2" stroke-dasharray="14 6"/>
+    <path d="M118 556 H200" stroke-width="2" stroke-dasharray="10 5"/>
+    <path d="M118 574 H226" stroke-width="2" stroke-dasharray="18 6"/>
+  </g>
+
+  <!-- low fog across street -->
+  <rect x="0" y="600" width="800" height="50" fill="#e4e8e6" opacity="0.6"/>
+  <rect x="0" y="690" width="800" height="30" fill="#e4e8e6" opacity="0.45"/>
+
+  <!-- signature -->
+  <text x="752" y="782" font-size="22" fill="#1d1510" text-anchor="end">P.</text>
+</svg>
