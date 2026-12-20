@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <pattern id="cobbles" x="0" y="0" width="64" height="40" patternUnits="userSpaceOnUse">
+      <rect width="64" height="40" fill="#b9b2a3"/>
+      <ellipse cx="16" cy="12" rx="14" ry="9" fill="#a39c8e" stroke="#2a2622" stroke-width="2"/>
+      <ellipse cx="48" cy="10" rx="13" ry="8" fill="#c4bdae" stroke="#2a2622" stroke-width="2"/>
+      <ellipse cx="32" cy="32" rx="15" ry="8" fill="#aca597" stroke="#2a2622" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f3efe4"/>
+
+  <!-- distant bell tower in fog -->
+  <g opacity="0.55">
+    <rect x="600" y="180" width="40" height="150" fill="#b7bcc4" stroke="#2a2622" stroke-width="2"/>
+    <polygon points="596,180 620,120 644,180" fill="#9aa2ad" stroke="#2a2622" stroke-width="2"/>
+    <rect x="610" y="205" width="20" height="18" fill="#e9ecef" stroke="#2a2622" stroke-width="1.5"/>
+  </g>
+
+  <!-- cottage -->
+  <rect x="40" y="200" width="420" height="270" fill="#d9b48a" stroke="#2a2622" stroke-width="3"/>
+  <polygon points="20,206 250,110 480,206" fill="#7a4e3a" stroke="#2a2622" stroke-width="3"/>
+  <rect x="90" y="250" width="80" height="70" fill="#cfe3e8" stroke="#2a2622" stroke-width="3"/>
+  <line x1="130" y1="250" x2="130" y2="320" stroke="#2a2622" stroke-width="2"/>
+  <line x1="90" y1="285" x2="170" y2="285" stroke="#2a2622" stroke-width="2"/>
+  <rect x="340" y="330" width="90" height="140" fill="#3d5a45" stroke="#2a2622" stroke-width="3"/>
+  <circle cx="416" cy="402" r="4" fill="#e0b84a" stroke="#2a2622" stroke-width="1.5"/>
+
+  <!-- hook beside the door -->
+  <line x1="230" y1="284" x2="230" y2="296" stroke="#2a2622" stroke-width="3"/>
+  <path d="M230,296 Q236,304 230,310" fill="none" stroke="#2a2622" stroke-width="3"/>
+
+  <!-- wet coat drying -->
+  <path d="M185,400 L203,300 L216,322 L203,412 Z" fill="#7d8a3a" stroke="#2a2622" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M275,400 L257,300 L244,322 L257,412 Z" fill="#7d8a3a" stroke="#2a2622" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M205,300 Q230,284 255,300 L268,420 L262,468 L198,468 L192,420 Z" fill="#8e9c45" stroke="#2a2622" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M212,300 Q230,318 248,300" fill="none" stroke="#2a2622" stroke-width="2.5"/>
+  <line x1="230" y1="320" x2="230" y2="420" stroke="#4d5624" stroke-width="2" opacity="0.6"/>
+  <path d="M200,468 Q208,476 214,468" fill="none" stroke="#2a2622" stroke-width="2"/>
+  <!-- drips -->
+  <path d="M199,476 Q203,484 199,490 Q195,484 199,476 Z" fill="#6fa3c7" stroke="#2a2622" stroke-width="1.5"/>
+  <path d="M226,478 Q230,486 226,492 Q222,486 226,478 Z" fill="#6fa3c7" stroke="#2a2622" stroke-width="1.5"/>
+  <path d="M258,476 Q262,484 258,490 Q254,484 258,476 Z" fill="#6fa3c7" stroke="#2a2622" stroke-width="1.5"/>
+
+  <!-- cobbled lane -->
+  <rect x="0" y="470" width="800" height="70" fill="url(#cobbles)" stroke="#2a2622" stroke-width="2"/>
+
+  <!-- village green -->
+  <rect x="0" y="540" width="800" height="260" fill="#a9c08a"/>
+  <path d="M0,540 Q400,520 800,540" fill="none" stroke="#2a2622" stroke-width="2"/>
+
+  <!-- pond -->
+  <ellipse cx="580" cy="660" rx="150" ry="58" fill="#5f8fa3" stroke="#2a2622" stroke-width="3"/>
+  <ellipse cx="580" cy="660" rx="120" ry="44" fill="#78a7b8" opacity="0.7"/>
+
+  <!-- pond rings -->
+  <g fill="none" stroke="#1f3a47" stroke-width="2.5">
+    <ellipse cx="560" cy="650" rx="26" ry="10"/>
+    <ellipse cx="560" cy="650" rx="56" ry="22" opacity="0.9"/>
+    <ellipse cx="560" cy="650" rx="90" ry="35" opacity="0.7"/>
+    <ellipse cx="560" cy="650" rx="122" ry="48" opacity="0.45"/>
+  </g>
+
+  <!-- fog bands -->
+  <ellipse cx="260" cy="150" rx="420" ry="40" fill="#ffffff" opacity="0.55"/>
+  <ellipse cx="400" cy="450" rx="500" ry="26" fill="#ffffff" opacity="0.5"/>
+  <ellipse cx="200" cy="740" rx="420" ry="50" fill="#ffffff" opacity="0.4"/>
+
+  <!-- signature -->
+  <text x="758" y="780" font-size="20" font-family="serif" fill="#2a2622">P.</text>
+</svg>
