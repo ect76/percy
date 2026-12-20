@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Paper -->
+  <rect width="800" height="800" fill="#f3eee1"/>
+  <rect x="30" y="30" width="740" height="740" fill="none" stroke="#8a8072" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Distant cottages in fog -->
+  <g fill="#b9b2a4" stroke="#4a4439" stroke-width="2" opacity="0.7">
+    <path d="M60 430 L60 380 L95 350 L130 380 L130 430 Z"/>
+    <path d="M140 435 L140 395 L170 370 L200 395 L200 435 Z"/>
+    <path d="M600 430 L600 385 L632 355 L664 385 L664 430 Z"/>
+    <path d="M675 440 L675 400 L705 372 L735 400 L735 440 Z"/>
+  </g>
+
+  <!-- Fog bands -->
+  <rect x="0" y="330" width="800" height="70" fill="#f7f4ec" opacity="0.7"/>
+  <rect x="0" y="180" width="800" height="50" fill="#f7f4ec" opacity="0.55"/>
+
+  <!-- Lane in perspective -->
+  <path d="M250 800 L330 520 L470 520 L550 800 Z" fill="#cfc6b2" stroke="#2a2420" stroke-width="3"/>
+  <g fill="none" stroke="#2a2420" stroke-width="1.5" opacity="0.6">
+    <ellipse cx="400" cy="560" rx="22" ry="7"/>
+    <ellipse cx="350" cy="600" rx="28" ry="9"/>
+    <ellipse cx="450" cy="598" rx="28" ry="9"/>
+    <ellipse cx="400" cy="660" rx="36" ry="11"/>
+    <ellipse cx="300" cy="720" rx="42" ry="13"/>
+    <ellipse cx="505" cy="724" rx="42" ry="13"/>
+    <ellipse cx="400" cy="780" rx="60" ry="16"/>
+  </g>
+
+  <!-- Halo -->
+  <circle cx="400" cy="250" r="104" fill="#f2c94c" opacity="0.3"/>
+  <circle cx="400" cy="250" r="100" fill="none" stroke="#c99a2e" stroke-width="5"/>
+
+  <!-- Pedestal -->
+  <path d="M300 520 L500 520 L522 600 L278 600 Z" fill="#d9a92f" stroke="#2a2420" stroke-width="3"/>
+  <path d="M250 600 L550 600 L560 618 L240 618 Z" fill="#c4922a" stroke="#2a2420" stroke-width="3"/>
+  <path d="M300 540 Q400 560 500 540" fill="none" stroke="#8a6418" stroke-width="2"/>
+
+  <!-- Lap body (golden skin) -->
+  <path d="M330 325 Q400 305 470 325 Q525 385 515 470 Q400 525 285 470 Q275 385 330 325 Z" fill="#e6b84a" stroke="#2a2420" stroke-width="3"/>
+
+  <!-- Crossed legs in lap -->
+  <ellipse cx="400" cy="478" rx="128" ry="44" fill="#d9a53c" stroke="#2a2420" stroke-width="3"/>
+  <path d="M290 470 Q400 510 510 470" fill="none" stroke="#8a6418" stroke-width="2"/>
+
+  <!-- Saffron cloth draped over shoulder and lap -->
+  <path d="M338 330 Q300 380 300 430 Q340 470 400 482 Q460 470 505 430 Q505 380 462 330 Q400 350 338 330 Z" fill="#e8762b" stroke="#2a2420" stroke-width="3"/>
+  <path d="M360 350 Q340 400 360 460" fill="none" stroke="#b5521a" stroke-width="2.5"/>
+  <path d="M440 350 Q460 400 440 455" fill="none" stroke="#b5521a" stroke-width="2.5"/>
+
+  <!-- Hands in lap -->
+  <ellipse cx="362" cy="462" rx="24" ry="14" fill="#e6b84a" stroke="#2a2420" stroke-width="2.5"/>
+  <ellipse cx="438" cy="462" rx="24" ry="14" fill="#e6b84a" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- Neck -->
+  <path d="M376 300 L424 300 L428 326 L372 326 Z" fill="#e6b84a" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- Head -->
+  <circle cx="400" cy="250" r="58" fill="#f0c862" stroke="#2a2420" stroke-width="3"/>
+  <!-- Small crown bump -->
+  <circle cx="400" cy="193" r="13" fill="#e0ab38" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- Ears -->
+  <path d="M344 236 Q326 252 336 282 Q346 290 350 272" fill="#e6b84a" stroke="#2a2420" stroke-width="2.5"/>
+  <path d="M456 236 Q474 252 464 282 Q454 290 450 272" fill="#e6b84a" stroke="#2a2420" stroke-width="2.5"/>
+
+  <!-- Half-closed eyes -->
+  <path d="M362 254 Q374 264 386 254" fill="none" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+  <path d="M414 254 Q426 264 438 254" fill="none" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+  <path d="M362 258 Q374 262 386 258" fill="none" stroke="#8a6418" stroke-width="1.5"/>
+  <path d="M414 258 Q426 262 438 258" fill="none" stroke="#8a6418" stroke-width="1.5"/>
+
+  <!-- Nose and serene smile -->
+  <path d="M400 262 Q395 276 404 279" fill="none" stroke="#8a6418" stroke-width="2" stroke-linecap="round"/>
+  <path d="M386 292 Q400 301 414 292" fill="none" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Compass rose, top-left corner of the map sheet -->
+  <g transform="translate(96 96)" stroke="#2a2420" stroke-width="1.5" fill="none">
+    <circle r="32"/>
+    <path d="M0 -40 L6 0 L0 40 L-6 0 Z" fill="#2a2420"/>
+    <path d="M-40 0 L0 6 L40 0 L0 -6 Z" fill="none"/>
+  </g>
+
+  <!-- Signature "P." in bottom-right corner -->
+  <g fill="none" stroke="#2a2420" stroke-width="2.5" stroke-linecap="round">
+    <path d="M728 770 V744 H738 Q746 744 746 753 Q746 762 738 762 H728"/>
+  </g>
+  <circle cx="753" cy="770" r="2.2" fill="#2a2420"/>
+</svg>
