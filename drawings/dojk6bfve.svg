@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="fogTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f2ec" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f4f2ec" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fogBot" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f4f2ec" stop-opacity="0.97"/>
+      <stop offset="1" stop-color="#f4f2ec" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- paper and wall -->
+  <rect x="0" y="0" width="800" height="800" fill="#ebe6d9"/>
+  <rect x="0" y="0" width="800" height="520" fill="#dcd5c3"/>
+
+  <!-- faint cobbled street below shelf -->
+  <rect x="0" y="545" width="800" height="255" fill="#cfc7b2"/>
+  <g fill="#bfb6a0" stroke="#8c8472" stroke-width="1.5">
+    <ellipse cx="90" cy="600" rx="40" ry="16"/>
+    <ellipse cx="200" cy="640" rx="52" ry="20"/>
+    <ellipse cx="330" cy="596" rx="38" ry="14"/>
+    <ellipse cx="470" cy="650" rx="50" ry="18"/>
+    <ellipse cx="610" cy="606" rx="44" ry="15"/>
+    <ellipse cx="720" cy="668" rx="56" ry="20"/>
+    <ellipse cx="120" cy="728" rx="60" ry="22"/>
+    <ellipse cx="300" cy="752" rx="46" ry="16"/>
+    <ellipse cx="520" cy="735" rx="58" ry="20"/>
+    <ellipse cx="690" cy="772" rx="52" ry="18"/>
+  </g>
+
+  <!-- shelf -->
+  <rect x="60" y="520" width="680" height="24" fill="#8f6a4a" stroke="#2a2a2a" stroke-width="2.5"/>
+  <rect x="60" y="520" width="680" height="6" fill="#a88060"/>
+  <path d="M90 544 L120 600 L150 544 Z" fill="#7a5a3e" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M650 544 L680 600 L710 544 Z" fill="#7a5a3e" stroke="#2a2a2a" stroke-width="2"/>
+
+  <!-- red box with dented corner and flaking paint -->
+  <path d="M130 340 L300 340 L300 520 L130 520 Z" fill="#b8322a" stroke="#2a2a2a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M130 372 L150 340 L176 344 L162 366 L142 380 Z" fill="#7f1f1a" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M130 340 L300 340 L300 350 L130 350 Z" fill="#8f2a24"/>
+  <line x1="130" y1="362" x2="300" y2="362" stroke="#2a2a2a" stroke-width="2"/>
+  <g fill="#c9ccd1" stroke="#2a2a2a" stroke-width="1">
+    <polygon points="200,382 226,378 230,396 205,400"/>
+    <polygon points="252,420 276,414 280,436 258,440"/>
+    <polygon points="180,458 204,454 208,474 186,478"/>
+    <polygon points="262,478 282,476 284,494 266,496"/>
+    <polygon points="150,420 168,418 170,432 152,434"/>
+  </g>
+
+  <!-- tin with dented lid, faded green, label -->
+  <rect x="420" y="390" width="150" height="130" fill="#7d9a7a" stroke="#2a2a2a" stroke-width="3"/>
+  <rect x="415" y="368" width="160" height="26" fill="#8fa98a" stroke="#2a2a2a" stroke-width="3"/>
+  <path d="M530 368 L552 364 L558 380 L540 384 Z" fill="#647d5f" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="440" y="420" width="110" height="60" fill="#efe6c8" stroke="#2a2a2a" stroke-width="1.5"/>
+  <text x="495" y="444" font-size="13" text-anchor="middle" fill="#2a2a2a">Earl Grey,</text>
+  <text x="495" y="464" font-size="13" text-anchor="middle" fill="#2a2a2a">Loose Leaf</text>
+
+  <!-- ink pad, lid missing -->
+  <rect x="600" y="478" width="130" height="42" fill="#2d2d33" stroke="#2a2a2a" stroke-width="2.5"/>
+  <rect x="610" y="482" width="110" height="12" fill="#3c3a5e"/>
+  <rect x="596" y="496" width="8" height="10" fill="#6b6b70"/>
+
+  <!-- date stamp: black wooden handle, grey-brown rubber head -->
+  <g transform="translate(640,512) rotate(-6)" stroke="#2a2a2a" stroke-width="2">
+    <rect x="-80" y="-7" width="112" height="14" rx="7" fill="#231f1d"/>
+    <rect x="30" y="-13" width="36" height="26" rx="4" fill="#8b7b6b"/>
+    <rect x="30" y="-13" width="36" height="5" fill="#a39382"/>
+  </g>
+
+  <!-- fog -->
+  <rect x="0" y="0" width="800" height="260" fill="url(#fogTop)"/>
+  <rect x="0" y="500" width="800" height="300" fill="url(#fogBot)"/>
+
+  <!-- signature -->
+  <text x="752" y="780" font-size="22" fill="#2a2a2a">P.</text>
+</svg>
