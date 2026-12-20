@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#f4ecd8"/>
+  <g fill="none" stroke="#2b2118" stroke-width="2" opacity="0.25">
+    <path d="M60 690 Q200 670 340 690 T620 690 T780 690"/>
+    <path d="M90 720 Q230 700 370 720 T650 720 T760 720"/>
+  </g>
+  <!-- hanging ring -->
+  <circle cx="400" cy="128" r="12" fill="none" stroke="#2b2118" stroke-width="5"/>
+  <circle cx="400" cy="128" r="12" fill="none" stroke="#c9a24a" stroke-width="2"/>
+  <!-- wooden case -->
+  <rect x="150" y="150" width="500" height="500" rx="40" fill="#6b4628" stroke="#2b2118" stroke-width="6"/>
+  <rect x="166" y="166" width="468" height="468" rx="30" fill="none" stroke="#8a5e36" stroke-width="3"/>
+  <!-- bezel -->
+  <circle cx="400" cy="400" r="200" fill="#2e1d12" stroke="#2b2118" stroke-width="5"/>
+  <!-- dial face -->
+  <circle cx="400" cy="400" r="188" fill="#efe5c8" stroke="#2b2118" stroke-width="3"/>
+  <!-- ticks -->
+  <g stroke="#2b2118" stroke-width="2.5" stroke-linecap="round">
+    <line x1="400" y1="212" x2="400" y2="232"/>
+    <line x1="337" y1="219" x2="343" y2="238"/>
+    <line x1="463" y1="219" x2="457" y2="238"/>
+    <line x1="284" y1="237" x2="295" y2="253"/>
+    <line x1="516" y1="237" x2="505" y2="253"/>
+    <line x1="235" y1="273" x2="248" y2="285"/>
+    <line x1="565" y1="273" x2="552" y2="285"/>
+    <line x1="210" y1="330" x2="225" y2="337"/>
+    <line x1="590" y1="330" x2="575" y2="337"/>
+    <line x1="208" y1="400" x2="223" y2="400"/>
+    <line x1="592" y1="400" x2="577" y2="400"/>
+    <line x1="210" y1="470" x2="225" y2="463"/>
+    <line x1="590" y1="470" x2="575" y2="463"/>
+  </g>
+  <!-- labels -->
+  <g font-family="sans-serif" font-size="16" fill="#2b2118" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">
+    <text x="268" y="448">STORMY</text>
+    <text x="285" y="320">RAIN</text>
+    <text x="400" y="262">CHANGE</text>
+    <text x="515" y="320">FAIR</text>
+    <text x="532" y="448">VERY DRY</text>
+  </g>
+  <!-- glass -->
+  <circle cx="400" cy="400" r="180" fill="#bfd8dc" fill-opacity="0.22" stroke="#2b2118" stroke-width="1.5" stroke-opacity="0.5"/>
+  <path d="M290 300 Q330 255 390 240" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+  <!-- needle -->
+  <line x1="386" y1="438" x2="451" y2="259" stroke="#2b2118" stroke-width="10" stroke-linecap="round"/>
+  <line x1="386" y1="438" x2="451" y2="259" stroke="#c9a24a" stroke-width="5" stroke-linecap="round"/>
+  <!-- hub -->
+  <circle cx="400" cy="400" r="14" fill="#c9a24a" stroke="#2b2118" stroke-width="3"/>
+  <circle cx="400" cy="400" r="4" fill="#2b2118"/>
+  <!-- signature -->
+  <text x="758" y="776" font-family="sans-serif" font-size="20" fill="#2b2118" text-anchor="end">P.</text>
+</svg>
