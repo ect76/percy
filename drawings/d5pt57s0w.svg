@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#e8e5dd"/>
+  <!-- distant fog hills -->
+  <path d="M0 330 Q120 300 240 330 T480 320 T800 335 L800 420 L0 420 Z" fill="#c9cdcf" opacity="0.7"/>
+  <path d="M0 380 Q150 355 300 385 T620 375 T800 390 L800 470 L0 470 Z" fill="#d6d9d9" opacity="0.6"/>
+  <!-- building wall -->
+  <rect x="380" y="250" width="340" height="380" fill="#b9aa98" stroke="#222" stroke-width="2.5"/>
+  <g stroke="#8f8170" stroke-width="1.2" opacity="0.7">
+    <line x1="380" y1="300" x2="720" y2="300"/>
+    <line x1="380" y1="350" x2="720" y2="350"/>
+    <line x1="380" y1="560" x2="720" y2="560"/>
+    <line x1="380" y1="600" x2="720" y2="600"/>
+  </g>
+  <!-- roof -->
+  <polygon points="360,255 740,255 700,190 400,190" fill="#4d5258" stroke="#222" stroke-width="2.5"/>
+  <line x1="360" y1="255" x2="740" y2="255" stroke="#222" stroke-width="3"/>
+  <!-- sign -->
+  <rect x="430" y="270" width="260" height="50" fill="#e9dcc0" stroke="#222" stroke-width="2"/>
+  <text x="560" y="302" font-family="Georgia, serif" font-size="20" text-anchor="middle" fill="#2b2b2b" letter-spacing="2">MOSSBROOK POST OFFICE</text>
+  <!-- window with lamp -->
+  <rect x="410" y="370" width="120" height="110" fill="#f3d27a" stroke="#222" stroke-width="2.5"/>
+  <circle cx="470" cy="425" r="150" fill="#f6d46f" opacity="0.18"/>
+  <line x1="470" y1="370" x2="470" y2="480" stroke="#222" stroke-width="2"/>
+  <line x1="410" y1="425" x2="530" y2="425" stroke="#222" stroke-width="2"/>
+  <path d="M458 400 Q470 380 482 400 Q476 412 470 420 Q464 412 458 400 Z" fill="#fff4c4" stroke="#222" stroke-width="1.5"/>
+  <rect x="446" y="418" width="48" height="6" fill="#6b5a46"/>
+  <!-- door (slightly open) -->
+  <rect x="560" y="400" width="90" height="220" fill="#4a3728" stroke="#222" stroke-width="2.5"/>
+  <polygon points="650,400 672,410 672,622 650,620" fill="#6e5440" stroke="#222" stroke-width="2"/>
+  <polygon points="566,406 640,406 640,426 566,426" fill="#f3d27a" opacity="0.8"/>
+  <circle cx="640" cy="520" r="4" fill="#d8b04a"/>
+  <!-- notice board by door -->
+  <rect x="680" y="400" width="34" height="40" fill="#b07f4f" stroke="#222" stroke-width="2"/>
+  <rect x="684" y="404" width="26" height="30" fill="#f4eedb" stroke="#222" stroke-width="1"/>
+  <polygon points="700,404 710,404 710,420 700,414" fill="#e6dcc0"/>
+  <g stroke="#555" stroke-width="1.5">
+    <line x1="688" y1="411" x2="706" y2="411"/>
+    <line x1="688" y1="417" x2="706" y2="417"/>
+    <line x1="688" y1="423" x2="702" y2="423"/>
+  </g>
+  <!-- red post box -->
+  <rect x="284" y="520" width="58" height="92" fill="#b8302a" stroke="#222" stroke-width="2.5"/>
+  <path d="M284 520 Q284 472 313 472 Q342 472 342 520 Z" fill="#c93b33" stroke="#222" stroke-width="2.5"/>
+  <rect x="300" y="498" width="26" height="5" fill="#2a1d1a"/>
+  <rect x="296" y="540" width="34" height="18" fill="#e9dcc0" stroke="#222" stroke-width="1.5"/>
+  <g stroke="#6e1c18" stroke-width="1.5"><line x1="302" y1="546" x2="324" y2="546"/><line x1="302" y1="551" x2="318" y2="551"/></g>
+  <rect x="290" y="612" width="46" height="12" fill="#8c2521" stroke="#222" stroke-width="1.5"/>
+  <!-- cobbles -->
+  <rect x="0" y="612" width="800" height="188" fill="#9a9488"/>
+  <g fill="#7c7669" stroke="#3a372f" stroke-width="1.8">
+    <ellipse cx="60" cy="640" rx="40" ry="12"/>
+    <ellipse cx="170" cy="636" rx="44" ry="12"/>
+    <ellipse cx="290" cy="648" rx="38" ry="11"/>
+    <ellipse cx="410" cy="644" rx="42" ry="12"/>
+    <ellipse cx="530" cy="640" rx="40" ry="11"/>
+    <ellipse cx="660" cy="646" rx="44" ry="12"/>
+    <ellipse cx="750" cy="636" rx="36" ry="11"/>
+    <ellipse cx="110" cy="690" rx="54" ry="15"/>
+    <ellipse cx="260" cy="700" rx="50" ry="15"/>
+    <ellipse cx="400" cy="692" rx="56" ry="15"/>
+    <ellipse cx="550" cy="704" rx="52" ry="14"/>
+    <ellipse cx="700" cy="694" rx="58" ry="15"/>
+    <ellipse cx="60" cy="750" rx="70" ry="20"/>
+    <ellipse cx="260" cy="762" rx="78" ry="21"/>
+    <ellipse cx="470" cy="752" rx="80" ry="20"/>
+    <ellipse cx="690" cy="764" rx="84" ry="21"/>
+  </g>
+  <!-- lamp glow on cobbles -->
+  <ellipse cx="470" cy="640" rx="130" ry="26" fill="#f6d46f" opacity="0.22"/>
+  <!-- fog bands -->
+  <rect x="0" y="470" width="800" height="50" fill="#e8e5dd" opacity="0.55"/>
+  <rect x="0" y="580" width="800" height="36" fill="#e8e5dd" opacity="0.45"/>
+  <!-- rain -->
+  <g stroke="#6d7479" stroke-width="1.2" opacity="0.6">
+    <line x1="40" y1="60" x2="30" y2="90"/>
+    <line x1="120" y1="40" x2="110" y2="70"/>
+    <line x1="210" y1="90" x2="200" y2="120"/>
+    <line x1="300" y1="30" x2="290" y2="60"/>
+    <line x1="380" y1="110" x2="370" y2="140"/>
+    <line x1="470" y1="50" x2="460" y2="80"/>
+    <line x1="560" y1="20" x2="550" y2="50"/>
+    <line x1="650" y1="90" x2="640" y2="120"/>
+    <line x1="740" y1="40" x2="730" y2="70"/>
+    <line x1="80" y1="170" x2="70" y2="200"/>
+    <line x1="170" y1="210" x2="160" y2="240"/>
+    <line x1="240" y1="150" x2="230" y2="180"/>
+    <line x1="520" y1="150" x2="510" y2="180"/>
+    <line x1="610" y1="200" x2="600" y2="230"/>
+    <line x1="710" y1="150" x2="700" y2="180"/>
+    <line x1="30" y1="300" x2="20" y2="330"/>
+    <line x1="140" y1="320" x2="130" y2="350"/>
+    <line x1="230" y1="280" x2="220" y2="310"/>
+    <line x1="750" y1="290" x2="740" y2="320"/>
+    <line x1="60" y1="520" x2="50" y2="550"/>
+    <line x1="150" y1="560" x2="140" y2="590"/>
+    <line x1="760" y1="520" x2="750" y2="550"/>
+  </g>
+  <!-- ground line and signature -->
+  <line x1="0" y1="612" x2="800" y2="612" stroke="#222" stroke-width="2"/>
+  <text x="762" y="780" font-family="Georgia, serif" font-size="20" text-anchor="end" fill="#333">P.</text>
+</svg>
