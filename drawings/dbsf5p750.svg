@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Foggy background wash -->
+  <rect width="800" height="800" fill="#e2ded6"/>
+  <rect width="800" height="800" fill="#d5d0c8" opacity="0.5"/>
+  <!-- Fog layers -->
+  <ellipse cx="400" cy="750" rx="500" ry="120" fill="#ccc8c0" opacity="0.5"/>
+  <ellipse cx="200" cy="700" rx="300" ry="80" fill="#c5c0b8" opacity="0.3"/>
+  <ellipse cx="600" cy="680" rx="250" ry="60" fill="#c8c3bb" opacity="0.3"/>
+
+  <!-- Cobblestones -->
+  <ellipse cx="250" cy="720" rx="35" ry="14" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="330" cy="730" rx="30" ry="12" fill="#7e766c" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="400" cy="725" rx="33" ry="13" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="470" cy="732" rx="28" ry="11" fill="#7a7268" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="540" cy="722" rx="34" ry="14" fill="#868078" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="180" cy="735" rx="30" ry="12" fill="#7e766c" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="610" cy="738" rx="32" ry="13" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="290" cy="745" rx="28" ry="11" fill="#868078" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="370" cy="750" rx="32" ry="13" fill="#7a7268" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="450" cy="755" rx="30" ry="12" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="530" cy="748" rx="28" ry="11" fill="#7e766c" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="150" cy="755" rx="35" ry="14" fill="#868078" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="640" cy="758" rx="30" ry="12" fill="#7a7268" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="220" cy="760" rx="28" ry="11" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="310" cy="770" rx="33" ry="13" fill="#7e766c" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="400" cy="775" rx="30" ry="12" fill="#868078" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="490" cy="772" rx="32" ry="13" fill="#8a8278" stroke="#6e665c" stroke-width="1.5"/>
+  <ellipse cx="570" cy="770" rx="28" ry="11" fill="#7a7268" stroke="#6e665c" stroke-width="1.5"/>
+
+  <!-- Wooden post -->
+  <rect x="375" y="560" width="50" height="170" fill="#6b4226" stroke="#3a2010" stroke-width="2" rx="2"/>
+  <!-- Wood grain lines -->
+  <line x1="385" y1="570" x2="385" y2="720" stroke="#5a3520" stroke-width="1" opacity="0.5"/>
+  <line x1="400" y1="565" x2="400" y2="725" stroke="#5a3520" stroke-width="1" opacity="0.4"/>
+  <line x1="415" y1="568" x2="415" y2="722" stroke="#5a3520" stroke-width="1" opacity="0.5"/>
+  <!-- Moss tufts on post base -->
+  <ellipse cx="370" cy="710" rx="12" ry="6" fill="#5a7a4a" opacity="0.7"/>
+  <ellipse cx="430" cy="715" rx="10" ry="5" fill="#4a6a3a" opacity="0.6"/>
+  <ellipse cx="365" cy="720" rx="8" ry="4" fill="#6a8a5a" opacity="0.5"/>
+  <path d="M368 712 Q365 706 370 708 Q373 704 376 710" fill="#5a7a4a" opacity="0.6"/>
+  <path d="M428 716 Q432 710 435 714 Q430 708 426 714" fill="#4a6a3a" opacity="0.5"/>
+
+  <!-- White enamel funnel (wide top, narrow bottom connecting to post) -->
+  <path d="M310 560 L490 560 L420 600 L380 600 Z" fill="#f0ece4" stroke="#3a3a3a" stroke-width="2.5"/>
+  <!-- Chipped enamel on funnel showing dark iron -->
+  <ellipse cx="340" cy="562" rx="8" ry="3" fill="#4a4a4a"/>
+  <ellipse cx="460" cy="565" rx="6" ry="2.5" fill="#4a4a4a"/>
+  <path d="M335 560 Q338 555 342 560" fill="#4a4a4a"/>
+  <!-- Funnel rim highlight -->
+  <path d="M312 562 L488 562" stroke="#faf8f2" stroke-width="1" opacity="0.5"/>
+
+  <!-- Funnel inner lip -->
+  <path d="M320 560 L480 560 L460 555 L340 555 Z" fill="#e8e4dc" stroke="#3a3a3a" stroke-width="1.5"/>
+
+  <!-- Glass cylinder - main body -->
+  <rect x="355" y="300" width="90" height="260" fill="#d8e8f0" stroke="#3a3a3a" stroke-width="2" rx="3" opacity="0.45"/>
+  <!-- Glass reflection highlights -->
+  <rect x="362" y="310" width="8" height="240" fill="#eaf4fa" opacity="0.4" rx="4"/>
+  <rect x="430" y="320" width="4" height="200" fill="#eaf4fa" opacity="0.3" rx="2"/>
+
+  <!-- Narrow neck of glass cylinder -->
+  <rect x="380" y="260" width="40" height="45" fill="#d8e8f0" stroke="#3a3a3a" stroke-width="2" rx="2" opacity="0.45"/>
+  <!-- Neck rim/lip -->
+  <ellipse cx="400" cy="260" rx="22" ry="5" fill="#c8dce8" stroke="#3a3a3a" stroke-width="1.5" opacity="0.6"/>
+  <!-- Neck opening -->
+  <ellipse cx="400" cy="258" rx="16" ry="3.5" fill="#a0b8c8" stroke="#3a3a3a" stroke-width="1" opacity="0.5"/>
+
+  <!-- Water at bottom of cylinder -->
+  <rect x="357" y="530" width="86" height="28" fill="#7aaccc" stroke="#3a3a3a" stroke-width="1" rx="2" opacity="0.6"/>
+  <!-- Water surface meniscus -->
+  <path d="M357 530 Q400 526 443 530" fill="none" stroke="#5a9abc" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Grit/sediment at bottom -->
+  <circle cx="375" cy="554" r="1.5" fill="#6a5a4a"/>
+  <circle cx="382" cy="556" r="1" fill="#5a4a3a"/>
+  <circle cx="390" cy="553" r="1.8" fill="#7a6a5a"/>
+  <circle cx="398" cy="556" r="1.2" fill="#6a5a4a"/>
+  <circle cx="406" cy="554" r="1" fill="#5a4a3a"/>
+  <circle cx="414" cy="556" r="1.5" fill="#6a5a4a"/>
+  <circle cx="422" cy="553" r="1.3" fill="#7a6a5a"/>
+  <circle cx="430" cy="555" r="1" fill="#5a4a3a"/>
+  <circle cx="386" cy="555" r="0.8" fill="#4a3a2a"/>
+  <circle cx="402" cy="557" r="0.7" fill="#4a3a2a"/>
+  <circle cx="418" cy="555" r="0.9" fill="#4a3a2a"/>
+
+  <!-- Graduation marks and labels -->
+  <!-- 0 mm mark -->
+  <line x1="355" y1="540" x2="375" y2="540" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="345" y="544" fill="#3a3a3a" font-size="11" text-anchor="end" font-family="sans-serif">0</text>
+
+  <!-- 10 mm mark -->
+  <line x1="355" y1="480" x2="375" y2="480" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="345" y="484" fill="#3a3a3a" font-size="11" text-anchor="end" font-family="sans-serif">10</text>
+
+  <!-- 20 mm mark -->
+  <line x1="355" y1="420" x2="375" y2="420" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="345" y="424" fill="#3a3a3a" font-size="11" text-anchor="end" font-family="sans-serif">20</text>
+
+  <!-- 30 mm mark -->
+  <line x1="355" y1="360" x2="375" y2="360" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="345" y="364" fill="#3a3a3a" font-size="11" text-anchor="end" font-family="sans-serif">30</text>
+
+  <!-- mm label -->
+  <text x="345" y="340" fill="#3a3a3a" font-size="10" text-anchor="end" font-family="sans-serif">mm</text>
+
+  <!-- Minor graduation marks -->
+  <line x1="355" y1="510" x2="368" y2="510" stroke="#3a3a3a" stroke-width="0.8" opacity="0.6"/>
+  <line x1="355" y1="450" x2="368" y2="450" stroke="#3a3a3a" stroke-width="0.8" opacity="0.6"/>
+  <line x1="355" y1="390" x2="368" y2="390" stroke="#3a3a3a" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- "Welcome to Mossville" sign in background (left side) -->
+  <!-- Sign post -->
+  <rect x="120" y="350" width="16" height="380" fill="#6b4226" stroke="#3a2010" stroke-width="1.5"/>
+  <!-- Sign board -->
+  <rect x="80" y="300" width="160" height="80" fill="#f0e8d0" stroke="#4a7a4a" stroke-width="3" rx="12"/>
+  <!-- Green rim detail -->
+  <rect x="86" y="306" width="148" height="68" fill="none" stroke="#4a7a4a" stroke-width="1.5" rx="8"/>
+  <!-- Sign text -->
+  <text x="160" y="332" fill="#2a2a2a" font-size="13" text-anchor="middle" font-family="sans-serif" font-weight="bold">Welcome to</text>
+  <text x="160" y="355" fill="#2a2a2a" font-size="16" text-anchor="middle" font-family="sans-serif" font-weight="bold">Mossville</text>
+  <!-- Roof-like cap on sign -->
+  <path d="M70 300 L160 275 L250 300" fill="#5a3a1a" stroke="#3a2010" stroke-width="2"/>
+  <line x1="70" y1="300" x2="250" y2="300" stroke="#3a2010" stroke-width="2"/>
+
+  <!-- Hattersley clock in background (right side) -->
+  <rect x="620" y="320" width="60" height="250" fill="#4a2a10" stroke="#2a1a08" stroke-width="2" rx="3"/>
+  <!-- Clock face -->
+  <circle cx="650" cy="380" r="30" fill="#f8f4ec" stroke="#2a1a08" stroke-width="2"/>
+  <circle cx="650" cy="380" r="27" fill="#f8f4ec" stroke="#3a3a3a" stroke-width="1"/>
+  <!-- Clock hands -->
+  <line x1="650" y1="380" x2="650" y2="360" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="650" y1="380" x2="665" y2="385" stroke="#1a1a1a" stroke-width="1.5"/>
+  <circle cx="650" cy="380" r="2.5" fill="#1a1a1a"/>
+  <!-- Hour markers -->
+  <circle cx="650" cy="356" r="1.5" fill="#1a1a1a"/>
+  <circle cx="674" cy="380" r="1.5" fill="#1a1a1a"/>
+  <circle cx="650" cy="404" r="1.5" fill="#1a1a1a"/>
+  <circle cx="626" cy="380" r="1.5" fill="#1a1a1a"/>
+  <!-- Glass door at bottom -->
+  <rect x="628" y="440" width="44" height="80" fill="#c8dce8" stroke="#2a1a08" stroke-width="1.5" rx="2" opacity="0.4"/>
+  <!-- Brass pendulum -->
+  <line x1="650" y1="445" x2="650" y2="500" stroke="#b8942a" stroke-width="1.5"/>
+  <ellipse cx="650" cy="505" rx="10" ry="8" fill="#c8a43a" stroke="#a0802a" stroke-width="1.5"/>
+  <!-- Clock top decoration -->
+  <path d="M618 320 L650 305 L682 320" fill="#4a2a10" stroke="#2a1a08" stroke-width="1.5"/>
+  <!-- Clock label -->
+  <text x="650" y="555" fill="#2a1a08" font-size="6" text-anchor="middle" font-family="sans-serif">HATTERSLEY CLOCKS</text>
+  <text x="650" y="563" fill="#2a1a08" font-size="5.5" text-anchor="middle" font-family="sans-serif">MOSSBROOK</text>
+
+  <!-- Dented enamel mug (upside down on a surface/shelf suggestion) -->
+  <!-- Small shelf/ledge -->
+  <rect x="540" y="620" width="80" height="8" fill="#6b4226" stroke="#3a2010" stroke-width="1"/>
+  <!-- Upside down mug -->
+  <path d="M555 620 L555 590 Q555 580 565 580 L595 580 Q605 580 605 590 L605 620" fill="#f0ece4" stroke="#3a3a3a" stroke-width="2"/>
+  <!-- Mug handle (pointing down since upside down) -->
+  <path d="M605 595 Q620 595 620 605 Q620 615 605 615" fill="none" stroke="#3a3a3a" stroke-width="2.5"/>
+  <!-- Chipped paint on mug -->
+  <ellipse cx="565" cy="600" rx="5" ry="3" fill="#5a5a5a"/>
+  <ellipse cx="590" cy="585" rx="4" ry="2" fill="#5a5a5a"/>
+  <!-- Faded text on mug -->
+  <text x="580" y="605" fill="#b0a890" font-size="5" text-anchor="middle" font-family="sans-serif" opacity="0.5">MOSSBROOK</text>
+  <text x="580" y="612" fill="#b0a890" font-size="4.5" text-anchor="middle" font-family="sans-serif" opacity="0.4">VILLAGE HALL 1978</text>
+
+  <!-- Small kettle near the mug -->
+  <path d="M545 620 Q545 600 555 595 L555 620" fill="#5a7a9a" stroke="#3a3a3a" stroke-width="1.5"/>
+  <ellipse cx="548" cy="620" rx="8" ry="3" fill="#5a7a9a" stroke="#3a3a3a" stroke-width="1"/>
+
+  <!-- Additional fog overlay for atmosphere -->
+  <ellipse cx="400" cy="200" rx="400" ry="150" fill="#ddd8d0" opacity="0.3"/>
+  <ellipse cx="100" cy="500" rx="200" ry="100" fill="#d5d0c8" opacity="0.2"/>
+  <ellipse cx="700" cy="450" rx="180" ry="90" fill="#d5d0c8" opacity="0.2"/>
+
+  <!-- Subtle rain drops -->
+  <line x1="200" y1="100" x2="198" y2="130" stroke="#a0a8b0" stroke-width="1" opacity="0.3"/>
+  <line x1="500" y1="80" x2="498" y2="110" stroke="#a0a8b0" stroke-width="1" opacity="0.3"/>
+  <line x1="300" y1="150" x2="298" y2="180" stroke="#a0a8b0" stroke-width="1" opacity="0.25"/>
+  <line x1="600" y1="120" x2="598" y2="150" stroke="#a0a8b0" stroke-width="1" opacity="0.3"/>
+  <line x1="150" y1="200" x2="148" y2="230" stroke="#a0a8b0" stroke-width="1" opacity="0.2"/>
+  <line x1="680" y1="180" x2="678" y2="210" stroke="#a0a8b0" stroke-width="1" opacity="0.25"/>
+  <line x1="350" y1="50" x2="348" y2="80" stroke="#a0a8b0" stroke-width="1" opacity="0.2"/>
+  <line x1="450" y1="160" x2="448" y2="190" stroke="#a0a8b0" stroke-width="1" opacity="0.2"/>
+
+  <!-- Artist signature "P." -->
+  <text x="760" y="785" fill="#5a5a5a" font-size="14" text-anchor="end" font-family="sans-serif" font-style="italic">P.</text>
+</svg>
