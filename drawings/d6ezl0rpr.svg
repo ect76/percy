@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#f3ecd9"/>
+  <!-- fog bands -->
+  <rect x="0" y="90" width="800" height="70" fill="#e4dcc8" opacity="0.7"/>
+  <rect x="0" y="200" width="800" height="50" fill="#e9e2cf" opacity="0.6"/>
+  <rect x="0" y="560" width="800" height="30" fill="#e4dcc8" opacity="0.5"/>
+  <!-- floor line and cobbles -->
+  <rect x="0" y="650" width="800" height="150" fill="#d9ceb2"/>
+  <g fill="#cbbf a0" stroke="#2a2420" stroke-width="3">
+    <ellipse cx="120" cy="700" rx="60" ry="22" fill="#c4b68f"/>
+    <ellipse cx="260" cy="745" rx="70" ry="24" fill="#c4b68f"/>
+    <ellipse cx="420" cy="705" rx="58" ry="20" fill="#c4b68f"/>
+    <ellipse cx="580" cy="752" rx="72" ry="22" fill="#c4b68f"/>
+    <ellipse cx="710" cy="700" rx="55" ry="20" fill="#c4b68f"/>
+  </g>
+  <line x1="0" y1="650" x2="800" y2="650" stroke="#2a2420" stroke-width="3"/>
+  <!-- shadow -->
+  <ellipse cx="420" cy="655" rx="190" ry="14" fill="#8c8068" opacity="0.5"/>
+
+  <!-- back leg -->
+  <g stroke="#2a2420" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="370,520 330,575 300,640 262,648" stroke="#b5893a" stroke-width="16"/>
+    <polyline points="370,520 330,575 300,640 262,648" stroke="#b5893a" stroke-width="16" stroke-opacity="0"/>
+  </g>
+  <g stroke="#2a2420" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="370,520 330,575 300,640 262,648"/>
+  </g>
+  <circle cx="330" cy="575" r="10" fill="#b5893a" stroke="#2a2420" stroke-width="4"/>
+  <circle cx="300" cy="640" r="8" fill="#b5893a" stroke="#2a2420" stroke-width="4"/>
+
+  <!-- front leg -->
+  <polyline points="440,520 495,575 472,640 512,646" fill="none" stroke="#b5893a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="440,520 495,575 472,640 512,646" fill="none" stroke="#2a2420" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="495" cy="575" r="10" fill="#b5893a" stroke="#2a2420" stroke-width="4"/>
+  <circle cx="472" cy="640" r="8" fill="#b5893a" stroke="#2a2420" stroke-width="4"/>
+
+  <!-- tail -->
+  <path d="M260,390 L200,350 L212,410 L196,450 L262,430 Z" fill="#f2c94c" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <ellipse cx="400" cy="440" rx="150" ry="98" fill="#4f9a5a" stroke="#2a2420" stroke-width="5"/>
+  <!-- yellow belly -->
+  <path d="M270,460 Q400,555 530,450 Q470,520 400,528 Q320,525 270,460 Z" fill="#f2c94c" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <!-- wing -->
+  <path d="M320,400 Q390,330 470,395 Q410,420 320,400 Z" fill="#f2c94c" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M340,405 Q390,370 445,398" fill="none" stroke="#2a2420" stroke-width="3"/>
+
+  <!-- brass key on back -->
+  <g stroke="#2a2420" stroke-width="4" stroke-linejoin="round">
+    <circle cx="400" cy="330" r="15" fill="#c9a24a"/>
+    <circle cx="400" cy="330" r="6" fill="#f3ecd9"/>
+    <rect x="394" y="344" width="12" height="36" fill="#c9a24a"/>
+    <rect x="406" y="360" width="10" height="7" fill="#c9a24a"/>
+    <rect x="406" y="372" width="8" height="6" fill="#c9a24a"/>
+  </g>
+
+  <!-- head -->
+  <circle cx="535" cy="360" r="58" fill="#4f9a5a" stroke="#2a2420" stroke-width="5"/>
+  <!-- crest -->
+  <path d="M500,310 Q515,268 540,302 Q548,270 566,308 Q552,314 500,310 Z" fill="#f2c94c" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <!-- beak -->
+  <path d="M586,344 L634,362 L586,378 Z" fill="#f2c94c" stroke="#2a2420" stroke-width="4" stroke-linejoin="round"/>
+  <!-- eye -->
+  <circle cx="555" cy="345" r="11" fill="#f3ecd9" stroke="#2a2420" stroke-width="4"/>
+  <circle cx="558" cy="346" r="5" fill="#2a2420"/>
+
+  <!-- rivets and seam -->
+  <g fill="#2a2420">
+    <circle cx="340" cy="470" r="3"/>
+    <circle cx="380" cy="492" r="3"/>
+    <circle cx="460" cy="492" r="3"/>
+    <circle cx="500" cy="470" r="3"/>
+  </g>
+
+  <!-- signature -->
+  <text x="40" y="50" font-family="serif" font-size="22" fill="#2a2420">P.</text>
+</svg>
