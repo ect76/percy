@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" fill="#efe7d4"/>
+  <rect x="18" y="18" width="764" height="764" fill="none" stroke="#c9bd9f" stroke-width="2"/>
+
+  <!-- window at upper left, fog beyond -->
+  <rect x="40" y="60" width="120" height="170" fill="#9ca6ab" stroke="#2a2320" stroke-width="4"/>
+  <rect x="40" y="95" width="120" height="8" fill="#b9c2c5" opacity="0.8"/>
+  <rect x="40" y="135" width="120" height="10" fill="#c8d0d2" opacity="0.7"/>
+  <rect x="40" y="180" width="120" height="12" fill="#b3bcbf" opacity="0.8"/>
+  <line x1="100" y1="60" x2="100" y2="230" stroke="#2a2320" stroke-width="4"/>
+  <path d="M40 230 Q70 214 100 230 T160 230 L160 250 L40 250 Z" fill="#6f7a7e"/>
+
+  <!-- cupboard frame -->
+  <rect x="170" y="120" width="460" height="580" fill="#7a5a3c" stroke="#2a2320" stroke-width="5"/>
+  <rect x="205" y="155" width="390" height="510" fill="#4a4450" stroke="#2a2320" stroke-width="4"/>
+
+  <!-- faint wall grain in the back panel -->
+  <path d="M230 200 V640 M280 170 V650 M340 190 V645 M520 175 V650 M570 190 V640" stroke="#3a3540" stroke-width="2" fill="none"/>
+
+  <!-- shelves -->
+  <rect x="205" y="300" width="390" height="14" fill="#9a7450" stroke="#2a2320" stroke-width="3"/>
+  <rect x="205" y="450" width="390" height="14" fill="#9a7450" stroke="#2a2320" stroke-width="3"/>
+  <rect x="205" y="600" width="390" height="14" fill="#9a7450" stroke="#2a2320" stroke-width="3"/>
+
+  <!-- dust and shadow on shelves -->
+  <ellipse cx="260" cy="302" rx="60" ry="3" fill="#5b4a3c" opacity="0.5"/>
+  <ellipse cx="500" cy="452" rx="80" ry="3" fill="#5b4a3c" opacity="0.5"/>
+  <ellipse cx="420" cy="614" rx="120" ry="4" fill="#5b4a3c" opacity="0.4"/>
+
+  <!-- the empty tin, open top -->
+  <rect x="290" y="540" width="120" height="60" rx="6" fill="#b9c3c9" stroke="#2a2320" stroke-width="4"/>
+  <rect x="290" y="562" width="120" height="18" fill="#3f5a78"/>
+  <ellipse cx="350" cy="540" rx="60" ry="9" fill="#2b2630" stroke="#2a2320" stroke-width="3"/>
+  <path d="M300 575 Q320 585 336 572" stroke="#7d8a92" stroke-width="3" fill="none"/>
+  <path d="M376 548 L392 552" stroke="#7d8a92" stroke-width="3"/>
+
+  <!-- flattened lid lying beside the tin -->
+  <ellipse cx="462" cy="592" rx="34" ry="6" fill="#9aa6ae" stroke="#2a2320" stroke-width="3"/>
+  <rect x="452" y="588" width="12" height="4" fill="#6f7b83"/>
+
+  <!-- fog-dark evening wash over the interior -->
+  <rect x="205" y="155" width="390" height="510" fill="#1d1f2b" opacity="0.35"/>
+  <rect x="170" y="120" width="460" height="580" fill="none" stroke="#2a2320" stroke-width="5"/>
+
+  <!-- ink hatching on the left side of the frame -->
+  <path d="M190 180 L190 680 M182 200 L182 660" stroke="#2a2320" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- signature P. in the lower right corner -->
+  <path d="M722 738 V762 M722 738 H731 A6 6 0 0 1 731 750 H722" stroke="#2a2320" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="736" cy="762" r="2" fill="#2a2320"/>
+</svg>
