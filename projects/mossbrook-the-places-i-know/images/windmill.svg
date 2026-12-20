@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Background paper -->
+  <rect width="800" height="800" fill="#e8e0d0"/>
+  
+  <!-- Fog atmosphere - soft grey washes -->
+  <ellipse cx="400" cy="100" rx="420" ry="120" fill="#d5d0c8" opacity="0.6"/>
+  <ellipse cx="200" cy="60" rx="200" ry="80" fill="#ccc8c0" opacity="0.4"/>
+  <ellipse cx="600" cy="80" rx="180" ry="70" fill="#ccc8c0" opacity="0.3"/>
+  
+  <!-- Distant cobbled village roofs in fog -->
+  <polygon points="50,250 120,180 190,250" fill="#8a8580" opacity="0.35"/>
+  <polygon points="150,260 230,170 310,260" fill="#7a7570" opacity="0.3"/>
+  <polygon points="620,240 700,160 780,240" fill="#8a8580" opacity="0.3"/>
+  <polygon points="700,255 760,200 820,255" fill="#7a7570" opacity="0.25"/>
+  
+  <!-- Windmill wall - stone/brick -->
+  <rect x="80" y="200" width="640" height="600" fill="#a09585" stroke="#3d3530" stroke-width="2.5"/>
+  <!-- Stone texture lines -->
+  <line x1="80" y1="260" x2="720" y2="260" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="320" x2="720" y2="320" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="380" x2="720" y2="380" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="440" x2="720" y2="440" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="500" x2="720" y2="500" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="560" x2="720" y2="560" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="620" x2="720" y2="620" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="680" x2="720" y2="680" stroke="#8a8070" stroke-width="1.5"/>
+  <line x1="80" y1="740" x2="720" y2="740" stroke="#8a8070" stroke-width="1.5"/>
+  <!-- Vertical stone joints staggered -->
+  <line x1="160" y1="200" x2="160" y2="260" stroke="#8a8070" stroke-width="1"/>
+  <line x1="320" y1="200" x2="320" y2="260" stroke="#8a8070" stroke-width="1"/>
+  <line x1="480" y1="200" x2="480" y2="260" stroke="#8a8070" stroke-width="1"/>
+  <line x1="640" y1="200" x2="640" y2="260" stroke="#8a8070" stroke-width="1"/>
+  <line x1="240" y1="260" x2="240" y2="320" stroke="#8a8070" stroke-width="1"/>
+  <line x1="400" y1="260" x2="400" y2="320" stroke="#8a8070" stroke-width="1"/>
+  <line x1="560" y1="260" x2="560" y2="320" stroke="#8a8070" stroke-width="1"/>
+  <line x1="160" y1="320" x2="160" y2="380" stroke="#8a8070" stroke-width="1"/>
+  <line x1="320" y1="320" x2="320" y2="380" stroke="#8a8070" stroke-width="1"/>
+  <line x1="480" y1="320" x2="480" y2="380" stroke="#8a8070" stroke-width="1"/>
+  <line x1="640" y1="320" x2="640" y2="380" stroke="#8a8070" stroke-width="1"/>
+  <line x1="240" y1="380" x2="240" y2="440" stroke="#8a8070" stroke-width="1"/>
+  <line x1="400" y1="380" x2="400" y2="440" stroke="#8a8070" stroke-width="1"/>
+  <line x1="560" y1="380" x2="560" y2="440" stroke="#8a8070" stroke-width="1"/>
+  
+  <!-- Windmill wall top - angled roof suggestion -->
+  <polygon points="60,200 400,120 740,200" fill="#6b5e50" stroke="#3d3530" stroke-width="2.5"/>
+  
+  <!-- Door on right side with pale light through gap -->
+  <rect x="580" y="420" width="120" height="380" fill="#4a3e35" stroke="#3d3530" stroke-width="2"/>
+  <!-- Pale light through shutter gap -->
+  <rect x="580" y="420" width="8" height="380" fill="#f5ecd0" opacity="0.9"/>
+  <rect x="580" y="420" width="4" height="380" fill="#faf5e0"/>
+  <!-- Light spill on ground -->
+  <polygon points="580,800 588,800 620,800 560,800" fill="#f5ecd0" opacity="0.5"/>
+  
+  <!-- Bumble's shadow at the door - cat silhouette -->
+  <path d="M610,790 Q615,760 620,750 Q625,740 622,730 Q618,720 620,710 L624,700 Q626,695 624,690 Q620,685 618,690 Q616,695 614,690 Q612,685 608,690 Q606,695 608,700 L612,710 Q610,720 614,730 Q610,740 608,750 Q604,760 600,790 Z" fill="#2a2520" opacity="0.7"/>
+  <!-- Cat ears -->
+  <path d="M618,690 L615,680 L620,685 Z" fill="#2a2520" opacity="0.7"/>
+  <path d="M612,690 L615,680 L610,685 Z" fill="#2a2520" opacity="0.7"/>
+  <!-- Cat tail -->
+  <path d="M600,790 Q590,770 585,760 Q580,750 582,740" fill="none" stroke="#2a2520" stroke-width="3" opacity="0.6"/>
+  
+  <!-- THE OAK WHEEL - main subject, metre-wide, standing on end against wall -->
+  <!-- Wheel center at approximately 350, 520 -->
+  <!-- Outer rim - oak colored, worn flat on one side -->
+  <ellipse cx="350" cy="520" rx="155" ry="155" fill="none" stroke="#5a4530" stroke-width="18"/>
+  <!-- Worn flat spot on rim (left side, worn down) -->
+  <path d="M195,520 A155,155 0 0,1 210,430" fill="none" stroke="#7a6545" stroke-width="12"/>
+  <path d="M195,520 A155,155 0 0,1 210,610" fill="none" stroke="#7a6545" stroke-width="12"/>
+  
+  <!-- Iron shoes riveted around the rim -->
+  <path d="M350,365 A155,155 0 0,1 430,380" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M430,380 A155,155 0 0,1 490,440" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M490,440 A155,155 0 0,1 505,520" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M505,520 A155,155 0 0,1 490,600" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M490,600 A155,155 0 0,1 430,660" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M430,660 A155,155 0 0,1 350,675" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M350,675 A155,155 0 0,1 270,660" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M270,660 A155,155 0 0,1 210,600" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M210,600 A155,155 0 0,1 195,520" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M195,520 A155,155 0 0,1 210,440" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M210,440 A155,155 0 0,1 270,380" fill="none" stroke="#3d3530" stroke-width="8"/>
+  <path d="M270,380 A155,155 0 0,1 350,365" fill="none" stroke="#3d3530" stroke-width="8"/>
+  
+  <!-- Rivets on iron shoes -->
+  <circle cx="390" cy="370" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="460" cy="405" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="500" cy="475" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="500" cy="565" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="460" cy="635" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="390" cy="670" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="310" cy="670" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="240" cy="635" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="200" cy="565" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="200" cy="475" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="240" cy="405" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  <circle cx="310" cy="370" r="4" fill="#2a2520" stroke="#1a1510" stroke-width="1"/>
+  
+  <!-- Hub - center of wheel -->
+  <circle cx="350" cy="520" r="30" fill="#6b5840" stroke="#3d3530" stroke-width="3"/>
+  <circle cx="350" cy="520" r="12" fill="#4a3e30" stroke="#3d3530" stroke-width="2"/>
+  <!-- Axle hole -->
+  <circle cx="350" cy="520" r="5" fill="#2a2520"/>
+  
+  <!-- 'Mossbrook 1902' chalked on the hub -->
+  <text x="350" y="500" fill="#d0c8b8" opacity="0.8" style="font-size:9px" text-anchor="middle">Mossbrook</text>
+  <text x="350" y="545" fill="#d0c8b8" opacity="0.8" style="font-size:9px" text-anchor="middle">1902</text>
+  
+  <!-- Spokes - 8 spokes, one broken -->
+  <!-- Spoke 1 - top -->
+  <line x1="350" y1="490" x2="350" y2="365" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 2 - top right -->
+  <line x1="371" y1="499" x2="460" y2="410" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 3 - right -->
+  <line x1="380" y1="520" x2="505" y2="520" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 4 - bottom right -->
+  <line x1="371" y1="541" x2="460" y2="630" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 5 - bottom -->
+  <line x1="350" y1="550" x2="350" y2="675" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 6 - bottom left -->
+  <line x1="329" y1="541" x2="240" y2="630" stroke="#5a4530" stroke-width="7"/>
+  <!-- Spoke 7 - LEFT - BROKEN SPOKE with dowel patch -->
+  <line x1="320" y1="520" x2="270" y2="520" stroke="#5a4530" stroke-width="7"/>
+  <!-- Broken end - jagged -->
+  <path d="M270,516 L265,520 L268,524 L263,520 L266,516 Z" fill="#5a4530"/>
+  <!-- Dowel patch - lighter wood, driven in -->
+  <rect x="240" y="516" width="35" height="8" fill="#c4a868" stroke="#8a7540" stroke-width="1" rx="1"/>
+  <!-- Dowel pegs/nails visible -->
+  <circle cx="248" cy="520" r="2" fill="#3d3530"/>
+  <circle cx="268" cy="520" r="2" fill="#3d3530"/>
+  <!-- Remaining stub of broken spoke -->
+  <line x1="220" y1="520" x2="240" y2="520" stroke="#5a4530" stroke-width="6"/>
+  <path d="M220,517 L215,520 L218,523 Z" fill="#5a4530"/>
+  
+  <!-- Spoke 8 - top left -->
+  <line x1="329" y1="499" x2="240" y2="410" stroke="#5a4530" stroke-width="7"/>
+  
+  <!-- Ground / cobbles at base -->
+  <rect x="0" y="760" width="800" height="40" fill="#7a7065"/>
+  <!-- Cobble stones -->
+  <ellipse cx="50" cy="775" rx="22" ry="12" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="100" cy="780" rx="20" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="150" cy="773" rx="23" ry="13" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="200" cy="778" rx="21" ry="11" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="255" cy="775" rx="24" ry="12" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="310" cy="780" rx="22" ry="11" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="360" cy="773" rx="20" ry="13" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="415" cy="778" rx="23" ry="12" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="470" cy="775" rx="21" ry="11" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="525" cy="780" rx="24" ry="12" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="580" cy="773" rx="20" ry="13" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="635" cy="778" rx="22" ry="11" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="690" cy="775" rx="23" ry="12" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="745" cy="780" rx="21" ry="11" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <!-- Second row of cobbles -->
+  <ellipse cx="30" cy="790" rx="20" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="75" cy="793" rx="22" ry="10" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="125" cy="790" rx="21" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="175" cy="793" rx="23" ry="10" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="228" cy="790" rx="22" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="280" cy="793" rx="20" ry="10" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="335" cy="790" rx="23" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="390" cy="793" rx="21" ry="10" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="445" cy="790" rx="22" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="500" cy="793" rx="24" ry="10" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="555" cy="790" rx="20" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="610" cy="793" rx="23" ry="10" fill="#8a8580" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="665" cy="790" rx="21" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="720" cy="793" rx="22" ry="10" fill="#8a8075" stroke="#5a5550" stroke-width="1.5"/>
+  <ellipse cx="775" cy="790" rx="20" ry="10" fill="#7a7570" stroke="#5a5550" stroke-width="1.5"/>
+  
+  <!-- Shutter on the left side of door -->
+  <rect x="555" y="430" width="30" height="180" fill="#5a4e40" stroke="#3d3530" stroke-width="2"/>
+  <!-- Shutter gap - pale light -->
+  <rect x="555" y="430" width="4" height="180" fill="#f0e8d0" opacity="0.8"/>
+  
+  <!-- Additional atmospheric fog overlay -->
+  <ellipse cx="100" cy="300" rx="150" ry="100" fill="#d5d0c8" opacity="0.15"/>
+  <ellipse cx="700" cy="350" rx="120" ry="80" fill="#d5d0c8" opacity="0.12"/>
+  
+  <!-- Vell's Seeds brass dish - small detail on the ground near wall -->
+  <!-- Flat round dish of dull brass on black iron stand -->
+  <ellipse cx="160" cy="750" rx="35" ry="8" fill="#8a7a50" stroke="#5a5040" stroke-width="2"/>
+  <rect x="150" y="750" width="20" height="15" fill="#2a2520" stroke="#1a1510" stroke-width="1.5"/>
+  <!-- Pointer on dish -->
+  <line x1="160" y1="742" x2="160" y2="750" stroke="#3d3530" stroke-width="1.5"/>
+  <!-- Dial marks -->
+  <text x="160" y="738" fill="#3d3530" opacity="0.7" style="font-size:6px" text-anchor="middle">MAX 2 LB</text>
+  
+  <!-- Windmill wall shadow from wheel -->
+  <ellipse cx="350" cy="520" rx="160" ry="160" fill="#8a7a6a" opacity="0.15"/>
+  
+  <!-- P. signature in corner -->
+  <text x="760" y="785" fill="#3d3530" opacity="0.7" style="font-size:16px" text-anchor="end">P.</text>
+  
+  <!-- Ink line border for composition -->
+  <rect x="5" y="5" width="790" height="790" fill="none" stroke="#3d3530" stroke-width="3"/>
+  
+  <!-- Additional fog wisps -->
+  <path d="M0,180 Q100,160 200,175 Q300,190 400,170 Q500,150 600,168 Q700,185 800,165" fill="none" stroke="#c5c0b8" stroke-width="2" opacity="0.3"/>
+  <path d="M0,200 Q150,185 300,195 Q450,205 600,190 Q750,175 800,185" fill="none" stroke="#c5c0b8" stroke-width="1.5" opacity="0.2"/>
+</svg>
