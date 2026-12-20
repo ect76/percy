@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f1ecdf"/>
+
+  <!-- distant sky wash and fog bands -->
+  <rect x="0" y="0" width="800" height="330" fill="#e6e1d3"/>
+  <rect x="0" y="250" width="800" height="90" fill="#f7f4ec" opacity="0.8"/>
+  <rect x="0" y="470" width="800" height="70" fill="#f7f4ec" opacity="0.7"/>
+
+  <!-- distant jet on plinth (Starling Road), faded by fog -->
+  <g opacity="0.55" stroke="#4a463e" stroke-width="2" stroke-linejoin="round">
+    <rect x="600" y="520" width="80" height="48" fill="#9b988f"/>
+    <path d="M610,520 L660,470 L700,470 L690,520 Z" fill="#fbfaf6"/>
+    <path d="M640,500 L680,498 L700,470 L650,470 Z" fill="#fbfaf6"/>
+    <path d="M662,470 L664,448 L672,448 L676,470 Z" fill="#fbfaf6"/>
+    <path d="M700,470 L725,462 L726,470 L700,478 Z" fill="#fbfaf6"/>
+    <path d="M610,488 L560,474 L560,484 L606,500 Z" fill="#fbfaf6"/>
+    <ellipse cx="640" cy="505" rx="10" ry="4" fill="#6f6b62"/>
+    <ellipse cx="668" cy="505" rx="10" ry="4" fill="#6f6b62"/>
+  </g>
+
+  <!-- distant Mossville sign (Weather Museum) -->
+  <g opacity="0.7" stroke="#3f3a32" stroke-width="2" stroke-linejoin="round">
+    <rect x="300" y="430" width="7" height="110" fill="#8a6d4f"/>
+    <path d="M292,410 L312,398 L330,410 Z" fill="#8a6d4f"/>
+    <rect x="278" y="410" width="60" height="26" rx="5" fill="#f1e8cc" stroke="#4f7a4a" stroke-width="4"/>
+    <path d="M288,423 H326 M288,428 H316" stroke="#3f3a32" stroke-width="2"/>
+    <path d="M298,535 Q306,528 314,536 Q306,540 298,535 Z" fill="#7b9a5a"/>
+  </g>
+
+  <!-- cobbled ground -->
+  <rect x="0" y="628" width="800" height="172" fill="#c9c2b1"/>
+  <g fill="#d9d3c3" stroke="#5b5549" stroke-width="2">
+    <ellipse cx="60" cy="660" rx="34" ry="13"/>
+    <ellipse cx="150" cy="664" rx="30" ry="12"/>
+    <ellipse cx="240" cy="658" rx="36" ry="13"/>
+    <ellipse cx="330" cy="668" rx="30" ry="12"/>
+    <ellipse cx="470" cy="662" rx="34" ry="13"/>
+    <ellipse cx="560" cy="668" rx="32" ry="12"/>
+    <ellipse cx="660" cy="660" rx="36" ry="13"/>
+    <ellipse cx="750" cy="666" rx="32" ry="12"/>
+    <ellipse cx="100" cy="710" rx="40" ry="15"/>
+    <ellipse cx="220" cy="722" rx="36" ry="14"/>
+    <ellipse cx="350" cy="708" rx="42" ry="15"/>
+    <ellipse cx="500" cy="724" rx="38" ry="14"/>
+    <ellipse cx="640" cy="712" rx="42" ry="15"/>
+    <ellipse cx="760" cy="728" rx="34" ry="14"/>
+    <ellipse cx="60" cy="768" rx="44" ry="16"/>
+    <ellipse cx="260" cy="776" rx="46" ry="16"/>
+    <ellipse cx="440" cy="770" rx="44" ry="15"/>
+    <ellipse cx="620" cy="780" rx="48" ry="16"/>
+  </g>
+
+  <!-- High Street Mossville post (left, mid-distance) -->
+  <g stroke="#3f3a32" stroke-width="3" stroke-linejoin="round">
+    <rect x="132" y="430" width="12" height="206" fill="#7d5f40"/>
+    <path d="M118,420 L138,402 L158,420 Z" fill="#7d5f40"/>
+    <rect x="96" y="352" width="84" height="66" rx="10" fill="#f1e8cc" stroke="#4f7a4a" stroke-width="7"/>
+    <path d="M112,372 H164 M112,382 H156 M112,392 H160" stroke="#3f3a32" stroke-width="3"/>
+    <path d="M118,350 Q138,334 158,350" fill="#7d5f40"/>
+    <path d="M122,392 V420 M156,392 V420" stroke="#b08d3a" stroke-width="3"/>
+    <path d="M122,420 q2,8 0,12 M156,420 q-2,8 0,12" stroke="#b08d3a" stroke-width="2"/>
+  </g>
+  <g fill="#6f9a52" opacity="0.9">
+    <ellipse cx="124" cy="628" rx="14" ry="6"/>
+    <ellipse cx="150" cy="632" rx="10" ry="5"/>
+    <ellipse cx="140" cy="620" rx="7" ry="4"/>
+  </g>
+
+  <!-- The Humming Stone (foreground, centre) -->
+  <!-- ground shadow -->
+  <ellipse cx="400" cy="646" rx="84" ry="14" fill="#8e8778" opacity="0.6"/>
+  <!-- stone body -->
+  <path d="M330,640 L333,552 L326,482 L338,420 L360,384 L396,366 L434,378 L460,408 L470,468 L462,548 L472,640 Z"
+        fill="#8f9293" stroke="#2e2b26" stroke-width="4" stroke-linejoin="round"/>
+  <!-- shaded side -->
+  <path d="M440,382 L460,408 L470,468 L462,548 L472,640 L448,640 L452,552 L444,470 L438,420 Z"
+        fill="#6d7172" opacity="0.85"/>
+  <!-- surface texture -->
+  <path d="M350,430 q8,-6 14,2 M360,500 q10,-4 16,4 M346,575 q8,-5 12,2 M380,460 q6,-4 10,2"
+        stroke="#4a4d4e" stroke-width="2" fill="none"/>
+  <!-- lichen patches -->
+  <g stroke="#3d4236" stroke-width="1.5">
+    <ellipse cx="358" cy="418" rx="14" ry="9" fill="#c8cc8a"/>
+    <ellipse cx="350" cy="512" rx="10" ry="7" fill="#b7c07e"/>
+    <ellipse cx="382" cy="398" rx="8" ry="5" fill="#d7d69a"/>
+    <ellipse cx="400" cy="462" rx="12" ry="8" fill="#a9b67d"/>
+    <ellipse cx="366" cy="590" rx="9" ry="6" fill="#c8cc8a"/>
+    <ellipse cx="414" cy="532" rx="7" ry="5" fill="#b7c07e"/>
+  </g>
+  <g fill="#7c8a5a">
+    <circle cx="354" cy="416" r="1.6"/><circle cx="362" cy="422" r="1.6"/><circle cx="346" cy="510" r="1.4"/>
+    <circle cx="356" cy="515" r="1.4"/><circle cx="396" cy="458" r="1.6"/><circle cx="404" cy="466" r="1.4"/>
+    <circle cx="362" cy="588" r="1.4"/><circle cx="370" cy="592" r="1.4"/>
+  </g>
+  <!-- mortared crack down the right side -->
+  <path d="M442,386 L436,430 L446,466 L438,500 L450,540 L442,580 L452,640"
+        fill="none" stroke="#2e2b26" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M442,386 L436,430 L446,466 L438,500 L450,540 L442,580 L452,640"
+        fill="none" stroke="#d8d1bc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- worn brass bolt near the base -->
+  <circle cx="384" cy="604" r="10" fill="#b8924a" stroke="#2e2b26" stroke-width="2.5"/>
+  <circle cx="384" cy="604" r="4" fill="#d9b86a" stroke="#6b5322" stroke-width="1.5"/>
+  <path d="M378,604 H390" stroke="#6b5322" stroke-width="1.5"/>
+  <!-- faded scratched 7 -->
+  <path d="M400,584 H412 L404,606" fill="none" stroke="#5a5248" stroke-width="2" opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M402,588 L409,588" stroke="#5a5248" stroke-width="1" opacity="0.4"/>
+
+  <!-- fog veil over the stone's base -->
+  <rect x="0" y="600" width="800" height="36" fill="#f1ecdf" opacity="0.35"/>
+
+  <!-- signature -->
+  <text x="0" y="0" display="none">P.</text>
+  <path d="M40,752 V772 M40,752 Q52,752 52,760 Q52,768 40,768" fill="none" stroke="#3f3a32" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="60" cy="772" r="2" fill="#3f3a32"/>
+</svg>
