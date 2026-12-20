@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d7377"/>
+      <stop offset="1" stop-color="#b9b6ac"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#f1ead9"/>
+
+  <!-- sky -->
+  <rect x="0" y="0" width="800" height="420" fill="url(#dusk)"/>
+
+  <!-- distant rooftops in fog -->
+  <path d="M250,300 L290,280 L330,300 L330,410 L250,410 Z" fill="#9ea09c" opacity="0.7"/>
+  <path d="M470,300 L510,282 L550,300 L550,410 L470,410 Z" fill="#9ea09c" opacity="0.7"/>
+
+  <!-- left cottage row -->
+  <path d="M-10,150 L340,300 L340,330 L-10,175 Z" fill="#4e5257" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M0,170 L330,320 L330,410 L0,760 Z" fill="#b59f86" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M60,330 L100,348 L100,410 L60,392 Z" fill="#f2c572" stroke="#2a2420" stroke-width="2"/>
+  <path d="M180,330 L215,345 L215,395 L180,380 Z" fill="#e7b865" stroke="#2a2420" stroke-width="2"/>
+  <path d="M20,450 L40,458 L40,520 L20,512 Z" fill="#5e4b3c" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- right cottage row -->
+  <path d="M810,170 L470,315 L470,330 L810,190 Z" fill="#4e5257" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M800,190 L470,330 L470,410 L800,740 Z" fill="#a88f78" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- lit window with armchair and blanket -->
+  <path d="M580,380 L630,358 L630,418 L580,440 Z" fill="#f6d78f" stroke="#2a2420" stroke-width="2"/>
+  <path d="M592,406 L606,400 L612,416 L620,414 L620,428 L592,432 Z" fill="#a4552b" stroke="#2a2420" stroke-width="1.5"/>
+  <path d="M596,392 L604,389 L606,404 L596,408 Z" fill="#a4552b" stroke="#2a2420" stroke-width="1.5"/>
+  <path d="M604,398 L616,394 L618,402 L606,406 Z" fill="#8c8c86" stroke="#2a2420" stroke-width="1"/>
+
+  <!-- cobbled lane -->
+  <path d="M120,800 L360,400 L440,400 L680,800 Z" fill="#8a7f70" stroke="#2a2420" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#5c5448" stroke-width="2">
+    <ellipse cx="380" cy="420" rx="10" ry="4"/>
+    <ellipse cx="410" cy="438" rx="12" ry="5"/>
+    <ellipse cx="340" cy="446" rx="11" ry="4"/>
+    <ellipse cx="372" cy="480" rx="14" ry="6"/>
+    <ellipse cx="430" cy="492" rx="13" ry="5"/>
+    <ellipse cx="320" cy="520" rx="15" ry="6"/>
+    <ellipse cx="400" cy="556" rx="18" ry="7"/>
+    <ellipse cx="480" cy="530" rx="16" ry="6"/>
+    <ellipse cx="290" cy="600" rx="22" ry="8"/>
+    <ellipse cx="410" cy="640" rx="24" ry="9"/>
+    <ellipse cx="540" cy="612" rx="22" ry="8"/>
+    <ellipse cx="220" cy="700" rx="30" ry="10"/>
+    <ellipse cx="380" cy="730" rx="32" ry="11"/>
+    <ellipse cx="560" cy="700" rx="30" ry="10"/>
+    <ellipse cx="170" cy="780" rx="36" ry="12"/>
+    <ellipse cx="450" cy="785" rx="38" ry="12"/>
+    <ellipse cx="640" cy="770" rx="34" ry="12"/>
+  </g>
+
+  <!-- fog wall closing the end of Copper Street -->
+  <rect x="318" y="296" width="164" height="168" fill="#e6e5df" opacity="0.92"/>
+  <g fill="#f3f2ee" opacity="0.8">
+    <circle cx="340" cy="330" r="34"/>
+    <circle cx="400" cy="318" r="40"/>
+    <circle cx="455" cy="340" r="32"/>
+    <circle cx="350" cy="400" r="38"/>
+    <circle cx="420" cy="420" r="44"/>
+    <circle cx="470" cy="390" r="28"/>
+  </g>
+  <g fill="#d6d5cf" opacity="0.6">
+    <circle cx="380" cy="380" r="26"/>
+    <circle cx="440" cy="452" r="22"/>
+  </g>
+
+  <!-- lamp post with glow -->
+  <circle cx="296" cy="420" r="46" fill="url(#glow)"/>
+  <line x1="296" y1="520" x2="296" y2="426" stroke="#2a2420" stroke-width="4" stroke-linecap="round"/>
+  <path d="M286,426 L306,426 L302,412 L290,412 Z" fill="#ffd98a" stroke="#2a2420" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- copper street sign post -->
+  <line x1="520" y1="560" x2="520" y2="470" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+  <rect x="500" y="462" width="34" height="14" fill="#b87333" stroke="#2a2420" stroke-width="2"/>
+
+  <!-- signature P. -->
+  <path d="M752,752 L752,774 M752,752 L760,752 A6,6 0 0 1 760,764 L752,764" fill="none" stroke="#2a2420" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="763" cy="773" r="1.8" fill="#2a2420"/>
+</svg>
