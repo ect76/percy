@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- paper -->
+  <rect x="0" y="0" width="800" height="800" fill="#ece8df"/>
+
+  <!-- wet grey sky -->
+  <rect x="0" y="0" width="800" height="300" fill="#c8ccce" opacity="0.55"/>
+  <rect x="0" y="0" width="800" height="120" fill="#b9bec1" opacity="0.4"/>
+
+  <!-- distant bell tower -->
+  <rect x="372" y="150" width="56" height="150" fill="#9a9ea2" stroke="#3a3d40" stroke-width="2"/>
+  <polygon points="366,150 400,95 434,150" fill="#7d8286" stroke="#3a3d40" stroke-width="2"/>
+  <rect x="388" y="178" width="24" height="22" fill="#4a4e52"/>
+  <line x1="400" y1="95" x2="400" y2="74" stroke="#3a3d40" stroke-width="2"/>
+
+  <!-- cottages half-lost in fog -->
+  <g opacity="0.7">
+    <rect x="150" y="235" width="110" height="70" fill="#b7aa98" stroke="#3a3d40" stroke-width="2"/>
+    <polygon points="140,238 205,186 270,238" fill="#8c7f6f" stroke="#3a3d40" stroke-width="2"/>
+    <rect x="186" y="265" width="18" height="40" fill="#6f6459"/>
+    <rect x="530" y="250" width="120" height="66" fill="#b5b0a4" stroke="#3a3d40" stroke-width="2"/>
+    <polygon points="520,253 590,200 660,253" fill="#8a847a" stroke="#3a3d40" stroke-width="2"/>
+    <rect x="570" y="278" width="20" height="38" fill="#6f6a62"/>
+  </g>
+
+  <!-- fog bands -->
+  <ellipse cx="260" cy="300" rx="340" ry="26" fill="#e3e5e4" opacity="0.7"/>
+  <ellipse cx="620" cy="330" rx="320" ry="22" fill="#e3e5e4" opacity="0.6"/>
+  <ellipse cx="400" cy="370" rx="420" ry="20" fill="#e6e7e5" opacity="0.5"/>
+
+  <!-- village green -->
+  <path d="M0 340 Q400 300 800 340 L800 720 L0 720 Z" fill="#8a9a78" opacity="0.85"/>
+  <path d="M0 340 Q400 300 800 340" fill="none" stroke="#3a3d40" stroke-width="2"/>
+
+  <!-- grass hatching -->
+  <g stroke="#55644a" stroke-width="2" stroke-linecap="round" opacity="0.7">
+    <line x1="60" y1="420" x2="66" y2="404"/>
+    <line x1="80" y1="450" x2="86" y2="433"/>
+    <line x1="120" y1="600" x2="126" y2="582"/>
+    <line x1="700" y1="430" x2="706" y2="413"/>
+    <line x1="735" y1="520" x2="741" y2="503"/>
+    <line x1="660" y1="640" x2="666" y2="622"/>
+    <line x1="150" y1="680" x2="156" y2="662"/>
+    <line x1="30" y1="560" x2="36" y2="542"/>
+  </g>
+
+  <!-- pond -->
+  <ellipse cx="400" cy="500" rx="230" ry="110" fill="#5d7377" stroke="#2a2f32" stroke-width="3"/>
+  <ellipse cx="400" cy="496" rx="200" ry="90" fill="#6f8a8c" opacity="0.7"/>
+  <ellipse cx="370" cy="478" rx="90" ry="22" fill="#a9b8b6" opacity="0.45"/>
+
+  <!-- fish rings -->
+  <g fill="none" stroke="#dfe7e6" stroke-width="2.5" stroke-linecap="round">
+    <ellipse cx="300" cy="478" rx="16" ry="5"/>
+    <ellipse cx="300" cy="478" rx="32" ry="10" opacity="0.8"/>
+    <ellipse cx="300" cy="478" rx="50" ry="16" opacity="0.55"/>
+    <ellipse cx="530" cy="540" rx="20" ry="6"/>
+    <ellipse cx="530" cy="540" rx="40" ry="12" opacity="0.8"/>
+    <ellipse cx="530" cy="540" rx="62" ry="19" opacity="0.5"/>
+    <ellipse cx="420" cy="575" rx="12" ry="4"/>
+    <ellipse cx="420" cy="575" rx="26" ry="8" opacity="0.7"/>
+  </g>
+
+  <!-- rising fish -->
+  <path d="M292 472 Q300 462 310 472 Q300 482 292 472 Z" fill="#3c4a4c"/>
+  <path d="M308 472 L318 466 L316 476 Z" fill="#3c4a4c"/>
+  <path d="M526 534 Q536 524 546 534 Q536 544 526 534 Z" fill="#3c4a4c" opacity="0.8"/>
+
+  <!-- reeds at pond edge -->
+  <g stroke="#2f3d33" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M182 520 Q178 480 186 448"/>
+    <path d="M194 524 Q196 486 190 462"/>
+    <path d="M622 480 Q628 446 620 418"/>
+    <path d="M634 486 Q640 452 636 428"/>
+    <path d="M250 586 Q246 560 252 540"/>
+  </g>
+
+  <!-- lane toward the cottage -->
+  <path d="M340 790 Q350 640 395 610 L420 610 Q455 650 462 790 Z" fill="#b3aa98" opacity="0.6" stroke="#3a3d40" stroke-width="1.5"/>
+
+  <!-- cottage desk edge -->
+  <rect x="0" y="716" width="800" height="84" fill="#7a6048"/>
+  <line x1="0" y1="716" x2="800" y2="716" stroke="#3b2c20" stroke-width="3"/>
+
+  <!-- The Spoon tin -->
+  <rect x="580" y="668" width="150" height="48" rx="6" fill="#5f7150" stroke="#2a2f22" stroke-width="2.5"/>
+  <rect x="580" y="668" width="150" height="10" rx="4" fill="#71845f" stroke="#2a2f22" stroke-width="2"/>
+  <line x1="590" y1="690" x2="610" y2="688" stroke="#c9ccc6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="640" y1="703" x2="668" y2="699" stroke="#c9ccc6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="700" y1="684" x2="712" y2="683" stroke="#c9ccc6" stroke-width="2" stroke-linecap="round"/>
+  <text x="655" y="700" fill="#e8e4d6" font-size="9" text-anchor="middle">EARL GREY LOOSE LEAF</text>
+
+  <!-- pencil on desk -->
+  <line x1="60" y1="750" x2="250" y2="736" stroke="#c9a24a" stroke-width="7" stroke-linecap="round"/>
+  <line x1="60" y1="750" x2="250" y2="736" stroke="#2a2f32" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  <polygon points="250,736 262,734 260,740" fill="#c9b49a"/>
+
+  <!-- signature -->
+  <text x="30" y="780" fill="#2a2f32" font-size="20">P.</text>
+</svg>
