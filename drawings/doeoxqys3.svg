@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9d3d6"/>
+      <stop offset="0.6" stop-color="#e4e9e8"/>
+      <stop offset="1" stop-color="#f1f3ef"/>
+    </linearGradient>
+  </defs>
+
+  <!-- paper and fog -->
+  <rect x="0" y="0" width="800" height="800" fill="url(#fog)"/>
+  <ellipse cx="160" cy="120" rx="200" ry="30" fill="#ffffff" opacity="0.5"/>
+  <ellipse cx="640" cy="90" rx="220" ry="28" fill="#ffffff" opacity="0.5"/>
+  <ellipse cx="400" cy="740" rx="420" ry="40" fill="#ffffff" opacity="0.35"/>
+
+  <!-- building facade -->
+  <rect x="90" y="150" width="620" height="570" fill="#d9c6a5" stroke="#222" stroke-width="3"/>
+  <line x1="90" y1="640" x2="710" y2="640" stroke="#222" stroke-width="2"/>
+  <!-- brick hints -->
+  <g stroke="#a8906c" stroke-width="1.5" fill="none">
+    <path d="M90 180 H710 M90 200 H710"/>
+    <path d="M90 620 H710"/>
+    <path d="M130 200 V230 M190 200 V230 M250 200 V230 M310 200 V230 M370 200 V230 M430 200 V230 M490 200 V230 M550 200 V230 M610 200 V230 M670 200 V230"/>
+  </g>
+
+  <!-- sign board (blank) -->
+  <rect x="150" y="168" width="500" height="40" fill="#3b2d24" stroke="#222" stroke-width="2"/>
+  <rect x="160" y="176" width="480" height="24" fill="none" stroke="#c9a46a" stroke-width="1.5"/>
+
+  <!-- window interior -->
+  <rect x="180" y="350" width="440" height="280" fill="#5a4636" stroke="#222" stroke-width="3"/>
+  <rect x="180" y="350" width="440" height="280" fill="#3e2f24" opacity="0.35"/>
+
+  <!-- calendar with ringed date -->
+  <rect x="300" y="368" width="70" height="88" fill="#f1e6cc" stroke="#222" stroke-width="2"/>
+  <rect x="300" y="368" width="70" height="16" fill="#9b6b3c" stroke="#222" stroke-width="1.5"/>
+  <circle cx="335" cy="420" r="14" fill="none" stroke="#b5442e" stroke-width="2.5"/>
+  <circle cx="335" cy="420" r="9" fill="none" stroke="#b5442e" stroke-width="2"/>
+
+  <!-- shelves -->
+  <rect x="180" y="460" width="440" height="12" fill="#8a6a4a" stroke="#222" stroke-width="2"/>
+  <rect x="180" y="560" width="440" height="12" fill="#8a6a4a" stroke="#222" stroke-width="2"/>
+
+  <!-- loaves on top shelf -->
+  <g stroke="#222" stroke-width="2" fill="#c98a3e">
+    <ellipse cx="240" cy="438" rx="40" ry="22"/>
+    <ellipse cx="330" cy="438" rx="40" ry="22"/>
+    <ellipse cx="420" cy="438" rx="40" ry="22"/>
+    <ellipse cx="510" cy="438" rx="40" ry="22"/>
+  </g>
+  <g stroke="#7a4f22" stroke-width="2" fill="none">
+    <path d="M220 432 Q240 420 260 432"/>
+    <path d="M310 432 Q330 420 350 432"/>
+    <path d="M400 432 Q420 420 440 432"/>
+    <path d="M490 432 Q510 420 530 432"/>
+  </g>
+
+  <!-- rolls and buns on lower shelf -->
+  <g stroke="#222" stroke-width="2" fill="#d9a35a">
+    <circle cx="230" cy="540" r="18"/>
+    <circle cx="270" cy="540" r="18"/>
+    <circle cx="310" cy="540" r="18"/>
+    <circle cx="380" cy="540" r="18"/>
+    <circle cx="420" cy="540" r="18"/>
+  </g>
+
+  <!-- star biscuit cutter -->
+  <polygon points="520,520 527,535 543,536 531,546 535,562 520,553 505,562 509,546 497,536 513,535" fill="#b9bfc2" stroke="#222" stroke-width="2"/>
+
+  <!-- peel leaning in the window -->
+  <line x1="230" y1="640" x2="292" y2="392" stroke="#8b6b4a" stroke-width="9" stroke-linecap="round"/>
+  <g transform="rotate(-12 296 378)">
+    <path d="M270 380 Q296 340 322 380 L318 418 Q296 430 274 418 Z" fill="#e8dcc0" stroke="#222" stroke-width="2"/>
+    <path d="M280 395 Q296 388 310 395" fill="none" stroke="#7a5a3a" stroke-width="2"/>
+  </g>
+
+  <!-- striped awning -->
+  <g stroke="#222" stroke-width="2">
+    <rect x="100" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="150" y="220" width="50" height="80" fill="#f4ead5"/>
+    <rect x="200" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="250" y="220" width="50" height="80" fill="#f4ead5"/>
+    <rect x="300" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="350" y="220" width="50" height="80" fill="#f4ead5"/>
+    <rect x="400" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="450" y="220" width="50" height="80" fill="#f4ead5"/>
+    <rect x="500" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="550" y="220" width="50" height="80" fill="#f4ead5"/>
+    <rect x="600" y="220" width="50" height="80" fill="#b5442e"/>
+    <rect x="650" y="220" width="50" height="80" fill="#f4ead5"/>
+  </g>
+  <!-- scalloped valance -->
+  <g stroke="#222" stroke-width="2">
+    <path d="M100 300 A25 25 0 0 0 150 300 Z" fill="#b5442e"/>
+    <path d="M150 300 A25 25 0 0 0 200 300 Z" fill="#f4ead5"/>
+    <path d="M200 300 A25 25 0 0 0 250 300 Z" fill="#b5442e"/>
+    <path d="M250 300 A25 25 0 0 0 300 300 Z" fill="#f4ead5"/>
+    <path d="M300 300 A25 25 0 0 0 350 300 Z" fill="#b5442e"/>
+    <path d="M350 300 A25 25 0 0 0 400 300 Z" fill="#f4ead5"/>
+    <path d="M400 300 A25 25 0 0 0 450 300 Z" fill="#b5442e"/>
+    <path d="M450 300 A25 25 0 0 0 500 300 Z" fill="#f4ead5"/>
+    <path d="M500 300 A25 25 0 0 0 550 300 Z" fill="#b5442e"/>
+    <path d="M550 300 A25 25 0 0 0 600 300 Z" fill="#f4ead5"/>
+    <path d="M600 300 A25 25 0 0 0 650 300 Z" fill="#b5442e"/>
+    <path d="M650 300 A25 25 0 0 0 700 300 Z" fill="#f4ead5"/>
+  </g>
+  <line x1="100" y1="220" x2="700" y2="220" stroke="#222" stroke-width="3"/>
+
+  <!-- window frame -->
+  <rect x="180" y="350" width="440" height="280" fill="none" stroke="#222" stroke-width="4"/>
+  <line x1="400" y1="350" x2="400" y2="630" stroke="#222" stroke-width="3"/>
+
+  <!-- step and cobbles -->
+  <rect x="90" y="640" width="620" height="16" fill="#b7a58a" stroke="#222" stroke-width="2"/>
+  <g stroke="#222" stroke-width="1.5" fill="#a9a59c">
+    <ellipse cx="130" cy="690" rx="34" ry="16"/>
+    <ellipse cx="200" cy="688" rx="36" ry="16"/>
+    <ellipse cx="275" cy="692" rx="34" ry="15"/>
+    <ellipse cx="350" cy="688" rx="36" ry="16"/>
+    <ellipse cx="430" cy="692" rx="34" ry="16"/>
+    <ellipse cx="505" cy="688" rx="36" ry="16"/>
+    <ellipse cx="580" cy="692" rx="34" ry="15"/>
+    <ellipse cx="655" cy="688" rx="34" ry="16"/>
+    <ellipse cx="100" cy="740" rx="38" ry="18" fill="#8f8b84"/>
+    <ellipse cx="180" cy="745" rx="36" ry="17" fill="#b2aea5"/>
+    <ellipse cx="260" cy="738" rx="38" ry="18" fill="#8f8b84"/>
+    <ellipse cx="345" cy="746" rx="36" ry="17" fill="#b2aea5"/>
+    <ellipse cx="425" cy="738" rx="38" ry="18" fill="#8f8b84"/>
+    <ellipse cx="510" cy="745" rx="36" ry="17" fill="#b2aea5"/>
+    <ellipse cx="590" cy="738" rx="38" ry="18" fill="#8f8b84"/>
+    <ellipse cx="690" cy="745" rx="40" ry="18" fill="#b2aea5"/>
+    <ellipse cx="150" cy="785" rx="40" ry="14" fill="#8f8b84"/>
+    <ellipse cx="300" cy="790" rx="42" ry="14" fill="#b2aea5"/>
+    <ellipse cx="460" cy="785" rx="40" ry="14" fill="#8f8b84"/>
+    <ellipse cx="620" cy="790" rx="42" ry="14" fill="#b2aea5"/>
+  </g>
+
+  <!-- fog veil over the cobbles -->
+  <rect x="0" y="640" width="800" height="160" fill="#ffffff" opacity="0.18"/>
+
+  <!-- signature -->
+  <text x="760" y="780" font-size="22" fill="#222" text-anchor="end">P.</text>
+</svg>
