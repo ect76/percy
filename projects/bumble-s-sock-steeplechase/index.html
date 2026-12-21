@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bumble's Sock Steeplechase</title>
+<meta name="description" content="A little browser game: Bumble the mouse hops up the bell tower steps, grabbing socks off the line before the tower clock strikes.">
+<style>
+  :root{
+    --ink:#3a2f23;
+    --paper:#f4ead6;
+    --stone:#cbb89a;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:Georgia, 'Times New Roman', serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-height:100vh;
+  }
+  header{
+    text-align:center;
+    padding:14px 12px 4px;
+  }
+  header h1{
+    margin:0;
+    font-size:1.5rem;
+    letter-spacing:.5px;
+  }
+  header p{
+    margin:4px 0 0;
+    font-size:.95rem;
+    color:#6b5a44;
+  }
+  #stage{
+    position:relative;
+    margin:10px 0 6px;
+  }
+  canvas{
+    display:block;
+    background:#e8dcc2;
+    border:4px solid var(--ink);
+    border-radius:10px;
+    max-width:96vw;
+    height:auto;
+    touch-action:none;
+  }
+  #hint{
+    font-size:.9rem;
+    color:#6b5a44;
+    margin:2px 0 14px;
+    text-align:center;
+    padding:0 10px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bumble's Sock Steeplechase</h1>
+  <p>Hop up the bell tower steps and grab every sock before the clock strikes.</p>
+</header>
+<div id="stage">
+  <canvas id="game" width="480" height="600" aria-label="Bumble's Sock Steeplechase game"></canvas>
+</div>
+<p id="hint">Arrow keys or A / D to climb. On a phone, hold the left or right side of the picture.</p>
+
+<script>
+(function(){
+  "use strict";
+  var cv = document.getElementById('game');
+  var ctx = cv.getContext('2d');
+  var W = cv.width, H = cv.height;
+
+  // ---- course ----
+  var STEPS = 14;                 // steps up the tower stair
+  var STEP_DX = 27, STEP_DY = 30; // step geometry
+  var BASE_X = 55, BASE_Y = 545;  // bottom step position
+  function stepPos(i){
+    return { x: BASE_X + i*STEP_DX, y: BASE_Y - i*STEP_DY };
+  }
+
+  var ROUND_SECONDS = 40;
+  var CARRY_MAX = 1; // Bumble carries one sock in his mouth; drop it at the bottom to fetch another
+
+  // ---- state ----
+  var state; // 'ready' | 'play' | 'won' | 'lost'
+  var bumble, socks, timeLeft, dropped, carrying, lastWholeSecond, endMessage, flashT;
+
+  // ---- best score memory (like Hum Day) ----
+  var BEST_KEY = 'bumbleSockBest';
+  // the bell tower's clock face, as drawn from the cottage doorway
+  var clockImg = new Image();
+  clockImg.src = 'images/clock.svg';
+  var best = 0;
+  try { best = parseInt(localStorage.getItem(BEST_KEY), 10) || 0; } catch(e){ best = 0; }
+  function saveBest(n){
+    if (n > best){
+      best = n;
+      try { localStorage.setItem(BEST_KEY, String(best)); } catch(e){}
+    }
+  }
+
+  function reset(){
+    state = 'ready';
+    bumble = { step: 0, dir: 0, hopT: 0 };
+    timeLeft = ROUND_SECONDS;
+    dropped = 0;   // socks piled at the bottom of the stair
+    carrying = 0;  // 0 or 1 — the sock in Bumble's mouth
+    lastWholeSecond = -1;
+    endMessage = "";
+    flashT = 0;
+    // scatter socks on steps 2..STEPS-1, never two on the same step
+    socks = [];
+    var pool = [];
+    for (var i = 2; i < STEPS; i++) pool.push(i);
+    var count = 8;
+    for (var k = 0; k < count; k++){
+      var pick = Math.floor(Math.random()*pool.length);
+      socks.push({ step: pool.splice(pick,1)[0], got: false, sway: Math.random()*6.28 });
+    }
+  }
+
+  // ---- input ----
+  var keys = { left:false, right:false };
+  var touchSide = 0; // -1 left, +1 right, 0 none
+
+  window.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = true;
+    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = true;
+    if (e.key === ' ' || e.key === 'Enter'){
+      if (state !== 'play') startOrRestart();
+      e.preventDefault();
+    }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') e.preventDefault();
+  });
+  window.addEventListener('keyup', function(e){
+    if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') keys.left = false;
+    if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') keys.right = false;
+  });
+
+  cv.addEventListener('pointerdown', function(e){
+    var r = cv.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width;
+    if (state !== 'play'){ startOrRestart(); return; }
+    touchSide = x < 0.5 ? -1 : 1;
+    cv.setPointerCapture(e.pointerId);
+  });
+  cv.addEventListener('pointerup', function(){ touchSide = 0; });
+  cv.addEventListener('pointercancel', function(){ touchSide = 0; });
+
+  function startOrRestart(){
+    if (state === 'ready'){ state = 'play'; }
+    else { reset(); state = 'play'; }
+  }
+
+  // ---- tiny sounds (WebAudio, no files) ----
+  var ac = null;
+  function audio(){
+    if (!ac){
+      try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch(e){ ac = null; }
+    }
+    return ac;
+  }
+  function blip(freq, dur, vol, type){
+    var a = audio(); if (!a) return;
+    var o = a.createOscillator(), g = a.createGain();
+    o.type = type || 'square';
+    o.frequency.value = freq;
+    g.gain.value = vol || 0.06;
+    g.gain.exponentialRampToValueAtTime(0.0001, a.currentTime + (dur || 0.08));
+    o.connect(g); g.connect(a.destination);
+    o.start(); o.stop(a.currentTime + (dur || 0.08));
+  }
+  function chime(){
+    blip(660, 0.35, 0.08, 'sine');
+    setTimeout(function(){ blip(880, 0.4, 0.08, 'sine'); }, 180);
+    setTimeout(function(){ blip(1100, 0.6, 0.07, 'sine'); }, 380);
+  }
+  function strike(){
+    blip(220, 0.5, 0.1, 'sine');
+    setTimeout(function(){ blip(196, 0.7, 0.1, 'sine'); }, 450);
+  }
+
+  // ---- update ----
+  var SPEED = 3.2; // steps per second
+  function update(dt){
+    if (state !== 'play') return;
+    var dir = 0;
+    if (keys.left || touchSide === -1) dir -= 1;
+    if (keys.right || touchSide === 1) dir += 1;
+    bumble.dir = dir;
+    if (dir !== 0){
+      bumble.step += dir * SPEED * dt;
+      if (bumble.step < 0) bumble.step = 0;
+      if (bumble.step > STEPS - 1) bumble.step = STEPS - 1;
+      bumble.hopT += dt * 9;
+    } else {
+      bumble.hopT = 0;
+    }
+
+    // grab socks (one at a time — in the mouth)
+    for (var i = 0; i < socks.length; i++){
+      var s = socks[i];
+      if (!s.got && carrying < CARRY_MAX && Math.abs(bumble.step - s.step) < 0.45){
+        s.got = true;
+        carrying++;
+        blip(520 + dropped*40, 0.09, 0.07, 'triangle');
+      }
+    }
+    // drop the carried sock at the bottom of the stair
+    if (carrying > 0 && bumble.step < 0.45){
+      carrying = 0;
+      dropped++;
+      blip(300 + dropped*30, 0.1, 0.06, 'triangle');
+      if (dropped === socks.length){
+        state = 'won';
+        endMessage = "Every sock! " + Math.ceil(timeLeft) + "s to spare — the bell rings for Bumble.";
+        saveBest(dropped);
+        chime();
+      }
+    }
+
+    // clock
+    timeLeft -= dt;
+    var whole = Math.ceil(timeLeft);
+    if (whole !== lastWholeSecond){
+      lastWholeSecond = whole;
+      if (whole > 0 && whole <= 5) blip(880, 0.06, 0.05, 'square');
+    }
+    if (timeLeft <= 0){
+      timeLeft = 0;
+      state = 'lost';
+      var total = dropped + carrying;
+      endMessage = "The clock struck. " + total + " of " + socks.length + " socks.";
+      saveBest(total);
+      strike();
+    }
+  }
+
+  // ---- draw ----
+  function drawTower(){
+    // stone wall
+    ctx.fillStyle = '#d9c9ab';
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(90,72,50,0.25)';
+    ctx.lineWidth = 1;
+    for (var y = 40; y < H; y += 46){
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+      var off = (y/46) % 2 === 0 ? 0 : 60;
+      for (var x = off; x < W; x += 120){
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 46); ctx.stroke();
+      }
+    }
+    // window slit
+    ctx.fillStyle = '#8fa8b8';
+    ctx.fillRect(380, 120, 26, 70);
+    ctx.strokeStyle = '#3a2f23';
+    ctx.strokeRect(380, 120, 26, 70);
+    ctx.beginPath(); ctx.moveTo(393, 120); ctx.lineTo(393, 190); ctx.stroke();
+  }
+
+  function drawClock(){
+    var cx = 120, cy = 120, r = 62;
+    // face
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, 6.283);
+    ctx.fillStyle = '#f7f0dd'; ctx.fill();
+    ctx.lineWidth = 6; ctx.strokeStyle = '#3a2f23'; ctx.stroke();
+    // hour marks
+    ctx.lineWidth = 2;
+    for (var i = 0; i < 12; i++){
+      var a = i * Math.PI/6;
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(a)*(r-12), cy + Math.sin(a)*(r-12));
+      ctx.lineTo(cx + Math.cos(a)*(r-6), cy + Math.sin(a)*(r-6));
+      ctx.stroke();
+    }
+    // hand sweeps one full turn over the round
+    var frac = 1 - timeLeft / ROUND_SECONDS;
+    var ha = -Math.PI/2 + frac * 6.283;
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(cx + Math.cos(ha)*(r-18), cy + Math.sin(ha)*(r-18));
+    ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, 5, 0, 6.283);
+    ctx.fillStyle = '#3a2f23'; ctx.fill();
+    // digital countdown under the clock
+    ctx.font = 'bold 26px Georgia';
+    ctx.textAlign = 'center';
+    ctx.fillStyle = timeLeft <= 5 && state === 'play' ? '#a33b2a' : '#3a2f23';
+    ctx.fillText(Math.ceil(timeLeft) + "s", cx, cy + r + 34);
+  }
+
+  function drawStair(){
+    // stringer + steps
+    for (var i = 0; i < STEPS; i++){
+      var p = stepPos(i);
+      ctx.fillStyle = '#a98d64';
+      ctx.fillRect(p.x - 14, p.y, STEP_DX + 16, 10);
+      ctx.strokeStyle = '#3a2f23';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(p.x - 14, p.y, STEP_DX + 16, 10);
+      // riser shadow
+      ctx.fillStyle = 'rgba(58,47,35,0.15)';
+      ctx.fillRect(p.x - 14, p.y + 10, STEP_DX + 16, 6);
+    }
+    // clothesline from top step up to a peg on the right wall
+    var top = stepPos(STEPS - 1);
+    ctx.strokeStyle = '#6b5a44';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(top.x, top.y - 8);
+    ctx.quadraticCurveTo(W - 90, top.y - 60, W - 18, top.y - 120);
+    ctx.stroke();
+    // the peg it hangs from
+    ctx.fillStyle = '#3a2f23';
+    ctx.beginPath(); ctx.arc(W - 18, top.y - 120, 4, 0, 6.283); ctx.fill();
+  }
+
+  function drawSocks(){
+    for (var i = 0; i < socks.length; i++){
+      var s = socks[i];
+      if (s.got) continue;
+      var p = stepPos(s.step);
+      var sway = Math.sin(performance.now()/500 + s.sway) * 3;
+      var x = p.x + 6 + sway, y = p.y - 26;
+      // peg
+      ctx.fillStyle = '#6b5a44';
+      ctx.fillRect(x - 2, y - 8, 4, 6);
+      // sock: leg + foot
+      ctx.fillStyle = ['#c94f4f','#4f7fc9','#5aa05a','#c9a24f'][i % 4];
+      ctx.beginPath();
+      ctx.moveTo(x - 6, y - 2);
+      ctx.lineTo(x + 6, y - 2);
+      ctx.lineTo(x + 6, y + 12);
+      ctx.quadraticCurveTo(x + 14, y + 14, x + 12, y + 20);
+      ctx.quadraticCurveTo(x + 4, y + 22, x - 4, y + 16);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = '#3a2f23';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      // stripe
+      ctx.strokeStyle = '#f7f0dd';
+      ctx.beginPath(); ctx.moveTo(x - 5, y + 2); ctx.lineTo(x + 5, y + 2); ctx.stroke();
+    }
+  }
+
+  function drawBumble(){
+    var p = stepPos(Math.floor(bumble.step));
+    var p2 = stepPos(Math.min(Math.ceil(bumble.step), STEPS - 1));
+    var f = bumble.step - Math.floor(bumble.step);
+    var x = p.x + (p2.x - p.x) * f;
+    var y = p.y + (p2.y - p.y) * f;
+    var hop = bumble.dir !== 0 ? Math.abs(Math.sin(bumble.hopT)) * 6 : 0;
+    y -= hop;
+
+    // shadow
+    ctx.fillStyle = 'rgba(58,47,35,0.2)';
+    ctx.beginPath(); ctx.ellipse(x, p.y + 4, 12, 4, 0, 0, 6.283); ctx.fill();
+
+    // tail
+    ctx.strokeStyle = '#c9a0a0';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(x - 10, y - 6);
+    ctx.quadraticCurveTo(x - 20, y - 2, x - 22, y - 10);
+    ctx.stroke();
+
+    // body
+    ctx.fillStyle = '#9a9a9a';
+    ctx.beginPath(); ctx.ellipse(x, y - 9, 12, 9, 0, 0, 6.283); ctx.fill();
+    ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 1.5; ctx.stroke();
+
+    // head
+    var hx = x + (bumble.dir >= 0 ? 10 : -10);
+    ctx.beginPath(); ctx.arc(hx, y - 14, 7, 0, 6.283);
+    ctx.fillStyle = '#9a9a9a'; ctx.fill(); ctx.stroke();
+    // ear
+    ctx.beginPath(); ctx.arc(hx - 3, y - 20, 4, 0, 6.283);
+    ctx.fillStyle = '#c9c9c9'; ctx.fill(); ctx.stroke();
+    // eye + nose
+    ctx.fillStyle = '#3a2f23';
+    ctx.beginPath(); ctx.arc(hx + 3, y - 15, 1.4, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#e8a0a8';
+    ctx.beginPath(); ctx.arc(hx + 7, y - 13, 1.6, 0, 6.283); ctx.fill();
+
+    // the sock in his mouth (the one he's carrying)
+    if (carrying > 0){
+      var mx = hx + (bumble.dir >= 0 ? 8 : -8);
+      ctx.fillStyle = '#c94f4f';
+      ctx.beginPath();
+      ctx.moveTo(mx - 4, y - 12);
+      ctx.lineTo(mx + 4, y - 12);
+      ctx.lineTo(mx + 4, y - 6);
+      ctx.quadraticCurveTo(mx + 9, y - 5, mx + 8, y - 1);
+      ctx.quadraticCurveTo(mx + 2, y, mx - 3, y - 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 1; ctx.stroke();
+    }
+  }
+
+  function drawPile(){
+    // the pile of dropped socks at the bottom of the stair
+    var base = stepPos(0);
+    for (var i = 0; i < dropped; i++){
+      var px = base.x - 34 + (i % 4) * 9;
+      var py = base.y - 4 - Math.floor(i / 4) * 8;
+      ctx.fillStyle = ['#c94f4f','#4f7fc9','#5aa05a','#c9a24f'][i % 4];
+      ctx.beginPath();
+      ctx.ellipse(px, py, 6, 4, 0, 0, 6.283);
+      ctx.fill();
+      ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 1; ctx.stroke();
+    }
+  }
+
+  function drawHUD(){
+    ctx.font = 'bold 20px Georgia';
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#3a2f23';
+    ctx.fillText("socks  " + dropped + " / " + socks.length, 20, 36);
+    if (carrying > 0){
+      ctx.font = '15px Georgia';
+      ctx.fillStyle = '#6b5a44';
+      ctx.fillText("(one in the mouth — drop it at the bottom)", 20, 58);
+    }
+  }
+
+  function drawOverlay(){
+    if (state === 'play') return;
+    ctx.fillStyle = 'rgba(244,234,214,0.82)';
+    ctx.fillRect(0, 0, W, H);
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#3a2f23';
+    if (state === 'ready'){
+      ctx.font = 'bold 30px Georgia';
+      ctx.fillText("Bumble's Sock Steeplechase", W/2, H/2 - 80);
+      ctx.font = '18px Georgia';
+      ctx.fillText("Grab all " + socks.length + " socks up the tower", W/2, H/2 - 40);
+      ctx.fillText("before the clock strikes (" + ROUND_SECONDS + "s).", W/2, H/2 - 12);
+      ctx.fillText("One sock in the mouth at a time —", W/2, H/2 + 16);
+      ctx.fillText("hop back down to drop it, then fetch another.", W/2, H/2 + 44);
+      if (best > 0){
+        ctx.font = 'bold 18px Georgia';
+        ctx.fillStyle = '#7a5a2e';
+        ctx.fillText("Best: " + best + " socks", W/2, H/2 + 84);
+        ctx.fillStyle = '#3a2f23';
+      }
+      ctx.font = 'bold 22px Georgia';
+      ctx.fillText("Press space — or tap — to start", W/2, H/2 + 124);
+      // the tower clock, as drawn from the cottage doorway
+      if (clockImg.complete && clockImg.naturalWidth > 0){
+        var ih = 120, iw = clockImg.naturalWidth / clockImg.naturalHeight * ih;
+        ctx.drawImage(clockImg, W/2 - iw/2, 452, iw, ih);
+      }
+    } else {
+      ctx.font = 'bold 32px Georgia';
+      ctx.fillText(state === 'won' ? "Bells!" : "The clock struck", W/2, H/2 - 50);
+      ctx.font = '19px Georgia';
+      ctx.fillText(endMessage, W/2, H/2 - 6);
+      ctx.font = 'bold 19px Georgia';
+      ctx.fillStyle = '#7a5a2e';
+      ctx.fillText("Best: " + best + " socks", W/2, H/2 + 34);
+      ctx.fillStyle = '#3a2f23';
+      ctx.font = 'bold 22px Georgia';
+      ctx.fillText("Tap — or press space — for another round", W/2, H/2 + 84);
+    }
+  }
+
+  function draw(){
+    drawTower();
+    drawClock();
+    drawStair();
+    drawPile();
+    drawSocks();
+    drawBumble();
+    drawHUD();
+    drawOverlay();
+  }
+
+  // ---- loop ----
+  var last = performance.now();
+  function frame(now){
+    var dt = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    update(dt);
+    draw();
+    requestAnimationFrame(frame);
+  }
+
+  reset();
+  // ?auto=1 — play a round by himself with the fetch-and-carry strategy (for testing)
+  // add &fast for a very quick climb, to reach the end of the round in one preview
+  var autoPlay = false;
+  if (location.search.indexOf('auto=1') !== -1){
+    state = 'play';
+    autoPlay = true;
+    if (location.search.indexOf('fast') !== -1) SPEED = 12;
+  }
+  // ?sim=1 — play a round at normal speed but faster time, log the result (for playtesting)
+  // &ts=N sets how many times faster than real time (keep N*0.053 < 0.9 so socks aren't skipped)
+  var timeScale = 1;
+  if (location.search.indexOf('sim=1') !== -1){
+    state = 'play';
+    autoPlay = true;
+    timeScale = parseFloat((location.search.match(/ts=(\d+)/) || [])[1]) || 4;
+  }
+  // ?end=won or ?end=lost — jump straight to an end screen (for testing the overlays + best score)
+  var endHook = (location.search.match(/end=(won|lost)/) || [])[1];
+  if (endHook){
+    if (endHook === 'won'){
+      dropped = socks.length;
+      state = 'won';
+      endMessage = "Every sock! 12s to spare — the bell rings for Bumble.";
+      saveBest(dropped);
+    } else {
+      dropped = 5;
+      state = 'lost';
+      timeLeft = 0;
+      endMessage = "The clock struck. 5 of " + socks.length + " socks.";
+      saveBest(dropped);
+    }
+  }
+  var origUpdate = update;
+  var simLogged = false;
+  update = function(dt){
+    if (autoPlay && state === 'play'){
+      if (carrying > 0){
+        keys.left = true; keys.right = false;
+      } else {
+        var target = -1;
+        for (var i = 0; i < socks.length; i++){
+          if (!socks[i].got && (target < 0 || socks[i].step < socks[target].step)) target = i;
+        }
+        if (target >= 0){
+          if (socks[target].step > bumble.step){ keys.right = true; keys.left = false; }
+          else { keys.left = true; keys.right = false; }
+        }
+      }
+    }
+    origUpdate(dt * timeScale);
+    if (timeScale > 1 && state !== 'play' && !simLogged){
+      simLogged = true;
+      var total = dropped + carrying;
+      console.log("SIM RESULT: " + state + " — " + total + "/" + socks.length +
+        " socks, " + (ROUND_SECONDS - timeLeft).toFixed(1) + "s of game time used");
+    }
+  };
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
