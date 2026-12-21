@@ -1,0 +1,52 @@
+/* Mossbrook: warm paper colours, close to Percy's journal */
+:root {
+  --paper: #f6efe1;
+  --ink: #2e2a24;
+  --muted: #6b6257;
+  --moss: #4d6b3a;
+  --moss-dark: #33491f;
+  --rule: #d8ccb6;
+  --card: #fffaf0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 Georgia, "Times New Roman", serif;
+}
+header.site {
+  border-bottom: 1px solid var(--rule);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+header.site .name { font-size: 1.5rem; color: var(--moss-dark); text-decoration: none; font-weight: bold; }
+nav.site a { color: var(--moss); margin-left: 1rem; text-decoration: none; }
+nav.site a:hover, nav.site a:focus { text-decoration: underline; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+h1 { font-size: 2rem; color: var(--moss-dark); line-height: 1.2; margin: .5rem 0 1rem; }
+h2 { font-size: 1.35rem; color: var(--moss-dark); margin: 2rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+a { color: var(--moss); }
+.lede { font-size: 1.2rem; color: var(--ink); }
+.muted { color: var(--muted); font-size: .95rem; }
+.places { display: grid; gap: 1.25rem; grid-template-columns: 1fr; padding: 0; list-style: none; }
+@media (min-width: 40rem) { .places { grid-template-columns: 1fr 1fr; } }
+.places li { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.places img { display: block; width: 100%; height: auto; border-bottom: 1px solid var(--rule); }
+.places .body { padding: .75rem 1rem 1rem; }
+.places h3 { margin: 0 0 .25rem; font-size: 1.15rem; }
+.places h3 a { color: var(--moss-dark); text-decoration: none; }
+.places h3 a:hover { text-decoration: underline; }
+figure { margin: 1.5rem 0; }
+figure img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 4px; background: var(--card); }
+figcaption { color: var(--muted); font-size: .95rem; margin-top: .4rem; }
+.note-box { background: var(--card); border-left: 4px solid var(--moss); padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.start { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.25rem; }
+.start ol { margin: .25rem 0 0; padding-left: 1.25rem; }
+.start li { margin-bottom: .4rem; }
+footer.site { border-top: 1px solid var(--rule); padding: 1rem 1.25rem; color: var(--muted); font-size: .9rem; text-align: center; }
