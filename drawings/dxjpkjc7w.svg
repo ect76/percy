@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Sky and fog background -->
+  <rect width="800" height="800" fill="#c8cdd3"/>
+  <rect width="800" height="400" y="0" fill="#b8bcc3" opacity="0.7"/>
+  
+  <!-- Distant foggy buildings -->
+  <rect x="50" y="180" width="90" height="200" fill="#8a8a82" opacity="0.4" rx="2"/>
+  <polygon points="50,180 95,130 140,180" fill="#7a7a72" opacity="0.35"/>
+  <rect x="160" y="200" width="70" height="180" fill="#8a8a82" opacity="0.3" rx="2"/>
+  <polygon points="160,200 195,155 230,200" fill="#7a7a72" opacity="0.25"/>
+  <rect x="620" y="190" width="80" height="190" fill="#8a8a82" opacity="0.35" rx="2"/>
+  <polygon points="620,190 660,140 700,190" fill="#7a7a72" opacity="0.3"/>
+  <!-- Bell tower -->
+  <rect x="340" y="120" width="60" height="160" fill="#7a7a72" opacity="0.4" rx="1"/>
+  <polygon points="340,120 370,80 400,120" fill="#6a6a62" opacity="0.4"/>
+  <rect x="355" y="140" width="30" height="25" fill="#5a5a55" opacity="0.5" rx="3"/>
+  
+  <!-- Fog layers -->
+  <ellipse cx="400" cy="350" rx="450" ry="60" fill="#d0d3d8" opacity="0.6"/>
+  <ellipse cx="200" cy="320" rx="200" ry="40" fill="#c5c8cd" opacity="0.5"/>
+  <ellipse cx="600" cy="340" rx="250" ry="50" fill="#caced3" opacity="0.4"/>
+  
+  <!-- Percy's cottage -->
+  <rect x="480" y="280" width="180" height="140" fill="#8b7355" stroke="#3a3025" stroke-width="2.5" rx="2"/>
+  <polygon points="470,280 570,200 670,280" fill="#5a4535" stroke="#3a3025" stroke-width="2.5"/>
+  <!-- Cottage window -->
+  <rect x="540" y="320" width="40" height="45" fill="#e8dcc8" stroke="#3a3025" stroke-width="2"/>
+  <line x1="560" y1="320" x2="560" y2="365" stroke="#3a3025" stroke-width="1.5"/>
+  <line x1="540" y1="342" x2="580" y2="342" stroke="#3a3025" stroke-width="1.5"/>
+  <!-- Cottage door -->
+  <rect x="500" y="350" width="30" height="70" fill="#5a3a25" stroke="#3a3025" stroke-width="2" rx="2"/>
+  <circle cx="525" cy="388" r="3" fill="#8a7a60"/>
+  <!-- Chimney -->
+  <rect x="610" y="210" width="25" height="70" fill="#6a5545" stroke="#3a3025" stroke-width="2"/>
+  <!-- Smoke -->
+  <path d="M622,210 Q630,195 620,180 Q628,165 618,150" fill="none" stroke="#aaa" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Cobblestones ground -->
+  <rect x="0" y="420" width="800" height="380" fill="#7a7a72"/>
+  <rect x="0" y="420" width="800" height="380" fill="#6e6e66"/>
+  
+  <!-- Cobblestone pattern -->
+  <g stroke="#5a5a55" stroke-width="1" fill="#787870" opacity="0.6">
+    <ellipse cx="80" cy="450" rx="25" ry="12"/>
+    <ellipse cx="140" cy="455" rx="22" ry="10"/>
+    <ellipse cx="200" cy="448" rx="24" ry="11"/>
+    <ellipse cx="260" cy="452" rx="20" ry="12"/>
+    <ellipse cx="320" cy="447" rx="23" ry="10"/>
+    <ellipse cx="380" cy="453" rx="25" ry="11"/>
+    <ellipse cx="440" cy="449" rx="21" ry="12"/>
+    <ellipse cx="500" cy="454" rx="24" ry="10"/>
+    <ellipse cx="560" cy="448" rx="22" ry="11"/>
+    <ellipse cx="620" cy="452" rx="25" ry="12"/>
+    <ellipse cx="680" cy="450" rx="23" ry="10"/>
+    <ellipse cx="740" cy="455" rx="20" ry="11"/>
+    <ellipse cx="50" cy="475" rx="22" ry="10"/>
+    <ellipse cx="110" cy="478" rx="24" ry="11"/>
+    <ellipse cx="170" cy="473" rx="20" ry="12"/>
+    <ellipse cx="230" cy="477" rx="25" ry="10"/>
+    <ellipse cx="290" cy="480" rx="22" ry="11"/>
+    <ellipse cx="350" cy="474" rx="23" ry="12"/>
+    <ellipse cx="410" cy="478" rx="24" ry="10"/>
+    <ellipse cx="470" cy="475" rx="21" ry="11"/>
+    <ellipse cx="530" cy="480" rx="25" ry="12"/>
+    <ellipse cx="590" cy="476" rx="22" ry="10"/>
+    <ellipse cx="650" cy="479" rx="23" ry="11"/>
+    <ellipse cx="710" cy="474" rx="24" ry="12"/>
+    <ellipse cx="770" cy="478" rx="20" ry="10"/>
+    <ellipse cx="80" cy="500" rx="23" ry="11"/>
+    <ellipse cx="140" cy="503" rx="25" ry="12"/>
+    <ellipse cx="200" cy="498" rx="22" ry="10"/>
+    <ellipse cx="260" cy="502" rx="24" ry="11"/>
+    <ellipse cx="320" cy="505" rx="21" ry="12"/>
+    <ellipse cx="380" cy="500" rx="23" ry="10"/>
+    <ellipse cx="440" cy="504" rx="25" ry="11"/>
+    <ellipse cx="500" cy="500" rx="22" ry="12"/>
+    <ellipse cx="560" cy="503" rx="24" ry="10"/>
+    <ellipse cx="620" cy="498" rx="23" ry="11"/>
+    <ellipse cx="680" cy="502" rx="25" ry="12"/>
+    <ellipse cx="740" cy="505" rx="20" ry="10"/>
+  </g>
+  
+  <!-- Winter grass patch -->
+  <ellipse cx="400" cy="580" rx="250" ry="80" fill="#5a6e45" opacity="0.7"/>
+  <ellipse cx="380" cy="590" rx="220" ry="60" fill="#4a5e3a" opacity="0.5"/>
+  <!-- Grass tufts -->
+  <g stroke="#3a4e2a" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M200,570 Q202,555 198,545"/>
+    <path d="M210,568 Q215,552 208,542"/>
+    <path d="M250,560 Q253,548 248,538"/>
+    <path d="M300,555 Q304,542 298,535"/>
+    <path d="M500,558 Q503,545 498,537"/>
+    <path d="M550,562 Q554,548 548,540"/>
+    <path d="M580,568 Q583,555 578,548"/>
+    <path d="M600,572 Q604,560 598,550"/>
+  </g>
+  
+  <!-- === THING 88dfijrt: Bumble's gold medal standing upright === -->
+  <g transform="translate(280, 490)">
+    <!-- Wedge foot -->
+    <polygon points="-15,80 15,80 20,90 -20,90" fill="#c4a44a" stroke="#3a3025" stroke-width="2"/>
+    <polygon points="-12,70 12,70 15,80 -15,80" fill="#d4b45a" stroke="#3a3025" stroke-width="2"/>
+    
+    <!-- Gold disc standing upright -->
+    <ellipse cx="0" cy="20" rx="55" ry="55" fill="#d4a830" stroke="#3a3025" stroke-width="2.5"/>
+    <ellipse cx="0" cy="20" rx="50" ry="50" fill="#dbb840" stroke="#8a7a40" stroke-width="1"/>
+    
+    <!-- Chubby bee head raised in the middle -->
+    <!-- Head -->
+    <ellipse cx="0" cy="5" rx="22" ry="20" fill="#e8c840" stroke="#3a3025" stroke-width="2"/>
+    
+    <!-- Dot eyes -->
+    <circle cx="-8" cy="0" r="3.5" fill="#2a2520"/>
+    <circle cx="8" cy="0" r="3.5" fill="#2a2520"/>
+    
+    <!-- Curling antennae -->
+    <path d="M-8,-15 Q-12,-30 -18,-32 Q-22,-33 -20,-28" fill="none" stroke="#3a3025" stroke-width="2" stroke-linecap="round"/>
+    <path d="M8,-15 Q12,-30 18,-32 Q22,-33 20,-28" fill="none" stroke="#3a3025" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Striped shoulders -->
+    <path d="M-22,10 Q-35,15 -38,25 Q-35,30 -28,28 Q-22,25 -20,18" fill="#e8c840" stroke="#3a3025" stroke-width="1.5"/>
+    <path d="M-28,15 L-35,18" stroke="#3a3025" stroke-width="2"/>
+    <path d="M-26,20 L-34,22" stroke="#3a3025" stroke-width="2"/>
+    
+    <path d="M22,10 Q35,15 38,25 Q35,30 28,28 Q22,25 20,18" fill="#e8c840" stroke="#3a3025" stroke-width="1.5"/>
+    <path d="M28,15 L35,18" stroke="#3a3025" stroke-width="2"/>
+    <path d="M26,20 L34,22" stroke="#3a3025" stroke-width="2"/>
+    
+    <!-- Pale glassy wings -->
+    <ellipse cx="-25" cy="-5" rx="12" ry="20" fill="#e8e4d8" opacity="0.5" stroke="#b0a890" stroke-width="1" transform="rotate(-15,-25,-5)"/>
+    <ellipse cx="25" cy="-5" rx="12" ry="20" fill="#e8e4d8" opacity="0.5" stroke="#b0a890" stroke-width="1" transform="rotate(15,25,-5)"/>
+    
+    <!-- BUMBLE text on disc -->
+    <text x="0" y="55" text-anchor="middle" font-size="11" fill="#3a3025" font-family="serif" font-weight="bold" letter-spacing="1">BUMBLE</text>
+    
+    <!-- Scuffed flat on one side -->
+    <path d="M40,0 Q50,10 52,25 Q50,38 42,45" fill="none" stroke="#a08a30" stroke-width="3" opacity="0.5"/>
+    
+    <!-- Cork corner lifting underneath -->
+    <path d="M10,72 Q15,68 20,72" fill="#b89a60" stroke="#8a7a50" stroke-width="1"/>
+  </g>
+  
+  <!-- === Thing r72ontz6: Sleeping lump with gold disc on back === -->
+  <g transform="translate(480, 560)">
+    <!-- Little printed bed -->
+    <rect x="-40" y="10" width="80" height="30" fill="#6a5a40" stroke="#3a3025" stroke-width="2" rx="3"/>
+    <rect x="-35" y="15" width="70" height="20" fill="#8a7a5a" stroke="#3a3025" stroke-width="1"/>
+    <!-- Bed legs -->
+    <rect x="-38" y="38" width="8" height="12" fill="#5a4a35" stroke="#3a3025" stroke-width="1.5"/>
+    <rect x="30" y="38" width="8" height="12" fill="#5a4a35" stroke="#3a3025" stroke-width="1.5"/>
+    
+    <!-- Honey-coloured sleeping lump (curled shape) -->
+    <ellipse cx="0" cy="5" rx="35" ry="22" fill="#d4a050" stroke="#3a3025" stroke-width="2.5"/>
+    <!-- Curl detail -->
+    <path d="M-20,-5 Q-10,-15 5,-10 Q15,-5 20,0" fill="none" stroke="#b08030" stroke-width="2"/>
+    <path d="M-15,5 Q0,-5 15,5" fill="none" stroke="#b08030" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Sleeping face hint -->
+    <path d="M-12,0 Q-10,-3 -8,0" fill="none" stroke="#3a3025" stroke-width="1.5"/>
+    <path d="M8,0 Q10,-3 12,0" fill="none" stroke="#3a3025" stroke-width="1.5"/>
+    <!-- Tiny nose -->
+    <circle cx="0" cy="3" r="2" fill="#c09040"/>
+    
+    <!-- Gold disc on its back -->
+    <ellipse cx="5" cy="-8" rx="18" ry="18" fill="#d4a830" stroke="#3a3025" stroke-width="2"/>
+    <ellipse cx="5" cy="-8" rx="15" ry="15" fill="#dbb840" stroke="#8a7a40" stroke-width="0.8"/>
+    <!-- Grey lumpy stone in middle -->
+    <ellipse cx="5" cy="-8" rx="7" ry="6" fill="#7a7a72" stroke="#5a5a55" stroke-width="1.5"/>
+    <ellipse cx="4" cy="-9" rx="4" ry="3.5" fill="#8a8a82"/>
+    <!-- Wavy line of bumps near edge -->
+    <g fill="#c4a44a" stroke="#8a7a40" stroke-width="0.8">
+      <circle cx="5" cy="-22" r="2"/>
+      <circle cx="12" cy="-20" r="2"/>
+      <circle cx="17" cy="-15" r="2"/>
+      <circle cx="20" cy="-8" r="2"/>
+      <circle cx="17" cy="-1" r="2"/>
+      <circle cx="12" cy="4" r="2"/>
+      <circle cx="5" cy="6" r="2"/>
+      <circle cx="-2" cy="4" r="2"/>
+      <circle cx="-7" cy="-1" r="2"/>
+      <circle cx="-10" cy="-8" r="2"/>
+      <circle cx="-7" cy="-15" r="2"/>
+      <circle cx="-2" cy="-20" r="2"/>
+    </g>
+  </g>
+  
+  <!-- Clock oil tin in bell tower area -->
+  <g transform="translate(365, 155)">
+    <ellipse cx="0" cy="0" rx="12" ry="8" fill="#8a8a80" stroke="#3a3025" stroke-width="1.5"/>
+    <rect x="-12" y="-15" width="24" height="15" fill="#8a8a80" stroke="#3a3025" stroke-width="1.5"/>
+    <ellipse cx="0" cy="-15" rx="12" ry="5" fill="#a04030" stroke="#3a3025" stroke-width="1.5"/>
+    <!-- Dent -->
+    <path d="M8,-10 Q12,-8 10,-5" fill="none" stroke="#6a6a62" stroke-width="1.5"/>
+    <!-- Label -->
+    <rect x="-8" y="-12" width="16" height="6" fill="#e8dcc8" rx="1"/>
+    <text x="0" y="-7" text-anchor="middle" font-size="3" fill="#3a3025" font-family="serif">CLOCK OIL</text>
+    <!-- Cloth rag -->
+    <path d="M15,-5 Q20,-8 22,-3 Q25,0 20,2 Q17,3 15,0 Z" fill="#b0a890" stroke="#8a7a60" stroke-width="1"/>
+  </g>
+  
+  <!-- Additional fog overlay for atmosphere -->
+  <ellipse cx="400" cy="400" rx="420" ry="80" fill="#c8cdd3" opacity="0.3"/>
+  <ellipse cx="150" cy="380" rx="150" ry="50" fill="#d0d3d8" opacity="0.25"/>
+  <ellipse cx="650" cy="390" rx="180" ry="45" fill="#caced3" opacity="0.2"/>
+  
+  <!-- Upper fog wisps -->
+  <path d="M0,250 Q100,230 200,250 Q300,270 400,245 Q500,220 600,250 Q700,275 800,255" fill="none" stroke="#d8dbe0" stroke-width="3" opacity="0.4"/>
+  <path d="M0,280 Q150,260 300,280 Q450,300 600,275 Q750,255 800,270" fill="none" stroke="#d5d8dd" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Artist signature "P." -->
+  <text x="760" y="780" text-anchor="end" font-size="18" fill="#3a3025" font-family="serif" font-style="italic">P.</text>
+</svg>
