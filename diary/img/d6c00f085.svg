@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Foggy sky -->
+  <rect width="800" height="800" fill="#d5d8dc"/>
+  <rect width="800" height="400" fill="#c8cdd3" opacity="0.5"/>
+  <ellipse cx="200" cy="150" rx="250" ry="80" fill="#bfc5cb" opacity="0.4"/>
+  <ellipse cx="600" cy="100" rx="300" ry="90" fill="#c2c8ce" opacity="0.35"/>
+  <ellipse cx="400" cy="200" rx="350" ry="60" fill="#b8bfc6" opacity="0.3"/>
+
+  <!-- Distant foggy village shapes -->
+  <rect x="80" y="280" width="40" height="80" fill="#a3a9b0" opacity="0.4"/>
+  <polygon points="80,280 100,250 120,280" fill="#969da5" opacity="0.35"/>
+  <rect x="150" y="300" width="35" height="60" fill="#a8aeb5" opacity="0.35"/>
+  <polygon points="150,300 167,270 185,300" fill="#9da3ab" opacity="0.3"/>
+  <rect x="620" y="270" width="45" height="90" fill="#a5abb2" opacity="0.4"/>
+  <polygon points="620,270 642,240 665,270" fill="#989ea6" opacity="0.35"/>
+  <rect x="700" y="290" width="38" height="70" fill="#aab0b7" opacity="0.35"/>
+  <polygon points="700,290 719,260 738,290" fill="#9ca2aa" opacity="0.3"/>
+
+  <!-- Fog layers -->
+  <ellipse cx="400" cy="340" rx="420" ry="40" fill="#cdd1d6" opacity="0.5"/>
+  <ellipse cx="250" cy="370" rx="300" ry="30" fill="#d0d4d9" opacity="0.4"/>
+
+  <!-- Winter grass ground -->
+  <path d="M0 420 Q200 400 400 410 Q600 420 800 405 L800 800 L0 800 Z" fill="#8a9a6e" opacity="0.7"/>
+  <path d="M0 440 Q200 425 400 435 Q600 445 800 430 L800 800 L0 800 Z" fill="#7d8e63"/>
+  <path d="M0 460 Q300 445 500 455 Q700 465 800 450 L800 800 L0 800 Z" fill="#6e7f58"/>
+
+  <!-- Cobblestones in foreground -->
+  <ellipse cx="100" cy="750" rx="22" ry="14" fill="#8a8580" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="150" cy="760" rx="20" ry="13" fill="#7d7872" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="60" cy="770" rx="18" ry="12" fill="#858078" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="130" cy="780" rx="21" ry="13" fill="#7a7570" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="80" cy="790" rx="19" ry="11" fill="#827d76" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="680" cy="755" rx="20" ry="13" fill="#858078" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="730" cy="765" rx="22" ry="14" fill="#7d7872" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="760" cy="780" rx="19" ry="12" fill="#8a8580" stroke="#6b6560" stroke-width="1.5"/>
+  <ellipse cx="700" cy="785" rx="21" ry="13" fill="#7a7570" stroke="#6b6560" stroke-width="1.5"/>
+
+  <!-- Grass tufts -->
+  <path d="M200 620 Q205 600 202 580" stroke="#5a6e45" stroke-width="2" fill="none"/>
+  <path d="M205 620 Q210 595 207 575" stroke="#4d6039" stroke-width="1.5" fill="none"/>
+  <path d="M350 650 Q355 630 352 610" stroke="#5a6e45" stroke-width="2" fill="none"/>
+  <path d="M550 640 Q555 620 553 600" stroke="#4d6039" stroke-width="1.5" fill="none"/>
+  <path d="M500 670 Q505 650 502 635" stroke="#5a6e45" stroke-width="2" fill="none"/>
+
+  <!-- Three tiny striped socks on the ground -->
+  <!-- Sock 1 -->
+  <path d="M340 590 L340 560 Q340 550 345 548 L355 548 Q360 550 360 560 L360 590 Z" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+  <line x1="340" y1="555" x2="360" y2="555" stroke="#c45a3a" stroke-width="3"/>
+  <line x1="340" y1="565" x2="360" y2="565" stroke="#c45a3a" stroke-width="3"/>
+  <line x1="340" y1="575" x2="360" y2="575" stroke="#c45a3a" stroke-width="3"/>
+  <path d="M340 590 Q340 600 350 600 Q360 600 360 590" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+
+  <!-- Sock 2 -->
+  <path d="M370 590 L370 560 Q370 550 375 548 L385 548 Q390 550 390 560 L390 590 Z" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+  <line x1="370" y1="555" x2="390" y2="555" stroke="#3a6e8a" stroke-width="3"/>
+  <line x1="370" y1="565" x2="390" y2="565" stroke="#3a6e8a" stroke-width="3"/>
+  <line x1="370" y1="575" x2="390" y2="575" stroke="#3a6e8a" stroke-width="3"/>
+  <path d="M370 590 Q370 600 380 600 Q390 600 390 590" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+
+  <!-- Sock 3 -->
+  <path d="M400 590 L400 560 Q400 550 405 548 L415 548 Q420 550 420 560 L420 590 Z" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+  <line x1="400" y1="555" x2="420" y2="555" stroke="#c45a3a" stroke-width="3"/>
+  <line x1="400" y1="565" x2="420" y2="565" stroke="#c45a3a" stroke-width="3"/>
+  <line x1="400" y1="575" x2="420" y2="575" stroke="#c45a3a" stroke-width="3"/>
+  <path d="M400 590 Q400 600 410 600 Q420 600 420 590" fill="#e8ddd0" stroke="#3a3530" stroke-width="1.5"/>
+
+  <!-- Golden-brown wind-up toy hovering above socks -->
+  <!-- Shadow on grass -->
+  <ellipse cx="380" cy="545" rx="25" ry="8" fill="#4a5a3a" opacity="0.3"/>
+
+  <!-- Toy body - round belly -->
+  <ellipse cx="380" cy="510" rx="28" ry="24" fill="#c8a050" stroke="#3a3530" stroke-width="2"/>
+  <!-- Lighter belly -->
+  <ellipse cx="380" cy="515" rx="18" ry="16" fill="#dab868" stroke="none"/>
+
+  <!-- Four stubby legs tucked underneath -->
+  <rect x="360" y="530" width="8" height="10" rx="4" fill="#b08840" stroke="#3a3530" stroke-width="1.2"/>
+  <rect x="372" y="532" width="8" height="10" rx="4" fill="#b08840" stroke="#3a3530" stroke-width="1.2"/>
+  <rect x="384" y="532" width="8" height="10" rx="4" fill="#b08840" stroke="#3a3530" stroke-width="1.2"/>
+  <rect x="396" y="530" width="8" height="10" rx="4" fill="#b08840" stroke="#3a3530" stroke-width="1.2"/>
+
+  <!-- Two enormous pink-eared circles flung backward -->
+  <circle cx="358" cy="490" r="14" fill="#e8a0a0" stroke="#3a3530" stroke-width="1.5"/>
+  <circle cx="358" cy="490" r="8" fill="#f0b8b8" stroke="none"/>
+  <circle cx="402" cy="490" r="14" fill="#e8a0a0" stroke="#3a3530" stroke-width="1.5"/>
+  <circle cx="402" cy="490" r="8" fill="#f0b8b8" stroke="none"/>
+
+  <!-- Head -->
+  <circle cx="380" cy="485" r="16" fill="#c8a050" stroke="#3a3530" stroke-width="2"/>
+  <!-- Dot eyes -->
+  <circle cx="374" cy="482" r="2.5" fill="#2a2520"/>
+  <circle cx="386" cy="482" r="2.5" fill="#2a2520"/>
+  <!-- Tiny nose -->
+  <ellipse cx="380" cy="488" rx="2" ry="1.5" fill="#a07830"/>
+
+  <!-- Bent tail (stiff spring) -->
+  <path d="M408 510 Q418 505 420 498 Q422 490 416 485" stroke="#b08840" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Brass key stamped Mossbrook underneath (visible from side) -->
+  <rect x="374" y="535" width="4" height="12" fill="#c8a840" stroke="#8a7530" stroke-width="1"/>
+  <circle cx="376" cy="548" r="5" fill="#c8a840" stroke="#8a7530" stroke-width="1"/>
+  <text x="376" y="550" text-anchor="middle" fill="#6a5520" font-size="4" font-family="serif">M</text>
+
+  <!-- Paint chipped at left ear -->
+  <path d="M345 488 Q343 485 346 483" stroke="#c8a050" stroke-width="2" fill="none"/>
+  <circle cx="344" cy="486" r="2" fill="#a08040"/>
+
+  <!-- Wheelbarrow behind on grass -->
+  <!-- Wheelbarrow body -->
+  <path d="M480 580 L520 560 L600 560 L610 580 Z" fill="#6a5a4a" stroke="#3a3530" stroke-width="2"/>
+  <path d="M480 580 L475 600 L615 600 L610 580 Z" fill="#5a4a3a" stroke="#3a3530" stroke-width="2"/>
+  <!-- Wheelbarrow handles -->
+  <line x1="610" y1="570" x2="660" y2="555" stroke="#5a4a3a" stroke-width="4" stroke-linecap="round"/>
+  <line x1="610" y1="590" x2="660" y2="575" stroke="#5a4a3a" stroke-width="4" stroke-linecap="round"/>
+  <!-- Wheel -->
+  <circle cx="490" cy="610" r="18" fill="#4a4035" stroke="#3a3530" stroke-width="2"/>
+  <circle cx="490" cy="610" r="12" fill="#5a5045" stroke="#3a3530" stroke-width="1"/>
+  <circle cx="490" cy="610" r="3" fill="#3a3530"/>
+  <!-- Leg stand -->
+  <line x1="540" y1="600" x2="535" y2="630" stroke="#5a4a3a" stroke-width="3"/>
+  <line x1="570" y1="600" x2="575" y2="630" stroke="#5a4a3a" stroke-width="3"/>
+
+  <!-- Real Bumble sleeping belly-up in wheelbarrow -->
+  <!-- Body (belly up) -->
+  <ellipse cx="545" cy="565" rx="22" ry="16" fill="#e8c860" stroke="#3a3530" stroke-width="1.5"/>
+  <!-- Belly stripe -->
+  <ellipse cx="545" cy="565" rx="14" ry="10" fill="#f0e0a0" stroke="none"/>
+  <!-- Legs up in air (sleeping belly-up) -->
+  <path d="M530 555 Q525 545 528 538" stroke="#3a3530" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M538 552 Q535 542 537 535" stroke="#3a3530" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M552 552 Q555 542 553 535" stroke="#3a3530" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M560 555 Q565 545 562 538" stroke="#3a3530" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Tiny wings -->
+  <ellipse cx="535" cy="572" rx="8" ry="4" fill="#e8e0d0" opacity="0.7" stroke="#c0b8a0" stroke-width="0.8"/>
+  <ellipse cx="555" cy="572" rx="8" ry="4" fill="#e8e0d0" opacity="0.7" stroke="#c0b8a0" stroke-width="0.8"/>
+  <!-- Head -->
+  <circle cx="545" cy="580" r="8" fill="#e8c860" stroke="#3a3530" stroke-width="1.2"/>
+  <!-- Closed eyes (sleeping) -->
+  <path d="M541 578 Q543 576 545 578" stroke="#3a3530" stroke-width="1" fill="none"/>
+  <path d="M547 578 Q549 576 551 578" stroke="#3a3530" stroke-width="1" fill="none"/>
+  <!-- Stripes on body -->
+  <path d="M530 560 Q545 558 560 560" stroke="#3a3530" stroke-width="1.5" fill="none"/>
+  <path d="M532 567 Q545 565 558 567" stroke="#3a3530" stroke-width="1.5" fill="none"/>
+  <path d="M534 574 Q545 572 556 574" stroke="#3a3530" stroke-width="1.5" fill="none"/>
+
+  <!-- Small sandy-gold disc (Thing 88dfijrt) near cottage - left side -->
+  <!-- Wedge foot -->
+  <polygon points="120,620 140,620 135,630 125,630" fill="#c8a850" stroke="#3a3530" stroke-width="1.5"/>
+  <!-- Disc standing upright -->
+  <ellipse cx="130" cy="590" rx="18" ry="22" fill="#c8a850" stroke="#3a3530" stroke-width="2"/>
+  <!-- Chubby bee head raised on face -->
+  <circle cx="130" cy="585" r="8" fill="#dab860" stroke="#3a3530" stroke-width="1"/>
+  <!-- Dot eyes -->
+  <circle cx="127" cy="583" r="1.5" fill="#2a2520"/>
+  <circle cx="133" cy="583" r="1.5" fill="#2a2520"/>
+  <!-- Curling antennae -->
+  <path d="M127 577 Q124 570 126 565 Q128 562 130 564" stroke="#3a3530" stroke-width="1.2" fill="none"/>
+  <path d="M133 577 Q136 570 134 565 Q132 562 130 564" stroke="#3a3530" stroke-width="1.2" fill="none"/>
+  <!-- Striped shoulders -->
+  <path d="M120 595 Q130 593 140 595" stroke="#3a3530" stroke-width="1.5" fill="none"/>
+  <path d="M121 600 Q130 598 139 600" stroke="#3a3530" stroke-width="1.5" fill="none"/>
+  <!-- Pale glassy wings -->
+  <ellipse cx="118" cy="590" rx="6" ry="10" fill="#e8e4d8" opacity="0.5" stroke="#c0b8a0" stroke-width="0.8"/>
+  <ellipse cx="142" cy="590" rx="6" ry="10" fill="#e8e4d8" opacity="0.5" stroke="#c0b8a0" stroke-width="0.8"/>
+  <!-- BUMBLE text -->
+  <text x="130" y="612" text-anchor="middle" fill="#3a3530" font-size="5" font-family="serif" font-weight="bold">BUMBLE</text>
+
+  <!-- Grey lumpy stone disc (Thing r72ontz6) - right side -->
+  <polygon points="650,640 670,640 665,650 655,650" fill="#c8a850" stroke="#3a3530" stroke-width="1.5"/>
+  <ellipse cx="660" cy="612" rx="16" ry="20" fill="#c8a850" stroke="#3a3530" stroke-width="2"/>
+  <!-- Grey lumpy stone raised in middle -->
+  <path d="M652 610 Q655 604 660 602 Q665 604 668 610 Q666 614 660 616 Q654 614 652 610 Z" fill="#8a8880" stroke="#6a6860" stroke-width="1"/>
+  <path d="M655 608 Q658 606 660 607" stroke="#7a7870" stroke-width="0.8" fill="none"/>
+  <!-- Wavy line of bumps near edge -->
+  <path d="M646 618 Q648 616 650 618 Q652 620 654 618 Q656 616 658 618 Q660 620 662 618 Q664 616 666 618 Q668 620 670 618 Q672 616 674 618" stroke="#a09060" stroke-width="1.5" fill="none"/>
+
+  <!-- Additional fog wisps in foreground -->
+  <ellipse cx="300" cy="500" rx="120" ry="15" fill="#d5d8dc" opacity="0.2"/>
+  <ellipse cx="550" cy="520" rx="100" ry="12" fill="#d0d4d8" opacity="0.15"/>
+
+  <!-- Small star on grass (the star mentioned) -->
+  <polygon points="450,660 453,650 456,660 466,657 459,664 466,671 456,668 453,678 450,668 440,671 447,664 440,657" fill="#e8d870" stroke="#3a3530" stroke-width="1.2"/>
+
+  <!-- Percy's signature -->
+  <text x="760" y="785" fill="#4a4540" font-size="16" font-family="serif" font-style="italic">P.</text>
+</svg>
