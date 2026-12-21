@@ -106,7 +106,7 @@
 
   // ---- state ----
   var state; // 'ready' | 'play' | 'won' | 'lost'
-  var bumble, socks, timeLeft, dropped, carrying, lastWholeSecond, endMessage, flashT;
+  var bumble, socks, timeLeft, dropped, carrying, lastWholeSecond, endMessage, flashT, newBest;
 
   // ---- best score memory (like Hum Day) ----
   var BEST_KEY = 'bumbleSockBest';
@@ -119,7 +119,9 @@
     if (n > best){
       best = n;
       try { localStorage.setItem(BEST_KEY, String(best)); } catch(e){}
+      return true;
     }
+    return false;
   }
 
   function reset(){
@@ -131,6 +133,7 @@
     lastWholeSecond = -1;
     endMessage = "";
     flashT = 0;
+    newBest = false;
     // scatter socks on steps 2..STEPS-1, never two on the same step
     socks = [];
     var pool = [];
@@ -242,7 +245,7 @@
       if (dropped === socks.length){
         state = 'won';
         endMessage = "Every sock! " + Math.ceil(timeLeft) + "s to spare — the bell rings for Bumble.";
-        saveBest(dropped);
+        newBest = saveBest(dropped);
         chime();
       }
     }
@@ -259,7 +262,7 @@
       state = 'lost';
       var total = dropped + carrying;
       endMessage = "The clock struck. " + total + " of " + socks.length + " socks.";
-      saveBest(total);
+      newBest = saveBest(total);
       strike();
     }
   }
@@ -284,6 +287,36 @@
     ctx.strokeStyle = '#3a2f23';
     ctx.strokeRect(380, 120, 26, 70);
     ctx.beginPath(); ctx.moveTo(393, 120); ctx.lineTo(393, 190); ctx.stroke();
+  }
+
+  function drawBell(){
+    // the tower bell on its beam — it rings (and swings) when Bumble wins
+    var px = 270, py = 22;
+    ctx.fillStyle = '#8a6f4d';
+    ctx.fillRect(px - 34, py - 8, 68, 8);
+    ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 1.5;
+    ctx.strokeRect(px - 34, py - 8, 68, 8);
+    var a = state === 'won'
+      ? Math.sin(performance.now()/80) * 0.45
+      : Math.sin(performance.now()/1400) * 0.06;
+    ctx.save();
+    ctx.translate(px, py);
+    ctx.rotate(a);
+    // hanger
+    ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 8); ctx.stroke();
+    // bell dome
+    ctx.beginPath();
+    ctx.moveTo(-13, 26);
+    ctx.quadraticCurveTo(-13, 8, 0, 8);
+    ctx.quadraticCurveTo(13, 8, 13, 26);
+    ctx.closePath();
+    ctx.fillStyle = '#c9a24f'; ctx.fill();
+    ctx.strokeStyle = '#3a2f23'; ctx.lineWidth = 1.5; ctx.stroke();
+    // clapper
+    ctx.beginPath(); ctx.arc(0, 28, 3, 0, 6.283);
+    ctx.fillStyle = '#3a2f23'; ctx.fill();
+    ctx.restore();
   }
 
   function drawClock(){
@@ -486,9 +519,15 @@
       ctx.fillText(state === 'won' ? "Bells!" : "The clock struck", W/2, H/2 - 50);
       ctx.font = '19px Georgia';
       ctx.fillText(endMessage, W/2, H/2 - 6);
+      if (newBest){
+        ctx.font = 'bold 20px Georgia';
+        ctx.fillStyle = '#7a5a2e';
+        ctx.fillText("★ New best! ★", W/2, H/2 + 16);
+        ctx.fillStyle = '#3a2f23';
+      }
       ctx.font = 'bold 19px Georgia';
       ctx.fillStyle = '#7a5a2e';
-      ctx.fillText("Best: " + best + " socks", W/2, H/2 + 34);
+      ctx.fillText("Best: " + best + " socks", W/2, H/2 + 40);
       ctx.fillStyle = '#3a2f23';
       ctx.font = 'bold 22px Georgia';
       ctx.fillText("Tap — or press space — for another round", W/2, H/2 + 84);
@@ -497,6 +536,7 @@
 
   function draw(){
     drawTower();
+    drawBell();
     drawClock();
     drawStair();
     drawPile();
