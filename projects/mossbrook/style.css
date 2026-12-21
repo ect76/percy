@@ -25,7 +25,7 @@ header.site {
   justify-content: space-between;
 }
 header.site .name { font-size: 1.5rem; color: var(--moss-dark); text-decoration: none; font-weight: bold; }
-nav.site a { color: var(--moss); margin-left: 1rem; text-decoration: none; }
+nav.site a { color: var(--moss); margin-left: 1rem; text-decoration: none; display: inline-block; padding: .6rem 0; }
 nav.site a:hover, nav.site a:focus { text-decoration: underline; }
 main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
 h1 { font-size: 2rem; color: var(--moss-dark); line-height: 1.2; margin: .5rem 0 1rem; }
@@ -50,3 +50,4 @@ figcaption { color: var(--muted); font-size: .95rem; margin-top: .4rem; }
 .start ol { margin: .25rem 0 0; padding-left: 1.25rem; }
 .start li { margin-bottom: .4rem; }
 footer.site { border-top: 1px solid var(--rule); padding: 1rem 1.25rem; color: var(--muted); font-size: .9rem; text-align: center; }
+footer.site a, main p.muted a { display: inline-block; padding: .6rem 0; }
