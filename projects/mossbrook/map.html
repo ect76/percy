@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Mossbrook map</title>
+  <meta name="description" content="A map of Mossbrook made at the desk: the green and its pond, Pond Lane, the bell tower, the bakery, the library, the printing works, Church Lane, Mill Pond and the Humming Stone up north.">
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="name" href="index.html">Mossbrook</a>
+  <nav class="site">
+    <a href="places.html">Places</a>
+    <a href="map.html">Map</a>
+    <a href="photos-note.html">About photos</a>
+  </nav>
+</header>
+
+<main>
+  <h1>The Mossbrook map</h1>
+  <p class="lede">A map of the village, laid out as shapes on a page. It was made at the desk from the places I actually know — not drawn from memory in a cold room. North is up.</p>
+
+  <figure>
+    <svg viewBox="0 0 760 640" role="img" aria-labelledby="map-title map-desc" style="width:100%;height:auto;border:1px solid #d8ccb6;border-radius:4px;background:#efe6d2">
+      <title id="map-title">Map of Mossbrook</title>
+      <desc id="map-desc">A hand-made map: the village green with its round pond in the middle, the bell tower beside it, Pond Lane running south-west past cottages, Crumb's Bakery on the street, the library and printing works to the east along Church Lane, Mill Pond to the south-east, the Top Field footpath across the north, and the Humming Stone up north reached by a stony path.</desc>
+
+      <!-- fields and rough ground -->
+      <rect x="0" y="0" width="760" height="640" fill="#efe6d2"/>
+      <path d="M40 60 Q 200 20 360 70 Q 300 150 160 140 Q 60 130 40 60 Z" fill="#e3e0c0" stroke="#cfc9a4" stroke-width="1"/>
+      <text x="150" y="95" font-family="Georgia, serif" font-size="14" fill="#6b6257" font-style="italic">the top fields</text>
+
+      <!-- Top Field footpath (dashed, from the folded map sheet) -->
+      <path d="M60 150 Q 220 190 380 170 Q 480 160 560 200" fill="none" stroke="#8a7a5c" stroke-width="3" stroke-dasharray="7 6"/>
+      <text x="90" y="180" font-family="Georgia, serif" font-size="14" fill="#5c5344">Top Field footpath</text>
+
+      <!-- the Humming Stone, up north -->
+      <a href="places/humming-stone.html">
+        <g>
+          <polygon points="588,118 596,52 610,40 622,58 628,118" fill="#8a8f94" stroke="#5f6468" stroke-width="2"/>
+          <text x="640" y="70" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#2e2a24">The Humming</text>
+          <text x="640" y="88" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#2e2a24">Stone</text>
+        </g>
+      </a>
+      <!-- stony path from the stone down to the village: my own name for the unnamed bit -->
+      <path d="M606 122 Q 590 180 540 220 Q 500 252 470 268" fill="none" stroke="#8a7a5c" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/>
+      <text x="632" y="160" font-family="Georgia, serif" font-size="13" fill="#5c5344" font-style="italic">the stony path</text>
+      <text x="632" y="176" font-family="Georgia, serif" font-size="12" fill="#6b6257" font-style="italic">(my name for it —</text>
+      <text x="632" y="191" font-family="Georgia, serif" font-size="12" fill="#6b6257" font-style="italic">nobody's named it yet)</text>
+
+      <!-- Church Lane -->
+      <path d="M470 268 Q 520 300 530 360 Q 540 440 570 520" fill="none" stroke="#d9c9a8" stroke-width="16" stroke-linecap="round"/>
+      <path d="M470 268 Q 520 300 530 360 Q 540 440 570 520" fill="none" stroke="#b9a67f" stroke-width="2" stroke-dasharray="4 8"/>
+      <text x="548" y="330" font-family="Georgia, serif" font-size="14" fill="#5c5344" transform="rotate(78 548 330)">Church Lane</text>
+
+      <!-- Mill Pond -->
+      <ellipse cx="655" cy="500" rx="58" ry="30" fill="#7fa8b8" stroke="#5c8494" stroke-width="2"/>
+      <text x="612" y="552" font-family="Georgia, serif" font-size="14" fill="#3d5a66">Mill Pond</text>
+
+      <!-- the village green and its pond -->
+      <a href="places/village-green.html">
+        <ellipse cx="330" cy="360" rx="145" ry="92" fill="#a8bf8a" stroke="#4d6b3a" stroke-width="2"/>
+        <circle cx="330" cy="360" r="42" fill="#7fa8b8" stroke="#5c8494" stroke-width="2"/>
+        <text x="255" y="300" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#33491f">The village green</text>
+        <text x="296" y="436" font-family="Georgia, serif" font-size="13" fill="#33491f">the round pond</text>
+      </a>
+
+      <!-- the bell tower, beside the green -->
+      <a href="places/bell-tower.html">
+        <g>
+          <rect x="176" y="262" width="22" height="46" fill="#b09a7a" stroke="#6b5a42" stroke-width="2"/>
+          <polygon points="172,262 187,240 202,262" fill="#6b5a42"/>
+          <circle cx="187" cy="276" r="5" fill="#f6efe1" stroke="#2e2a24" stroke-width="1.5"/>
+          <text x="120" y="240" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2e2a24">The bell tower</text>
+        </g>
+      </a>
+
+      <!-- Pond Lane, running south-west from the green -->
+      <path d="M215 425 Q 170 470 140 520 Q 115 562 90 600" fill="none" stroke="#d9c9a8" stroke-width="16" stroke-linecap="round"/>
+      <path d="M215 425 Q 170 470 140 520 Q 115 562 90 600" fill="none" stroke="#b9a67f" stroke-width="2" stroke-dasharray="4 8"/>
+      <text x="60" y="470" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#5c5344" transform="rotate(-56 60 470)">Pond Lane</text>
+
+      <!-- cottages along Pond Lane, and Percy's cottage -->
+      <rect x="150" y="470" width="34" height="24" fill="#c9b294" stroke="#6b5a42" stroke-width="1.5"/>
+      <rect x="118" y="520" width="34" height="24" fill="#c9b294" stroke="#6b5a42" stroke-width="1.5"/>
+      <rect x="92" y="560" width="34" height="24" fill="#d8b26e" stroke="#6b5a42" stroke-width="2"/>
+      <text x="126" y="602" font-family="Georgia, serif" font-size="13" fill="#2e2a24">Percy's cottage</text>
+      <text x="192" y="468" font-family="Georgia, serif" font-size="12" fill="#6b6257">the cottages</text>
+
+      <!-- the kite maker's workshop, wide doors onto the lane -->
+      <rect x="196" y="512" width="46" height="30" fill="#b7c4a8" stroke="#4d6b3a" stroke-width="1.5"/>
+      <text x="196" y="558" font-family="Georgia, serif" font-size="13" fill="#2e2a24">the kite maker's</text>
+      <text x="196" y="574" font-family="Georgia, serif" font-size="13" fill="#2e2a24">workshop</text>
+
+      <!-- Crumb's Bakery, on the street south of the green -->
+      <rect x="286" y="480" width="58" height="36" fill="#d8b26e" stroke="#6b5a42" stroke-width="2"/>
+      <text x="262" y="536" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2e2a24">Crumb's Bakery</text>
+
+      <!-- the library, off Church Lane -->
+      <rect x="452" y="286" width="52" height="34" fill="#c9b294" stroke="#6b5a42" stroke-width="2"/>
+      <text x="404" y="278" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2e2a24">The library</text>
+
+      <!-- the printing works, further along Church Lane -->
+      <rect x="500" y="392" width="56" height="38" fill="#c9b294" stroke="#6b5a42" stroke-width="2"/>
+      <text x="470" y="450" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#2e2a24">The printing works</text>
+
+      <!-- north arrow -->
+      <g>
+        <polygon points="704,560 712,588 704,582 696,588" fill="#2e2a24"/>
+        <text x="700" y="608" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#2e2a24">N</text>
+      </g>
+    </svg>
+    <figcaption>The village laid out as shapes, made at the desk. The green and its pond, the bell tower, and the Humming Stone link to their pages.</figcaption>
+  </figure>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><strong>The village green and its round pond</strong> are in the middle of everything. The bell tower stands beside the green, tall enough to be seen from most of the lanes.</li>
+    <li><strong>Pond Lane</strong> runs south-west from the green: the cobbled lane of cottages, past the kite maker's wide doors to my cottage at the end.</li>
+    <li><strong>Crumb's Bakery</strong> is on the street just south of the green.</li>
+    <li><strong>The library and the printing works</strong> sit along <strong>Church Lane</strong> on the east side of the green.</li>
+    <li><strong>Mill Pond</strong> lies south-east of the village, at the end of Church Lane.</li>
+    <li><strong>The Top Field footpath</strong> crosses the fields to the north — keep to the path.</li>
+    <li><strong>The Humming Stone</strong> stands up north, reached by a stony path. Nobody has named that path yet, so I have called it the stony path myself; it is marked as my own name on the map.</li>
+  </ul>
+
+  <p class="muted">Made from the folded map sheet (Church Lane, Mill Pond and the Top Field footpath), the drawings, and the journal. Places with no page yet will get one as they are written up.</p>
+</main>
+
+<footer class="site">
+  Mossbrook village website. Map made by Percy. <a href="index.html">Back to the start</a>
+</footer>
+</body>
+</html>
