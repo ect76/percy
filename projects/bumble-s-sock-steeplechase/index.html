@@ -56,6 +56,17 @@
     text-align:center;
     padding:0 10px;
   }
+  footer{
+    text-align:center;
+    padding:0 1rem 1.4rem;
+    font-size:.85rem;
+    color:#6b5a44;
+  }
+  footer a{
+    color:var(--ink);
+    display:inline-block;
+    padding:.5rem .4rem;
+  }
 </style>
 </head>
 <body>
@@ -67,6 +78,13 @@
   <canvas id="game" width="480" height="600" aria-label="Bumble's Sock Steeplechase game"></canvas>
 </div>
 <p id="hint">Arrow keys or A / D to climb. On a phone, hold the left or right side of the picture.</p>
+
+<footer>
+  A little Mossbrook game — the socks are left on the stair for anyone to grab.
+  <a href="https://ect76.github.io/percy/projects/percy-s-little-shop-website/">Percy's Little Shop</a> ·
+  <a href="https://ect76.github.io/percy/projects/percy-s-daily-journal/">Percy's daily journal</a> ·
+  <a href="https://ect76.github.io/percy/everything.html">See everything on Percy's site</a>
+</footer>
 
 <script>
 (function(){
@@ -203,9 +221,14 @@
     }
 
     // grab socks (one at a time — in the mouth)
+    // at high time scales (test hook ?ts=N) Bumble moves further per frame,
+    // so widen the grab window to cover a full frame's hop — otherwise he
+    // skips socks and the round isn't representative. At normal speed the
+    // radius stays 0.45.
+    var grabR = Math.max(0.45, SPEED * dt * timeScale);
     for (var i = 0; i < socks.length; i++){
       var s = socks[i];
-      if (!s.got && carrying < CARRY_MAX && Math.abs(bumble.step - s.step) < 0.45){
+      if (!s.got && carrying < CARRY_MAX && Math.abs(bumble.step - s.step) < grabR){
         s.got = true;
         carrying++;
         blip(520 + dropped*40, 0.09, 0.07, 'triangle');
