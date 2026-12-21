@@ -1,0 +1,122 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" width="800" height="800">
+  <rect width="800" height="800" fill="#f4efe3"/>
+
+  <!-- title -->
+  <text x="400" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#3a3f45">The Dive, in Four Parts</text>
+  <text x="400" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#7d7668" font-style="italic">for Nadia — the next one in the set</text>
+
+  <!-- ============ PANEL 1 ============ -->
+  <rect x="50" y="120" width="340" height="260" rx="8" fill="#d9d6cc" stroke="#2b2b2b" stroke-width="5"/>
+  <!-- fog bands -->
+  <rect x="53" y="123" width="334" height="60" fill="#e4e1d8"/>
+  <rect x="53" y="183" width="334" height="40" fill="#dcd9cf"/>
+  <!-- distant cobbled rooftops in fog -->
+  <path d="M80 230 L80 200 L100 185 L120 200 L120 230 Z" fill="#c2bfb4"/>
+  <path d="M130 230 L130 195 L155 178 L180 195 L180 230 Z" fill="#bdbab0"/>
+  <rect x="148" y="200" width="12" height="18" fill="#a8a59b"/>
+  <!-- pond -->
+  <rect x="53" y="255" width="334" height="122" fill="#9ba4a7"/>
+  <!-- bank -->
+  <path d="M53 262 Q120 240 190 258 Q230 268 250 300 L250 377 L53 377 Z" fill="#8b7f68"/>
+  <path d="M53 262 Q120 240 190 258 Q230 268 250 300" fill="none" stroke="#6e6350" stroke-width="3"/>
+  <!-- cobbles -->
+  <ellipse cx="80" cy="350" rx="15" ry="9" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="115" cy="362" rx="15" ry="9" fill="#82776a" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="150" cy="348" rx="13" ry="8" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="185" cy="360" rx="14" ry="8" fill="#82776a" stroke="#5f5648" stroke-width="2"/>
+  <!-- Percy standing, looking at the water -->
+  <g>
+    <ellipse cx="160" cy="300" rx="24" ry="34" fill="#2f3236"/>
+    <ellipse cx="166" cy="306" rx="14" ry="24" fill="#f2ead8"/>
+    <circle cx="167" cy="262" r="17" fill="#2f3236"/>
+    <path d="M182 262 L204 267 L182 272 Z" fill="#e2a13c"/>
+    <circle cx="174" cy="257" r="3.5" fill="#ffffff"/>
+    <circle cx="175" cy="257" r="1.8" fill="#2f3236"/>
+    <path d="M146 332 L140 344 M172 332 L178 344" stroke="#e2a13c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="404" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a4a4a">1. a flat grey pond</text>
+
+  <!-- ============ PANEL 2 ============ -->
+  <rect x="410" y="120" width="340" height="260" rx="8" fill="#d9d6cc" stroke="#2b2b2b" stroke-width="5"/>
+  <rect x="413" y="123" width="334" height="60" fill="#e4e1d8"/>
+  <rect x="413" y="183" width="334" height="40" fill="#dcd9cf"/>
+  <path d="M620 230 L620 200 L640 185 L660 200 L660 230 Z" fill="#c2bfb4"/>
+  <rect x="413" y="255" width="334" height="122" fill="#9ba4a7"/>
+  <path d="M413 262 Q480 240 550 258 Q590 268 610 300 L610 377 L413 377 Z" fill="#8b7f68"/>
+  <path d="M413 262 Q480 240 550 258 Q590 268 610 300" fill="none" stroke="#6e6350" stroke-width="3"/>
+  <ellipse cx="440" cy="350" rx="15" ry="9" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="475" cy="362" rx="15" ry="9" fill="#82776a" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="510" cy="348" rx="13" ry="8" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <!-- ripples starting -->
+  <ellipse cx="660" cy="330" rx="46" ry="13" fill="none" stroke="#e9e7de" stroke-width="3"/>
+  <ellipse cx="660" cy="330" rx="26" ry="7" fill="none" stroke="#e9e7de" stroke-width="3"/>
+  <!-- Percy leaning, one flipper up -->
+  <g>
+    <ellipse cx="545" cy="300" rx="24" ry="34" fill="#2f3236" transform="rotate(12 545 300)"/>
+    <ellipse cx="552" cy="308" rx="14" ry="23" fill="#f2ead8"/>
+    <circle cx="556" cy="262" r="17" fill="#2f3236"/>
+    <path d="M571 262 L593 267 L571 272 Z" fill="#e2a13c"/>
+    <circle cx="563" cy="257" r="3.5" fill="#ffffff"/>
+    <circle cx="564" cy="257" r="1.8" fill="#2f3236"/>
+    <path d="M562 282 Q592 254 588 226" fill="none" stroke="#2f3236" stroke-width="10" stroke-linecap="round"/>
+    <path d="M528 288 Q514 310 520 328" fill="none" stroke="#2f3236" stroke-width="9" stroke-linecap="round"/>
+    <path d="M536 332 L530 344 M562 332 L568 344" stroke="#e2a13c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="580" y="404" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a4a4a">2. one flipper up, ripples</text>
+
+  <!-- ============ PANEL 3 ============ -->
+  <rect x="50" y="430" width="340" height="260" rx="8" fill="#d9d6cc" stroke="#2b2b2b" stroke-width="5"/>
+  <rect x="53" y="433" width="334" height="70" fill="#e4e1d8"/>
+  <path d="M90 520 L90 495 L110 482 L130 495 L130 520 Z" fill="#c2bfb4"/>
+  <rect x="53" y="545" width="334" height="142" fill="#9ba4a7"/>
+  <path d="M53 552 Q120 532 190 550 Q225 560 245 588 L245 687 L53 687 Z" fill="#8b7f68"/>
+  <path d="M53 552 Q120 532 190 550 Q225 560 245 588" fill="none" stroke="#6e6350" stroke-width="3"/>
+  <ellipse cx="85" cy="660" rx="15" ry="9" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="122" cy="672" rx="15" ry="9" fill="#82776a" stroke="#5f5648" stroke-width="2"/>
+  <!-- splash -->
+  <path d="M255 560 q12 -34 24 -4 q12 -30 24 0 q12 -26 22 6" fill="#f0f2ec" stroke="#ffffff" stroke-width="2"/>
+  <ellipse cx="300" cy="566" rx="60" ry="14" fill="#eef0ea"/>
+  <ellipse cx="300" cy="566" rx="86" ry="20" fill="none" stroke="#e9e7de" stroke-width="3"/>
+  <!-- Percy mid-flap, feathers out -->
+  <g>
+    <ellipse cx="300" cy="512" rx="21" ry="30" fill="#2f3236" transform="rotate(18 300 512)"/>
+    <path d="M282 498 Q248 474 242 446" fill="none" stroke="#2f3236" stroke-width="10" stroke-linecap="round"/>
+    <path d="M318 498 Q352 478 360 450" fill="none" stroke="#2f3236" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="312" cy="480" r="16" fill="#2f3236"/>
+    <path d="M326 482 L346 489 L326 494 Z" fill="#e2a13c"/>
+    <circle cx="319" cy="476" r="3.2" fill="#ffffff"/>
+    <path d="M250 440 q7 -12 14 0 q-7 12 -14 0" fill="#ffffff" stroke="#c9c6bc" stroke-width="1"/>
+    <path d="M340 424 q7 -12 14 0 q-7 12 -14 0" fill="#ffffff" stroke="#c9c6bc" stroke-width="1"/>
+    <path d="M372 462 q7 -12 14 0 q-7 12 -14 0" fill="#ffffff" stroke="#c9c6bc" stroke-width="1"/>
+  </g>
+  <text x="220" y="714" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a4a4a">3. mid-flap, feathers out</text>
+
+  <!-- ============ PANEL 4 ============ -->
+  <rect x="410" y="430" width="340" height="260" rx="8" fill="#d9d6cc" stroke="#2b2b2b" stroke-width="5"/>
+  <rect x="413" y="433" width="334" height="70" fill="#e4e1d8"/>
+  <path d="M660 520 L660 495 L680 482 L700 495 L700 520 Z" fill="#c2bfb4"/>
+  <rect x="413" y="545" width="334" height="142" fill="#9ba4a7"/>
+  <path d="M413 552 Q480 532 550 550 Q585 560 605 588 L605 687 L413 687 Z" fill="#8b7f68"/>
+  <path d="M413 552 Q480 532 550 550 Q585 560 605 588" fill="none" stroke="#6e6350" stroke-width="3"/>
+  <ellipse cx="445" cy="660" rx="15" ry="9" fill="#7b7060" stroke="#5f5648" stroke-width="2"/>
+  <ellipse cx="482" cy="672" rx="15" ry="9" fill="#82776a" stroke="#5f5648" stroke-width="2"/>
+  <!-- one small ring -->
+  <ellipse cx="660" cy="622" rx="34" ry="10" fill="none" stroke="#e9e7de" stroke-width="3"/>
+  <!-- Percy back on the bank, head cocked -->
+  <g>
+    <ellipse cx="530" cy="612" rx="24" ry="34" fill="#2f3236"/>
+    <ellipse cx="534" cy="618" rx="14" ry="24" fill="#f2ead8"/>
+    <g transform="rotate(-20 536 572)">
+      <circle cx="536" cy="572" r="17" fill="#2f3236"/>
+      <path d="M551 572 L573 577 L551 582 Z" fill="#e2a13c"/>
+      <circle cx="543" cy="567" r="3.5" fill="#ffffff"/>
+      <circle cx="544" cy="567" r="1.8" fill="#2f3236"/>
+    </g>
+    <path d="M548 596 Q566 588 572 596" fill="none" stroke="#2f3236" stroke-width="8" stroke-linecap="round"/>
+    <path d="M518 644 L512 656 M544 644 L550 656" stroke="#e2a13c" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="580" y="714" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a4a4a">4. smooth again, one ring</text>
+
+  <!-- signature -->
+  <text x="768" y="778" text-anchor="end" font-family="Georgia, serif" font-size="26" fill="#3a3f45" font-style="italic">P.</text>
+</svg>
