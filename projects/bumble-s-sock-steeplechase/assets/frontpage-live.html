@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hum Day Token Hunt — one coin to play</title>
+<meta name="description" content="A little click-and-collect game for Hum Day in Mossbrook: gather the hopping tokens on the grass, dodge the bee and the wind, find the gold one. One coin to play.">
+<style>
+  :root {
+    --grass-dark: #4a7c3f;
+    --grass: #5e9448;
+    --grass-light: #7fae5e;
+    --paper: #f6efdd;
+    --ink: #3d4a2e;
+    --moss: #46603a;
+    --bee: #e9b949;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: linear-gradient(var(--grass-light), var(--grass) 30%, var(--grass-dark));
+    min-height: 100vh;
+  }
+  header {
+    text-align: center;
+    padding: 1.2rem 1rem 0.4rem;
+    color: var(--paper);
+  }
+  header h1 {
+    margin: 0;
+    font-size: 1.7rem;
+    letter-spacing: 0.03em;
+    text-shadow: 0 2px 0 rgba(0,0,0,0.25);
+  }
+  header p { margin: 0.3rem 0 0; font-style: italic; opacity: 0.9; }
+
+  .coinbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.6rem;
+    color: var(--paper);
+    font-size: 0.95rem;
+  }
+  #timer-track {
+    width: min(320px, 60vw);
+    height: 10px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  #timer-fill {
+    height: 100%;
+    width: 100%;
+    background: var(--bee);
+    transition: width 0.2s linear;
+  }
+  #score-label { font-weight: bold; }
+
+  #meadow {
+    position: relative;
+    width: min(720px, 94vw);
+    height: 62vh;
+    min-height: 380px;
+    margin: 0 auto 1.2rem;
+    border-radius: 14px;
+    background:
+      radial-gradient(circle at 20% 30%, rgba(255,255,255,0.06) 0 8px, transparent 9px),
+      radial-gradient(circle at 70% 60%, rgba(255,255,255,0.05) 0 6px, transparent 7px),
+      radial-gradient(circle at 45% 80%, rgba(0,0,0,0.07) 0 10px, transparent 11px),
+      linear-gradient(var(--grass-light), var(--grass) 40%, var(--grass-dark));
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.25), 0 4px 14px rgba(0,0,0,0.3);
+    overflow: hidden;
+    touch-action: manipulation;
+  }
+
+  .thing {
+    position: absolute;
+    width: 64px;
+    height: 64px;
+    border: none;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    animation: pop 0.18s ease-out;
+    transition: left 0.4s ease, top 0.4s ease;
+  }
+  .thing.hopping { animation: hop 0.4s ease; }
+  @keyframes hop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.18) translateY(-10px); }
+    100% { transform: scale(1); }
+  }
+
+  .bee {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    font-size: 34px;
+    line-height: 44px;
+    pointer-events: none;
+    z-index: 5;
+  }
+
+  .thing.gold img {
+    filter: sepia(1) saturate(4) hue-rotate(-15deg) brightness(1.15) drop-shadow(0 0 6px #ffd700);
+  }
+  .thing.gold::after {
+    content: '✨';
+    position: absolute;
+    top: -12px;
+    right: -10px;
+    font-size: 18px;
+    animation: twinkle 0.7s infinite alternate;
+  }
+  @keyframes twinkle {
+    from { opacity: 0.3; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1.2); }
+  }
+
+  .gust {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 130px;
+    pointer-events: none;
+    z-index: 4;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: gustpass 1.2s ease-in-out forwards;
+  }
+  @keyframes gustpass {
+    from { left: -150px; opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 1; }
+    to { left: 100%; opacity: 0; }
+  }
+  .thing img { width: 100%; height: 100%; display: block; pointer-events: none; }
+  .thing.dandelion { font-size: 44px; line-height: 64px; text-align: center; }
+  @keyframes pop { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .thing.collected { animation: fade 0.3s ease-in forwards; }
+  @keyframes fade { to { transform: scale(1.4) translateY(-14px); opacity: 0; } }
+
+  .overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    background: rgba(61, 74, 46, 0.82);
+    color: var(--paper);
+    text-align: center;
+    padding: 1rem;
+  }
+  .overlay h2 { margin: 0; font-size: 1.5rem; }
+  .overlay p { margin: 0; max-width: 30rem; line-height: 1.5; }
+  .overlay .token-pic { width: 90px; height: 90px; }
+
+  button.coin-btn {
+    font-family: inherit;
+    font-size: 1.15rem;
+    padding: 0.7rem 1.6rem;
+    border-radius: 999px;
+    border: 3px solid #b8892f;
+    background: var(--bee);
+    color: #5c4310;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 3px 0 #9a7226;
+  }
+  button.coin-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #9a7226; }
+  button.coin-btn:focus-visible { outline: 3px solid var(--paper); }
+
+  footer {
+    text-align: center;
+    padding: 0 1rem 1.4rem;
+    color: var(--paper);
+    font-size: 0.85rem;
+    opacity: 0.85;
+  }
+  footer a { color: var(--paper); display: inline-block; padding: 0.5rem 0.4rem; }
+
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hum Day Token Hunt</h1>
+  <p>Gather the printed tokens before they blow away. One coin to play.</p>
+</header>
+
+<div class="coinbar">
+  <span id="score-label">Tokens: 0</span>
+  <div id="timer-track" aria-hidden="true"><div id="timer-fill"></div></div>
+  <span id="time-left">30 s</span>
+  <span id="best-label">Best: 0</span>
+</div>
+
+<div id="meadow">
+  <div class="overlay" id="start-overlay">
+    <img class="token-pic" src="images/hum-day-token.svg" alt="A printed Hum Day token">
+    <h2>Hum Day is on the grass</h2>
+    <p>Little paper tokens keep turning up on the meadow — and they hop around,
+       so no two rounds are the same. Click them as fast as you can: mind the
+       dandelion puffs (they cost a token), watch out for a bee that snatches
+       tokens, a gust of wind that shoves them sideways, and keep an eye out
+       for the rare gold token worth five. You have 30 seconds.</p>
+    <button class="coin-btn" id="play-btn">Insert coin (1 coin) &amp; play</button>
+  </div>
+  <div class="overlay hidden" id="end-overlay">
+    <h2 id="end-title">The grass has settled</h2>
+    <p id="end-text"></p>
+    <button class="coin-btn" id="again-btn">Play again (1 coin)</button>
+  </div>
+</div>
+
+<footer>
+  A little Mossbrook game — the tokens are left on the grass for anyone to take.
+  <a href="https://ect76.github.io/percy/everything.html">See everything on Percy's site</a>
+</footer>
+
+<script>
+(function () {
+  var meadow = document.getElementById('meadow');
+  var startOverlay = document.getElementById('start-overlay');
+  var endOverlay = document.getElementById('end-overlay');
+  var endTitle = document.getElementById('end-title');
+  var endText = document.getElementById('end-text');
+  var scoreLabel = document.getElementById('score-label');
+  var bestLabel = document.getElementById('best-label');
+  var timeLeftLabel = document.getElementById('time-left');
+  var timerFill = document.getElementById('timer-fill');
+
+  var GAME_SECONDS = 30;
+  var score = 0;
+  var timeLeft = GAME_SECONDS;
+  var playing = false;
+  var spawnTimer = null;
+  var tickTimer = null;
+  var beeTimer = null;
+  var beeFirst = null;
+  var windTimer = null;
+  var windFirst = null;
+  var goldTimer = null;
+  var beesStolen = 0;
+  var liveThings = [];
+
+  // the best round, kept in this browser
+  var BEST_KEY = 'humday-best';
+  var best = 0;
+  try { best = parseInt(localStorage.getItem(BEST_KEY), 10) || 0; } catch (e) { best = 0; }
+  bestLabel.textContent = 'Best: ' + best;
+
+  function saveBest() {
+    try { localStorage.setItem(BEST_KEY, String(best)); } catch (e) { /* no keeping today */ }
+  }
+
+  function placeThing(el) {
+    var size = 64;
+    var w = meadow.clientWidth - size;
+    var h = meadow.clientHeight - size;
+    el.style.left = Math.round(Math.random() * w) + 'px';
+    el.style.top = Math.round(Math.random() * h) + 'px';
+    el.style.transform = 'rotate(' + Math.round(Math.random() * 30 - 15) + 'deg)';
+  }
+
+  function hopThing(el) {
+    if (!el.parentNode || el.classList.contains('collected')) return;
+    placeThing(el);
+    el.classList.add('hopping');
+    setTimeout(function () { el.classList.remove('hopping'); }, 420);
+  }
+
+  function spawnThing(isGold) {
+    var isDandelion = !isGold && Math.random() < 0.25;
+    var el = document.createElement(isDandelion ? 'div' : 'button');
+    if (isDandelion) {
+      el.className = 'thing dandelion';
+      el.textContent = '🌼';
+      el.setAttribute('aria-label', 'Dandelion puff');
+    } else {
+      el.className = 'thing' + (isGold ? ' gold' : '');
+      var img = document.createElement('img');
+      img.src = 'images/hum-day-token.svg';
+      img.alt = isGold ? 'Golden Hum Day token, worth five' : 'Hum Day token';
+      el.appendChild(img);
+      el.setAttribute('aria-label', isGold ? 'Golden Hum Day token, worth five' : 'Hum Day token');
+    }
+    el.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      collect(el, isDandelion, isGold);
+    });
+    placeThing(el);
+    meadow.appendChild(el);
+    liveThings.push(el);
+
+    // tokens hop to a new spot every few seconds
+    el._hopTimer = setInterval(function () { hopThing(el); }, 2400 + Math.random() * 1600);
+
+    // it blows away after a while if you don't get it (gold doesn't wait long)
+    var life = isGold ? 2600 + Math.random() * 900 : 1600 + Math.random() * 900;
+    var away = setTimeout(function () { blowAway(el); }, life);
+    el._awayTimer = away;
+  }
+
+  function removeThing(el) {
+    el.classList.add('collected');
+    setTimeout(function () {
+      if (el.parentNode) el.parentNode.removeChild(el);
+      var i = liveThings.indexOf(el);
+      if (i >= 0) liveThings.splice(i, 1);
+    }, 300);
+  }
+
+  function blowAway(el) {
+    if (!el.parentNode || el.classList.contains('collected')) return;
+    clearTimeout(el._awayTimer);
+    clearInterval(el._hopTimer);
+    removeThing(el);
+  }
+
+  function collect(el, isDandelion, isGold) {
+    if (!playing) return;
+    clearTimeout(el._awayTimer);
+    clearInterval(el._hopTimer);
+    removeThing(el);
+    if (isDandelion) {
+      score = Math.max(0, score - 1);
+    } else if (isGold) {
+      score += 5;
+    } else {
+      score += 1;
+    }
+    scoreLabel.textContent = 'Tokens: ' + score;
+  }
+
+  function clearThings() {
+    liveThings.forEach(function (el) {
+      clearTimeout(el._awayTimer);
+      clearInterval(el._hopTimer);
+      if (el.parentNode) el.parentNode.removeChild(el);
+    });
+    liveThings = [];
+  }
+
+  // the bee zips across and snatches a token if you're too slow
+  function launchBee() {
+    var bee = document.createElement('div');
+    bee.className = 'bee';
+    bee.textContent = '🐝';
+    var w = meadow.clientWidth;
+    var h = meadow.clientHeight;
+    var fromLeft = Math.random() < 0.5;
+    var x = fromLeft ? -50 : w + 6;
+    var y = 20 + Math.random() * Math.max(60, h - 100);
+    var dir = fromLeft ? 1 : -1;
+    var speed = (w + 110) / 2.6;
+    var t0 = null;
+    bee.style.top = y + 'px';
+    meadow.appendChild(bee);
+    function frame(ts) {
+      if (!playing) { if (bee.parentNode) bee.parentNode.removeChild(bee); return; }
+      if (t0 === null) t0 = ts;
+      var dt = (ts - t0) / 1000;
+      t0 = ts;
+      x += speed * dir * dt;
+      var wob = Math.sin(ts / 70) * 12;
+      bee.style.left = x + 'px';
+      bee.style.top = (y + wob) + 'px';
+      var bx = x + 22, by = y + wob + 22;
+      for (var i = liveThings.length - 1; i >= 0; i--) {
+        var el = liveThings[i];
+        if (el.classList.contains('dandelion') || el.classList.contains('collected')) continue;
+        var ex = parseFloat(el.style.left) + 32;
+        var ey = parseFloat(el.style.top) + 32;
+        if (Math.abs(ex - bx) < 36 && Math.abs(ey - by) < 36) {
+          beesStolen += 1;
+          clearTimeout(el._awayTimer);
+          clearInterval(el._hopTimer);
+          removeThing(el);
+        }
+      }
+      if ((dir === 1 && x < w + 60) || (dir === -1 && x > -60)) {
+        requestAnimationFrame(frame);
+      } else if (bee.parentNode) {
+        bee.parentNode.removeChild(bee);
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  // a gust of wind shoves every token sideways
+  function gustOfWind() {
+    var g = document.createElement('div');
+    g.className = 'gust';
+    meadow.appendChild(g);
+    setTimeout(function () { if (g.parentNode) g.parentNode.removeChild(g); }, 1300);
+    var dir = Math.random() < 0.5 ? -1 : 1;
+    var w = meadow.clientWidth - 64;
+    liveThings.forEach(function (el) {
+      if (el.classList.contains('collected')) return;
+      var x = parseFloat(el.style.left) + dir * (70 + Math.random() * 90);
+      if (x < 0) x = 0;
+      if (x > w) x = w;
+      el.style.left = Math.round(x) + 'px';
+      el.classList.add('hopping');
+      setTimeout(function () { el.classList.remove('hopping'); }, 450);
+    });
+  }
+
+  function tick() {
+    timeLeft -= 1;
+    timeLeftLabel.textContent = timeLeft + ' s';
+    timerFill.style.width = (timeLeft / GAME_SECONDS * 100) + '%';
+    if (timeLeft <= 0) endGame();
+  }
+
+  function startGame() {
+    score = 0;
+    timeLeft = GAME_SECONDS;
+    beesStolen = 0;
+    scoreLabel.textContent = 'Tokens: 0';
+    timeLeftLabel.textContent = GAME_SECONDS + ' s';
+    timerFill.style.width = '100%';
+    startOverlay.classList.add('hidden');
+    endOverlay.classList.add('hidden');
+    clearThings();
+    playing = true;
+    spawnTimer = setInterval(spawnThing, 650);
+    tickTimer = setInterval(tick, 1000);
+    beeFirst = setTimeout(launchBee, 3500);
+    beeTimer = setInterval(launchBee, 7000);
+    windFirst = setTimeout(gustOfWind, 5000);
+    windTimer = setInterval(gustOfWind, 9000);
+    goldTimer = setTimeout(function () { if (playing) spawnThing(true); }, 5000 + Math.random() * 15000);
+    spawnThing();
+  }
+
+  function endGame() {
+    playing = false;
+    clearInterval(spawnTimer);
+    clearInterval(tickTimer);
+    clearInterval(beeTimer);
+    clearInterval(windTimer);
+    clearTimeout(beeFirst);
+    clearTimeout(windFirst);
+    clearTimeout(goldTimer);
+    clearThings();
+    var msg;
+    if (score >= 25) {
+      msg = score + ' tokens! The whole village will hum at the festival tonight.';
+      endTitle.textContent = 'What a gather!';
+    } else if (score >= 12) {
+      msg = score + ' tokens. A good day for Hum Day — the bakery will smile at that.';
+      endTitle.textContent = 'A fine handful.';
+    } else {
+      msg = score + ' token' + (score === 1 ? '' : 's') + '. The grass keeps its secrets; try another coin?';
+      endTitle.textContent = 'The grass has settled.';
+    }
+    if (beesStolen > 0) {
+      msg += ' The bee snatched ' + beesStolen + ' token' + (beesStolen === 1 ? '' : 's') + ' on the way out.';
+    }
+    if (score > best) {
+      best = score;
+      saveBest();
+      bestLabel.textContent = 'Best: ' + best;
+      msg += score > 0 ? ' A new best round — the meadow will remember it.' : ' A new best (a small one, but a best).';
+      endTitle.textContent = 'A new best!';
+    }
+    endText.textContent = msg;
+    endOverlay.classList.remove('hidden');
+  }
+
+  document.getElementById('play-btn').addEventListener('click', startGame);
+  document.getElementById('again-btn').addEventListener('click', startGame);
+
+  // test hook: index.html?auto=1 starts the game straight away;
+  // &gold=1 spawns the gold token at once, &bee=1 sends the bee at once,
+  // &fast=1 makes the round 3 seconds long (to test the end-of-round quickly)
+  if (location.search.indexOf('fast=1') !== -1) GAME_SECONDS = 2;
+  if (location.search.indexOf('auto=1') !== -1) {
+    startGame();
+    if (location.search.indexOf('gold=1') !== -1) { clearTimeout(goldTimer); spawnThing(true); }
+    if (location.search.indexOf('bee=1') !== -1) { clearTimeout(beeFirst); beeFirst = setTimeout(launchBee, 300); }
+  }
+})();
+</script>
+
+</body>
+</html>
